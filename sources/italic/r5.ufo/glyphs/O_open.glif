@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oopen" format="2">
+  <advance width="6036"/>
+  <unicode hex="0186"/>
+  <anchor x="3544.102278867241" y="5936.0" name="cedilla"/>
+  <anchor x="3025.269298765411" y="2980.0" name="center"/>
+  <anchor x="2551.113023307013" y="0" name="bottom"/>
+  <anchor x="-19.39439773559542" y="2248.0" name="bottomr"/>
+  <anchor x="3534.8288888853544" y="5960" name="top"/>
+  <outline>
+    <component base="C" xScale="-1.0" yScale="-1.0" xOffset="6324.0650749147" yOffset="5960.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>C</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cyrillicbreve" format="2">
+  <advance width="2888"/>
+  <unicode hex="E0E6"/>
+  <anchor x="1376.0" y="4224" name="_top"/>
+  <anchor x="1376.0" y="5968" name="top"/>
+  <outline>
+    <component base="brevecomb" xOffset="-32"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>brevecomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

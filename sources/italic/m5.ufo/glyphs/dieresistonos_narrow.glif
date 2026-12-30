@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresistonos_narrow" format="2">
+  <advance width="4808"/>
+  <unicode hex="EE91"/>
+  <anchor x="2720.0" y="4224" name="_top"/>
+  <outline>
+    <contour>
+      <point x="3656.0" y="4700" type="curve" smooth="yes"/>
+      <point x="4043.262512516668" y="4700"/>
+      <point x="4407.999999999999" y="5004.0"/>
+      <point x="4468.0" y="5376" type="curve" smooth="yes"/>
+      <point x="4532.0" y="5748.0"/>
+      <point x="4264.0" y="6052"/>
+      <point x="3876.0" y="6052" type="curve" smooth="yes"/>
+      <point x="3488.0" y="6052"/>
+      <point x="3124.0" y="5748.0"/>
+      <point x="3060.0" y="5376" type="curve" smooth="yes"/>
+      <point x="3000.0" y="5004.0"/>
+      <point x="3268.0" y="4700"/>
+    </contour>
+    <contour>
+      <point x="1940.0" y="4700" type="curve" smooth="yes"/>
+      <point x="2327.2625125166683" y="4700"/>
+      <point x="2692.0" y="5004.0"/>
+      <point x="2752.0" y="5376" type="curve" smooth="yes"/>
+      <point x="2816.0" y="5748.0"/>
+      <point x="2548.0" y="6052"/>
+      <point x="2160.0" y="6052" type="curve" smooth="yes"/>
+      <point x="1772.0" y="6052"/>
+      <point x="1408.0" y="5748.0"/>
+      <point x="1344.0" y="5376" type="curve" smooth="yes"/>
+      <point x="1284.0" y="5004.0"/>
+      <point x="1552.0" y="4700"/>
+    </contour>
+    <component base="tonos.top" xScale="0.9" yScale="0.9" xOffset="1404.0" yOffset="1948.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

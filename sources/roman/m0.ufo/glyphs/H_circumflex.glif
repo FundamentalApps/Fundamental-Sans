@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hcircumflex" format="2">
+  <advance width="5704"/>
+  <unicode hex="0124"/>
+  <anchor x="2863.3685760498047" y="0" name="bottom"/>
+  <anchor x="875.3685760498047" y="0" name="cedilla"/>
+  <anchor x="4943.368576049805" y="0" name="cyrtic"/>
+  <anchor x="4759.368576049805" y="0" name="lfthook"/>
+  <anchor x="4943.368576049805" y="0" name="right"/>
+  <anchor x="783.3685760498047" y="5960" name="tonos"/>
+  <anchor x="2863.3685760498047" y="7740" name="top"/>
+  <outline>
+    <component base="H"/>
+    <component base="circumflexcomb" xOffset="1135.3685760498047" yOffset="1488"/>
+  </outline>
+</glyph>

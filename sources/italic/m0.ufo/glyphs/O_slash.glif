@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oslash" format="2">
+  <advance width="6128"/>
+  <unicode hex="00D8"/>
+  <anchor x="2705.265097489169" y="-24" name="bottom"/>
+  <anchor x="3201.394710473091" y="2956" name="center"/>
+  <anchor x="5836.015210948934" y="3680" name="ogonek"/>
+  <anchor x="1646.365145828147" y="5936" name="tonos"/>
+  <anchor x="3693.329723911759" y="5936" name="top"/>
+  <anchor x="3705.269207631345" y="6016" name="tophorn"/>
+  <outline>
+    <component base="O" xOffset="-4.0" yOffset="-24.0"/>
+    <component base="_part.Oslash" xOffset="773.4920102457177" yOffset="-24.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>O</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

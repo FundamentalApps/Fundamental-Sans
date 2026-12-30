@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pertenthousand" format="2">
+  <advance width="11808"/>
+  <unicode hex="2031"/>
+  <outline>
+    <component base="_zero_percent" xOffset="560.0"/>
+    <component base="fraction" xOffset="2916"/>
+    <component base="_zero_percent1" xOffset="3940.0"/>
+    <component base="_zero_percent1" xOffset="6376"/>
+    <component base="_zero_percent1" xOffset="8812"/>
+  </outline>
+</glyph>

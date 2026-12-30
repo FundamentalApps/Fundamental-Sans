@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F82" format="2">
+  <advance width="4964"/>
+  <unicode hex="1F82"/>
+  <anchor x="1900.8976644075753" y="0" name="bottom"/>
+  <anchor x="2600.9350495909566" y="4224" name="top"/>
+  <outline>
+    <component base="alpha"/>
+    <component base="uni1FBE" xOffset="1588.1140258115383"/>
+    <component base="psilivaria" xOffset="985.0916311350693"/>
+  </outline>
+</glyph>

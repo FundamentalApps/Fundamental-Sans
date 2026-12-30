@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04FF" format="2">
+  <advance width="4852"/>
+  <unicode hex="04FF"/>
+  <anchor x="2081.971305847168" y="0.0" name="bottom"/>
+  <anchor x="4225.971305847168" y="0.0" name="cyrtic"/>
+  <anchor x="3553.971305847168" y="0.0" name="right"/>
+  <anchor x="2821.971305847168" y="4472.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="4287.5856582630695" y="2040.0" type="line"/>
+      <point x="4428.338531894665" y="2040.0"/>
+      <point x="4561.501548081767" y="2153.6305002740355"/>
+      <point x="4585.692964181404" y="2294.3805575810193" type="curve"/>
+      <point x="4585.692964181404" y="2294.3805575810193" type="line"/>
+      <point x="4610.1017760193845" y="2436.395462820175"/>
+      <point x="4514.3644554895745" y="2552.0"/>
+      <point x="4372.346708616956" y="2552.0" type="curve"/>
+      <point x="644.3569534312662" y="2552.0" type="line"/>
+      <point x="503.60407979967084" y="2552.0"/>
+      <point x="370.4410636125681" y="2438.3694997259645"/>
+      <point x="346.24964751293027" y="2297.6194424189807" type="curve"/>
+      <point x="346.24964751293027" y="2297.6194424189807" type="line"/>
+      <point x="321.84083567495037" y="2155.604537179825"/>
+      <point x="417.57815620476066" y="2040.0"/>
+      <point x="559.5959030773804" y="2040.0" type="curve"/>
+    </contour>
+    <component base="x" xOffset="16.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>x</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

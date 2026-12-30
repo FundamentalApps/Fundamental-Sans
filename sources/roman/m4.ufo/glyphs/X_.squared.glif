@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="X.squared" format="2">
+  <advance width="11312"/>
+  <unicode hex="1F147"/>
+  <anchor x="5648.0" y="-24" name="bottom"/>
+  <anchor x="5648.0" y="2976" name="cross"/>
+  <anchor x="8376.0" y="0" name="cyrtic"/>
+  <anchor x="5648.0" y="5960" name="top"/>
+  <outline>
+    <component base="whiteLargeSquare"/>
+    <component base="X" xOffset="2449.966495513916"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>whiteLargeSquare</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>X</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

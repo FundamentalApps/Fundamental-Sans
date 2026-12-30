@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glottalstopbarrev" format="2">
+  <advance width="4308"/>
+  <unicode hex="02A2"/>
+  <anchor x="2221.11996616991" y="840" name="cross"/>
+  <outline>
+    <component base="glottalstoprevinv"/>
+    <component base="crossbar" xOffset="429.1199661699102" yOffset="-2140"/>
+  </outline>
+</glyph>

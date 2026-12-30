@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="romanthree" format="2">
+  <advance width="7580"/>
+  <unicode hex="2162"/>
+  <anchor x="5891.521472930908" y="0" name="bottom"/>
+  <anchor x="6411.521472930908" y="3152" name="cross"/>
+  <anchor x="6707.521472930908" y="0" name="ogonek"/>
+  <anchor x="6811.521472930908" y="0" name="right"/>
+  <anchor x="6079.521472930908" y="5960" name="tonos"/>
+  <anchor x="6895.521472930908" y="5960" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="I" xOffset="2526.6157569885254"/>
+    <component base="I" xOffset="5053.231513977051"/>
+  </outline>
+</glyph>

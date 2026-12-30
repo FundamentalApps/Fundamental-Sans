@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cadauna" format="2">
+  <advance width="9288"/>
+  <unicode hex="2106"/>
+  <anchor x="6956.0" y="0" name="bottom"/>
+  <anchor x="2100.0" y="3448" name="cedilla"/>
+  <anchor x="2304.0" y="4756" name="center"/>
+  <anchor x="7360.0" y="2616" name="top"/>
+  <anchor x="3800.0" y="5060" name="topr"/>
+  <anchor x="8468.0" y="0" name="ogonek"/>
+  <anchor x="7768.0" y="2616" name="rtophorn"/>
+  <outline>
+    <component base="c.sups" xOffset="-44.70943638093627" yOffset="-96.0"/>
+    <component base="fraction" xOffset="3312.0"/>
+    <component base="u.subs" xOffset="5495.2905636190635" yOffset="1256.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>c.sups</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>u.subs</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

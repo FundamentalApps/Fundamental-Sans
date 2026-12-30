@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="titlocyrilliccmb" format="2">
+  <unicode hex="0483"/>
+  <outline>
+    <contour>
+      <point x="-1072.0" y="5908.0" type="line"/>
+      <point x="-1072.0" y="6033.920922961421"/>
+      <point x="-1174.079077038579" y="6136.0"/>
+      <point x="-1300.0" y="6136.0" type="curve"/>
+      <point x="-1579.3992305457605" y="6136.0" type="line"/>
+      <point x="-1708.6291873951682" y="6136.0"/>
+      <point x="-1812.0260279351999" y="6028.7027542504"/>
+      <point x="-1807.2430126445831" y="5899.561341403747" type="curve"/>
+      <point x="-1800.0" y="5704.0" type="line"/>
+      <point x="-3869.8920834707706" y="5704.0" type="line"/>
+      <point x="-3995.071666101559" y="5704.0"/>
+      <point x="-4096.8410402468735" y="5603.075170375084"/>
+      <point x="-4097.884167216406" y="5477.899934031214" type="curve"/>
+      <point x="-4102.084167216407" y="4973.899934031214" type="line"/>
+      <point x="-4103.139660099993" y="4847.240788000825"/>
+      <point x="-4000.7556273118253" y="4744.0"/>
+      <point x="-3874.092083470771" y="4744.0" type="curve"/>
+      <point x="-3588.0" y="4744.0" type="line"/>
+      <point x="-3462.0790770385793" y="4744.0"/>
+      <point x="-3360.0" y="4846.079077038579"/>
+      <point x="-3360.0" y="4972.0" type="curve"/>
+      <point x="-3360.0" y="5248.0" type="line"/>
+      <point x="-1300.0" y="5248.0" type="line"/>
+      <point x="-1174.079077038579" y="5248.0"/>
+      <point x="-1072.0" y="5350.079077038579"/>
+      <point x="-1072.0" y="5476.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>26</integer>
+    </dict>
+  </lib>
+</glyph>

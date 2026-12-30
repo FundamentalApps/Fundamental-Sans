@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eightroman" format="2">
+  <advance width="10052"/>
+  <unicode hex="2177"/>
+  <anchor x="9088.85566329956" y="0.0" name="bottom"/>
+  <anchor x="9088.85566329956" y="6156.0" name="top"/>
+  <anchor x="9088.85566329956" y="2380.0" name="cross"/>
+  <anchor x="9444.85566329956" y="0.0" name="ogonek"/>
+  <outline>
+    <component base="v"/>
+    <component base="i" xOffset="4313.445625305176"/>
+    <component base="i" xOffset="6226.6723918914795"/>
+    <component base="i" xOffset="8139.899158477783"/>
+  </outline>
+</glyph>

@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bhook" format="2">
+  <advance width="4984"/>
+  <unicode hex="0253"/>
+  <anchor x="1352.0" y="4472" name="_topr"/>
+  <anchor x="2664.0" y="0" name="bottom"/>
+  <anchor x="1612.0" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="3751.93844" y="-96.0"/>
+      <point x="4568.0" y="880.2652"/>
+      <point x="4568.0" y="2224.0" type="curve"/>
+      <point x="4568.0" y="3557.4745599999997"/>
+      <point x="3749.9685600000003" y="4528.0"/>
+      <point x="2664.0" y="4528.0" type="curve"/>
+      <point x="1853.6683507502153" y="4528.0"/>
+      <point x="1520.0" y="3992.0"/>
+      <point x="1368.0" y="3760.0" type="curve"/>
+      <point x="1312.0" y="3760.0" type="line"/>
+      <point x="1312.0" y="4472.0" type="line"/>
+      <point x="632.0" y="4472.0" type="line"/>
+      <point x="632.0" y="0.0" type="line"/>
+      <point x="632.0" y="0.0"/>
+      <point x="632.0" y="0.0"/>
+      <point x="632.0" y="0.0" type="curve"/>
+      <point x="1288.0" y="0.0" type="line"/>
+      <point x="1288.0" y="0.0"/>
+      <point x="1288.0" y="0.0"/>
+      <point x="1288.0" y="0.0" type="curve"/>
+      <point x="1288.0" y="688.0" type="line"/>
+      <point x="1368.0" y="688.0" type="line"/>
+      <point x="1520.0" y="444.0"/>
+      <point x="1875.8098894268794" y="-96.0"/>
+      <point x="2672.0" y="-96.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2584.0" y="520" type="curve" smooth="yes"/>
+      <point x="1822.5808" y="520"/>
+      <point x="1304.0" y="1256.55432"/>
+      <point x="1304.0" y="2232" type="curve" smooth="yes"/>
+      <point x="1304.0" y="3194.1252"/>
+      <point x="1817.1808" y="3912"/>
+      <point x="2584.0" y="3912" type="curve" smooth="yes"/>
+      <point x="3368.2794400000002" y="3912"/>
+      <point x="3880.0" y="3167.1252"/>
+      <point x="3880.0" y="2232" type="curve" smooth="yes"/>
+      <point x="3880.0" y="1283.55432"/>
+      <point x="3362.87944" y="520"/>
+    </contour>
+    <contour>
+      <point x="1312.0" y="4996.0" type="line"/>
+      <point x="1312.0" y="5242.92106"/>
+      <point x="1601.5602800000001" y="5400.0"/>
+      <point x="2000.0" y="5400.0" type="curve"/>
+      <point x="2057.6" y="5400.0"/>
+      <point x="2152.0" y="5396.0"/>
+      <point x="2232.0" y="5384.0" type="curve"/>
+      <point x="2232.0" y="5384.0"/>
+      <point x="2232.0" y="5384.0"/>
+      <point x="2232.0" y="5384.0" type="curve"/>
+      <point x="2232.0" y="5980.0" type="line"/>
+      <point x="2232.0" y="5980.0"/>
+      <point x="2232.0" y="5980.0"/>
+      <point x="2232.0" y="5980.0" type="curve"/>
+      <point x="2232.0" y="5980.0"/>
+      <point x="2164.7" y="5995.75"/>
+      <point x="2053.3999999999996" y="6005.5" type="curve"/>
+      <point x="1979.1999999999998" y="6012.0"/>
+      <point x="1895.2" y="6016.0"/>
+      <point x="1816.0" y="6016.0" type="curve"/>
+      <point x="1116.1422400000001" y="6016.0"/>
+      <point x="632.0" y="5602.8403"/>
+      <point x="632.0" y="4996.0" type="curve"/>
+      <point x="632.0" y="3576.0" type="line"/>
+      <point x="1312.0" y="3576.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>_part.top_r_hook</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CPP</string>
+    </dict>
+  </lib>
+</glyph>

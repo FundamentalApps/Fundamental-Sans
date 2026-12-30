@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pdotaccent.ss07" format="2">
+  <advance width="5212"/>
+  <unicode hex="E255"/>
+  <anchor x="1102.0301055908203" y="-1672" name="bottom"/>
+  <anchor x="1102.0301055908203" y="-648" name="cross"/>
+  <anchor x="2585.513128846634" y="5960" name="top"/>
+  <anchor x="1902.0301055908203" y="4224" name="topr"/>
+  <outline>
+    <component base="p"/>
+    <component base="dotaccentcomb.ss07" xOffset="1305.5131288466341"/>
+  </outline>
+</glyph>

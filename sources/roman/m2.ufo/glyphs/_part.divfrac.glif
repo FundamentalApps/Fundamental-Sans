@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.divfrac" format="2">
+  <advance width="5248"/>
+  <anchor x="2624" y="2980" name="_center"/>
+  <outline>
+    <contour>
+      <point x="4736.0" y="4964.0" type="line"/>
+      <point x="4736.0" y="4964.0"/>
+      <point x="4736.0" y="4964.0"/>
+      <point x="4736.0" y="4964.0" type="curve"/>
+      <point x="4208.0" y="5404.0" type="line"/>
+      <point x="4208.0" y="5404.0"/>
+      <point x="4208.0" y="5404.0"/>
+      <point x="4208.0" y="5404.0" type="curve"/>
+      <point x="512.0" y="1000.0" type="line"/>
+      <point x="512.0" y="1000.0"/>
+      <point x="512.0" y="1000.0"/>
+      <point x="512.0" y="1000.0" type="curve"/>
+      <point x="1040.0" y="560.0" type="line"/>
+      <point x="1040.0" y="560.0"/>
+      <point x="1040.0" y="560.0"/>
+      <point x="1040.0" y="560.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

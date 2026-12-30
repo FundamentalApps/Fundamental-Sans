@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Shhacyrillic" format="2">
+  <advance width="5936"/>
+  <unicode hex="04BA"/>
+  <anchor x="3148.3398120062698" y="3272.0" name="cross"/>
+  <anchor x="1064.3398120062698" y="5960.0" name="cyrtic"/>
+  <anchor x="2600.3398120062698" y="0.0" name="bottom"/>
+  <outline>
+    <component base="Che-cy" xScale="-1.0" yScale="-1.0" xOffset="6185.049248387206" yOffset="5960.0"/>
+  </outline>
+</glyph>

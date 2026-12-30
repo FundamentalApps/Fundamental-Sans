@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emacrongrave" format="2">
+  <advance width="4772"/>
+  <unicode hex="1E15"/>
+  <anchor x="2241.435294940086" y="0" name="bottom"/>
+  <anchor x="2227.909125122754" y="0" name="cedilla"/>
+  <anchor x="4638.866707329755" y="1440" name="ogonek"/>
+  <anchor x="2923.492141772382" y="4224" name="top"/>
+  <outline>
+    <component base="e"/>
+    <component base="macrongravecomb.lc" xOffset="994.5893226127098"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>macrongravecomb.lc</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

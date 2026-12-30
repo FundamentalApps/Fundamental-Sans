@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar" format="2">
+  <advance width="6952"/>
+  <unicode hex="0126"/>
+  <anchor x="3423.5240440368652" y="0" name="bottom"/>
+  <anchor x="1535.5240440368652" y="0" name="cedilla"/>
+  <anchor x="6111.524044036865" y="0" name="cyrtic"/>
+  <anchor x="4495.524044036865" y="0" name="lfthook"/>
+  <anchor x="6111.524044036865" y="0" name="right"/>
+  <anchor x="735.5240440368652" y="5960" name="tonos"/>
+  <anchor x="3423.5240440368652" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="623.5240440368652" y="5072.0" type="line"/>
+      <point x="411.4467001018405" y="5072.0"/>
+      <point x="239.52404403686523" y="4900.077343935025"/>
+      <point x="239.52404403686523" y="4688.0" type="curve"/>
+      <point x="239.52404403686523" y="4688.0" type="line"/>
+      <point x="239.52404403686523" y="4475.922656064975"/>
+      <point x="411.4467001018405" y="4304.0"/>
+      <point x="623.5240440368652" y="4304.0" type="curve"/>
+      <point x="6231.524044036865" y="4304.0" type="line"/>
+      <point x="6443.60138797189" y="4304.0"/>
+      <point x="6615.524044036865" y="4475.922656064975"/>
+      <point x="6615.524044036865" y="4688.0" type="curve"/>
+      <point x="6615.524044036865" y="4688.0" type="line"/>
+      <point x="6615.524044036865" y="4900.077343935025"/>
+      <point x="6443.60138797189" y="5072.0"/>
+      <point x="6231.524044036865" y="5072.0" type="curve"/>
+    </contour>
+    <component base="H" xOffset="312"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

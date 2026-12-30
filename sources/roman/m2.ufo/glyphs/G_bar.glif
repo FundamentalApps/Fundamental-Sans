@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gbar" format="2">
+  <advance width="6264"/>
+  <unicode hex="01E4"/>
+  <anchor x="3190.7667290641743" y="0" name="bottom"/>
+  <anchor x="4786.989981689453" y="1568" name="cross"/>
+  <anchor x="3208.0183749643866" y="5960" name="top"/>
+  <anchor x="5738.989981689453" y="4092" name="topr"/>
+  <outline>
+    <component base="G"/>
+    <component base="_part.crossbar_compact_rext" xOffset="2934.989981689453" yOffset="-1316"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>_part.crossbar_compact_rext</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

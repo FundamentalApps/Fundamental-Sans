@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omicrontonos" format="2">
+  <advance width="6492"/>
+  <unicode hex="038C"/>
+  <anchor x="3069.265097489169" y="0" name="bottom"/>
+  <anchor x="3565.394710473091" y="2980" name="center"/>
+  <anchor x="6200.015210948934" y="3704" name="ogonek"/>
+  <anchor x="2010.3651458281468" y="5960" name="tonos"/>
+  <anchor x="4057.3297239117596" y="5960" name="top"/>
+  <anchor x="4069.2692076313456" y="6040" name="tophorn"/>
+  <outline>
+    <component base="O" xOffset="360.0"/>
+    <component base="tonos" xOffset="-12.0" yOffset="-268.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>O</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

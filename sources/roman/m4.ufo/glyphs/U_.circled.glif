@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="U.circled" format="2">
+  <advance width="11384"/>
+  <unicode hex="24CA"/>
+  <anchor x="5688.0" y="0" name="bottom"/>
+  <anchor x="8264.0" y="2144" name="ogonek"/>
+  <anchor x="6200.0" y="0" name="right"/>
+  <anchor x="6648.0" y="5960" name="rtophorn"/>
+  <anchor x="5688.0" y="5960" name="top"/>
+  <outline>
+    <component base="largeCircle"/>
+    <component base="U" xScale="0.95033" yScale="0.95033" xOffset="2937.31672" yOffset="148.02932"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>U</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

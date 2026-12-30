@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zhebrevecyrillic" format="2">
+  <advance width="9444"/>
+  <unicode hex="04C1"/>
+  <anchor x="9090.033504486084" y="0" name="cyrtic"/>
+  <anchor x="4738.033504486084" y="7816" name="top"/>
+  <outline>
+    <component base="Zhe-cy"/>
+    <component base="brevecomb" xOffset="2818.033504486084" yOffset="1488"/>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cyrillicbreve" format="2">
+  <advance width="3072"/>
+  <unicode hex="E0E6"/>
+  <anchor x="1556.0" y="4472" name="_top"/>
+  <anchor x="1556.0" y="6232" name="top"/>
+  <outline>
+    <component base="brevecomb"/>
+  </outline>
+</glyph>

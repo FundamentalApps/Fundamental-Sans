@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abreve" format="2">
+  <advance width="4604"/>
+  <unicode hex="0103"/>
+  <anchor x="2243.909019470215" y="0" name="bottom"/>
+  <anchor x="4315.909019470215" y="0" name="ogonek"/>
+  <anchor x="2251.909019470215" y="6028" name="top"/>
+  <outline>
+    <component base="a"/>
+    <component base="brevecomb" xOffset="331.90901947021484"/>
+  </outline>
+</glyph>

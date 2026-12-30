@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcaron.ss02" format="2">
+  <advance width="3660"/>
+  <unicode hex="E058"/>
+  <anchor x="1020.0" y="0" name="bottom"/>
+  <anchor x="2088.0" y="2980" name="centerr"/>
+  <anchor x="1320.0" y="3152" name="cross"/>
+  <anchor x="3056.0" y="5960" name="raccent"/>
+  <anchor x="1784.0" y="5960" name="top"/>
+  <outline>
+    <component base="l.ss02"/>
+    <component base="commaaccentright.cn" xOffset="2000.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>l.ss02</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Istroke" format="2">
+  <advance width="2660"/>
+  <unicode hex="0197"/>
+  <anchor x="1276.5373458862305" y="0" name="bottom"/>
+  <anchor x="1276.5373458862305" y="3076" name="cross"/>
+  <anchor x="1656.5373458862305" y="0" name="ogonek"/>
+  <anchor x="1720.5373458862305" y="0" name="right"/>
+  <anchor x="896.5373458862305" y="5960" name="tonos"/>
+  <anchor x="1276.5373458862305" y="5960" name="top"/>
+  <outline>
+    <component base="I" xOffset="280"/>
+    <component base="_part.crossbar_compact" xOffset="-175.46265411376953" yOffset="96"/>
+  </outline>
+</glyph>

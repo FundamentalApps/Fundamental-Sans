@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaccentright.cn" format="2">
+  <advance width="2048"/>
+  <anchor x="504" y="5960" name="_raccent"/>
+  <outline>
+    <contour>
+      <point x="966.5359608616509" y="4678.828034621166" type="line"/>
+      <point x="1197.3515069106859" y="4678.828034621166"/>
+      <point x="1392.8392160010358" y="4848.992885340776"/>
+      <point x="1424.6563618873226" y="5077.6049705978" type="curve"/>
+      <point x="1518.15735956258" y="5749.4269538940935" type="line"/>
+      <point x="1560.796334861153" y="6055.795887520875"/>
+      <point x="1322.8325278500834" y="6329.171965378834"/>
+      <point x="1013.5106797595812" y="6329.171965378834" type="curve"/>
+      <point x="1013.5106797595812" y="6329.171965378834" type="line"/>
+      <point x="732.1157014524433" y="6329.171965378834"/>
+      <point x="504.0" y="6101.056263926391"/>
+      <point x="504.0" y="5819.661285619253" type="curve"/>
+      <point x="504.0" y="5141.363995482817" type="line"/>
+      <point x="504.0" y="4885.912438050595"/>
+      <point x="711.0844034294283" y="4678.828034621166"/>
+      <point x="966.5359608616509" y="4678.828034621166" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

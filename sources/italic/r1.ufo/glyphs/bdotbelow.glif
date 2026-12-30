@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bdotbelow" format="2">
+  <advance width="4832"/>
+  <unicode hex="1E05"/>
+  <anchor x="2137.8841878027215" y="0" name="bottom"/>
+  <anchor x="1278.3805239130606" y="5048" name="cross"/>
+  <anchor x="2973.8962144974553" y="5048" name="top"/>
+  <anchor x="1242.292594909668" y="5960" name="topbar"/>
+  <outline>
+    <component base="b"/>
+    <component base="dotbelow" xOffset="2002.0876177128216"/>
+  </outline>
+</glyph>

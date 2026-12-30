@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbelt.ss02" format="2">
+  <advance width="3172"/>
+  <unicode hex="E054"/>
+  <anchor x="1948.0" y="0" name="bottom"/>
+  <anchor x="2520.0" y="2980" name="centerr"/>
+  <anchor x="2208.0" y="3072" name="cross"/>
+  <anchor x="3600.0" y="5960" name="raccent"/>
+  <anchor x="2676.0" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="3016.0" y="2400.0" type="line"/>
+      <point x="3016.0" y="2400.0"/>
+      <point x="3016.0" y="2400.0"/>
+      <point x="3016.0" y="2400.0" type="curve"/>
+      <point x="3112.0" y="2984.0" type="line"/>
+      <point x="3112.0" y="2984.0"/>
+      <point x="3112.0" y="2984.0"/>
+      <point x="3112.0" y="2984.0" type="curve"/>
+      <point x="1404.0" y="2984.0" type="line"/>
+      <point x="1132.3557745680487" y="2984.0"/>
+      <point x="968.0" y="3236.0"/>
+      <point x="1004.0" y="3464.0" type="curve"/>
+      <point x="1048.0" y="3712.0"/>
+      <point x="1270.818694160354" y="3920.0"/>
+      <point x="1512.0" y="3920.0" type="curve"/>
+      <point x="1806.0569816747523" y="3920.0"/>
+      <point x="1956.0" y="3700.0"/>
+      <point x="1916.0" y="3448.0" type="curve"/>
+      <point x="1876.0" y="3208.0" type="line"/>
+      <point x="2244.0" y="3208.0" type="line"/>
+      <point x="2272.0" y="3376.0" type="line"/>
+      <point x="2375.658518918387" y="4013.93728"/>
+      <point x="2097.3178410366836" y="4528.0"/>
+      <point x="1532.0" y="4528.0" type="curve"/>
+      <point x="936.4076797074924" y="4528.0"/>
+      <point x="383.2394616098286" y="4055.40596"/>
+      <point x="284.0" y="3464.0" type="curve"/>
+      <point x="188.7605383901713" y="2872.59404"/>
+      <point x="665.2551202925076" y="2400.0"/>
+      <point x="1516.0" y="2400.0" type="curve"/>
+    </contour>
+    <component base="l.ss02" xOffset="1192.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

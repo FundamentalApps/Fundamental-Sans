@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t.sc" format="2">
+  <advance width="3532"/>
+  <unicode hex="1D1B"/>
+  <anchor x="2260.811065673828" y="0" name="cyrtic"/>
+  <anchor x="1896.8110656738281" y="4472" name="top"/>
+  <outline>
+    <contour>
+      <point x="1900.8110656738281" y="-96.0" type="line"/>
+      <point x="2099.633575612914" y="-96.0"/>
+      <point x="2260.811065673828" y="65.17749006091432"/>
+      <point x="2260.811065673828" y="264.0" type="curve"/>
+      <point x="2260.811065673828" y="3828.0" type="line"/>
+      <point x="3402.811065673828" y="3828.0" type="line"/>
+      <point x="3580.6467551193437" y="3828.0"/>
+      <point x="3724.811065673828" y="3972.1643105544845"/>
+      <point x="3724.811065673828" y="4150.0" type="curve"/>
+      <point x="3724.811065673828" y="4150.0" type="line"/>
+      <point x="3724.811065673828" y="4327.8356894455155"/>
+      <point x="3580.6467551193437" y="4472.0"/>
+      <point x="3402.811065673828" y="4472.0" type="curve"/>
+      <point x="390.8110656738281" y="4472.0" type="line"/>
+      <point x="212.9753762283126" y="4472.0"/>
+      <point x="68.81106567382812" y="4327.8356894455155"/>
+      <point x="68.81106567382812" y="4150.0" type="curve"/>
+      <point x="68.81106567382812" y="4150.0" type="line"/>
+      <point x="68.81106567382812" y="3972.1643105544845"/>
+      <point x="212.9753762283126" y="3828.0"/>
+      <point x="390.8110656738281" y="3828.0" type="curve"/>
+      <point x="1540.8110656738281" y="3828.0" type="line"/>
+      <point x="1540.8110656738281" y="264.0" type="line"/>
+      <point x="1540.8110656738281" y="65.17749006091432"/>
+      <point x="1701.9885557347425" y="-96.0"/>
+      <point x="1900.8110656738281" y="-96.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

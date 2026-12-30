@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalnot" format="2">
+  <advance width="5680"/>
+  <unicode hex="00AC"/>
+  <outline>
+    <contour>
+      <point x="4036.0" y="974.3763660230933" type="line"/>
+      <point x="4396.089656889678" y="974.3763660230933"/>
+      <point x="4688.0" y="1266.286709133416"/>
+      <point x="4688.0" y="1626.3763660230934" type="curve"/>
+      <point x="4688.0" y="2636.0" type="line"/>
+      <point x="4688.0" y="2978.416544895092"/>
+      <point x="4410.416544895092" y="3256.0"/>
+      <point x="4068.0" y="3256.0" type="curve"/>
+      <point x="1452.0" y="3256.0" type="line"/>
+      <point x="1109.583455104908" y="3256.0"/>
+      <point x="832.0" y="2978.416544895092"/>
+      <point x="832.0" y="2636.0" type="curve"/>
+      <point x="832.0" y="2636.0" type="line"/>
+      <point x="832.0" y="2293.583455104908"/>
+      <point x="1109.583455104908" y="2016.0"/>
+      <point x="1452.0" y="2016.0" type="curve"/>
+      <point x="3384.0" y="2016.0" type="line"/>
+      <point x="3384.0" y="1626.3763660230934" type="line"/>
+      <point x="3384.0" y="1266.286709133416"/>
+      <point x="3675.9103431103226" y="974.3763660230933"/>
+      <point x="4036.0" y="974.3763660230933" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

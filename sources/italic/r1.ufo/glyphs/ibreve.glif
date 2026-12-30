@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ibreve" format="2">
+  <advance width="1396"/>
+  <unicode hex="012D"/>
+  <anchor x="345.6488265991211" y="0" name="bottom"/>
+  <anchor x="729.6488265991211" y="2328" name="cross"/>
+  <anchor x="437.6488265991211" y="0" name="ogonek"/>
+  <anchor x="1333.648826599121" y="5968" name="top"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="brevecomb" xOffset="-714.3511734008789"/>
+  </outline>
+</glyph>

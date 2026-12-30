@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Scarondotaccent" format="2">
+  <advance width="5176"/>
+  <unicode hex="1E66"/>
+  <anchor x="2208.9325733184814" y="0" name="bottom"/>
+  <anchor x="2208.9325733184814" y="0" name="cedilla"/>
+  <anchor x="3628.9325733184814" y="8792" name="top"/>
+  <outline>
+    <component base="S"/>
+    <component base="carondot.uc" xOffset="924.9325733184814"/>
+  </outline>
+</glyph>

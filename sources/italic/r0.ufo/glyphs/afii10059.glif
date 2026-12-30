@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10059" format="2">
+  <advance width="8644"/>
+  <unicode hex="040A"/>
+  <anchor x="5403.384714603424" y="4704" name="cross"/>
+  <outline>
+    <contour>
+      <point x="511.622071435792" y="-95.31189051028262" type="line"/>
+      <point x="562.4445516533407" y="-95.31189051028262"/>
+      <point x="610.463208888582" y="-54.07385906553107"/>
+      <point x="618.8529837893553" y="-3.222856995195073" type="curve"/>
+      <point x="1143.384714603424" y="3176.0" type="line"/>
+      <point x="4791.384714603424" y="3176.0" type="line"/>
+      <point x="4823.384714603424" y="3360.0" type="line"/>
+      <point x="1175.384714603424" y="3360.0" type="line"/>
+      <point x="1607.922729793348" y="5963.238054383802" type="line"/>
+      <point x="1616.3703175655382" y="6014.0800178275385"/>
+      <point x="1582.0141909269091" y="6055.311890510283"/>
+      <point x="1531.2029456010187" y="6055.311890510283" type="curve"/>
+      <point x="1531.2029456010187" y="6055.311890510283" type="line"/>
+      <point x="1480.3793763192557" y="6055.311890510283"/>
+      <point x="1432.3573522018894" y="6014.126437334872"/>
+      <point x="1423.9341152810198" y="5963.3141984195045" type="curve"/>
+      <point x="434.845293186479" y="-3.2539996406807177" type="line"/>
+      <point x="426.41764492634013" y="-54.09284946904851"/>
+      <point x="460.7945478053649" y="-95.31189051028262"/>
+      <point x="511.622071435792" y="-95.31189051028262" type="curve"/>
+    </contour>
+    <component base="Softsign-cy" xOffset="3744.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Softsign-cy</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

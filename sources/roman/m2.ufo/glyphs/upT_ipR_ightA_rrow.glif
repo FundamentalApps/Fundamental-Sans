@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upTipRightArrow" format="2">
+  <advance width="8088"/>
+  <unicode hex="21B1"/>
+  <outline>
+    <contour>
+      <point x="5532.0" y="2652.0" type="line"/>
+      <point x="5532.0" y="2652.0"/>
+      <point x="5532.0" y="2652.0"/>
+      <point x="5532.0" y="2652.0" type="curve"/>
+      <point x="7280.0" y="4396.0" type="line"/>
+      <point x="7280.0" y="4396.0"/>
+      <point x="7280.0" y="4396.0"/>
+      <point x="7280.0" y="4396.0" type="curve"/>
+      <point x="5532.0" y="6144.0" type="line"/>
+      <point x="5532.0" y="6144.0"/>
+      <point x="5532.0" y="6144.0"/>
+      <point x="5532.0" y="6144.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="816.0" y="4724.0" type="line"/>
+      <point x="816.0" y="4724.0"/>
+      <point x="816.0" y="4724.0"/>
+      <point x="816.0" y="4724.0" type="curve"/>
+      <point x="816.0" y="0.0" type="line"/>
+      <point x="816.0" y="0.0"/>
+      <point x="816.0" y="0.0"/>
+      <point x="816.0" y="0.0" type="curve"/>
+      <point x="1464.0" y="0.0" type="line"/>
+      <point x="1464.0" y="0.0"/>
+      <point x="1464.0" y="0.0"/>
+      <point x="1464.0" y="0.0" type="curve"/>
+      <point x="1464.0" y="4724.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="6068.0" y="4072.0" type="line"/>
+      <point x="6068.0" y="4724.0" type="line"/>
+      <point x="832.0" y="4724.0" type="line"/>
+      <point x="832.0" y="4072.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

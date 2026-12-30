@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tlinebelow" format="2">
+  <advance width="5112"/>
+  <unicode hex="1E6E"/>
+  <anchor x="2595.227382659912" y="0" name="bottom"/>
+  <anchor x="2975.227382659912" y="0" name="bottomr"/>
+  <anchor x="2599.227382659912" y="0" name="cedilla"/>
+  <anchor x="2595.227382659912" y="3052" name="cross"/>
+  <anchor x="2975.227382659912" y="0" name="cyrtic"/>
+  <anchor x="2775.227382659912" y="0" name="right"/>
+  <anchor x="2595.227382659912" y="5960" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="macronsub" xOffset="643.2273826599121"/>
+  </outline>
+</glyph>

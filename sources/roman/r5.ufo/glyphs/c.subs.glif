@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="c.subs" format="2">
+  <advance width="3004"/>
+  <unicode hex="E0AA"/>
+  <anchor x="1560.5278145981702" y="-1384" name="bottom"/>
+  <anchor x="1560.5278145981702" y="-1384" name="cedilla"/>
+  <anchor x="1580.5278145981702" y="-192" name="center"/>
+  <anchor x="1560.5278145981702" y="1004" name="top"/>
+  <anchor x="2896.52781459817" y="-44" name="topr"/>
+  <outline>
+    <component base="c.sups" yOffset="-4800"/>
+  </outline>
+</glyph>

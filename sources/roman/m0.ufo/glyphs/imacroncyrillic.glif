@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacroncyrillic" format="2">
+  <advance width="4508"/>
+  <unicode hex="04E3"/>
+  <anchor x="3776.4171142578125" y="0" name="cyrtic"/>
+  <anchor x="2240.4171142578125" y="5772" name="top"/>
+  <outline>
+    <component base="iicyrillic"/>
+    <component base="macroncomb" xOffset="640.4171142578125"/>
+  </outline>
+</glyph>

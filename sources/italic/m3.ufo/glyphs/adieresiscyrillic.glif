@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adieresiscyrillic" format="2">
+  <advance width="4836"/>
+  <unicode hex="04D3"/>
+  <anchor x="1958.5532081936058" y="0" name="bottom"/>
+  <anchor x="3912.2467365429475" y="0" name="bottomr"/>
+  <anchor x="3912.2467365429475" y="0" name="ogonek"/>
+  <anchor x="2967.7130904232363" y="5960" name="top"/>
+  <anchor x="4612.2467365429475" y="4224" name="topr"/>
+  <outline>
+    <component base="adieresis"/>
+  </outline>
+</glyph>

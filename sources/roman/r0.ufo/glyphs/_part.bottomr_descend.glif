@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.bottomr_descend" format="2">
+  <advance width="1768"/>
+  <anchor x="976" y="0" name="_bottomr"/>
+  <outline>
+    <contour>
+      <point x="884.0" y="-1768.0" type="line"/>
+      <point x="934.810196984433" y="-1768.0"/>
+      <point x="976.0" y="-1726.810196984433"/>
+      <point x="976.0" y="-1676.0" type="curve"/>
+      <point x="976.0" y="4.0" type="line"/>
+      <point x="976.0" y="54.810196984433006"/>
+      <point x="934.810196984433" y="96.0"/>
+      <point x="884.0" y="96.0" type="curve"/>
+      <point x="884.0" y="96.0" type="line"/>
+      <point x="833.189803015567" y="96.0"/>
+      <point x="792.0" y="54.810196984433006"/>
+      <point x="792.0" y="4.0" type="curve"/>
+      <point x="792.0" y="-1676.0" type="line"/>
+      <point x="792.0" y="-1726.810196984433"/>
+      <point x="833.189803015567" y="-1768.0"/>
+      <point x="884.0" y="-1768.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

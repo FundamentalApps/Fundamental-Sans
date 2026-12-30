@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adieresismacron" format="2">
+  <advance width="5396"/>
+  <unicode hex="01DF"/>
+  <anchor x="2292.156783547444" y="0" name="bottom"/>
+  <anchor x="4624.096686904619" y="0" name="bottomr"/>
+  <anchor x="4624.096686904619" y="0" name="ogonek"/>
+  <anchor x="3801.4586219376147" y="7430.4" name="top"/>
+  <anchor x="5364.096686904619" y="4472" name="topr"/>
+  <outline>
+    <component base="a"/>
+    <component base="dieresismacroncomb.lc" xOffset="53.577381519093706"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dieresismacroncomb.lc</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

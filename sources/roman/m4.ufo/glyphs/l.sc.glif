@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l.sc" format="2">
+  <advance width="4112"/>
+  <unicode hex="029F"/>
+  <outline>
+    <contour>
+      <point x="3851.624822637759" y="0.0" type="line"/>
+      <point x="3851.624822637759" y="0.0"/>
+      <point x="3851.624822637759" y="0.0"/>
+      <point x="3851.624822637759" y="0.0" type="curve"/>
+      <point x="3851.624822637759" y="1200.0" type="line"/>
+      <point x="3851.624822637759" y="1200.0"/>
+      <point x="3851.624822637759" y="1200.0"/>
+      <point x="3851.624822637759" y="1200.0" type="curve"/>
+      <point x="2051.624822637759" y="1200.0" type="line"/>
+      <point x="2051.624822637759" y="4472.0" type="line"/>
+      <point x="2051.624822637759" y="4472.0"/>
+      <point x="2051.624822637759" y="4472.0"/>
+      <point x="2051.624822637759" y="4472.0" type="curve"/>
+      <point x="443.6248226377587" y="4472.0" type="line"/>
+      <point x="443.6248226377587" y="4472.0"/>
+      <point x="443.6248226377587" y="4472.0"/>
+      <point x="443.6248226377587" y="4472.0" type="curve"/>
+      <point x="443.6248226377587" y="0.0" type="line"/>
+      <point x="443.6248226377587" y="0.0"/>
+      <point x="443.6248226377587" y="0.0"/>
+      <point x="443.6248226377587" y="0.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

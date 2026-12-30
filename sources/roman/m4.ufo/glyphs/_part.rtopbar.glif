@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.rtopbar" format="2">
+  <advance width="4592"/>
+  <anchor x="4080" y="5960" name="_topbar"/>
+  <outline>
+    <contour>
+      <point x="4080.0" y="5960.0" type="line"/>
+      <point x="4080.0" y="5960.0"/>
+      <point x="4080.0" y="5960.0"/>
+      <point x="4080.0" y="5960.0" type="curve"/>
+      <point x="512.0" y="5960.0" type="line"/>
+      <point x="512.0" y="5960.0"/>
+      <point x="512.0" y="5960.0"/>
+      <point x="512.0" y="5960.0" type="curve"/>
+      <point x="512.0" y="4792.0" type="line"/>
+      <point x="512.0" y="4792.0"/>
+      <point x="512.0" y="4792.0"/>
+      <point x="512.0" y="4792.0" type="curve"/>
+      <point x="3280.0" y="4792.0" type="line"/>
+      <point x="3280.0" y="4792.0"/>
+      <point x="3280.0" y="4792.0"/>
+      <point x="3280.0" y="4792.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

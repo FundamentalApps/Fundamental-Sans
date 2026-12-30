@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorntilde" format="2">
+  <advance width="5312"/>
+  <unicode hex="1EE1"/>
+  <anchor x="2202.8429615659275" y="0" name="bottom"/>
+  <anchor x="2550.5964402990203" y="2112" name="center"/>
+  <anchor x="4958.259916273089" y="2112" name="ogonek"/>
+  <anchor x="3239.9203212774437" y="5869.0488" name="top"/>
+  <anchor x="2914.3660551622615" y="4320" name="tophorn"/>
+  <outline>
+    <component base="ohorn"/>
+    <component base="tildecomb" xScale="0.7276" yScale="0.7939" xOffset="1275.4668836574751" yOffset="1112.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>tildecomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abrevehookabove" format="2">
+  <advance width="4836"/>
+  <unicode hex="1EB3"/>
+  <anchor x="1958.5532081936058" y="0" name="bottom"/>
+  <anchor x="3912.2467365429475" y="0" name="bottomr"/>
+  <anchor x="3912.2467365429475" y="0" name="ogonek"/>
+  <anchor x="2679.680077051798" y="4224" name="top"/>
+  <anchor x="4612.2467365429475" y="4224" name="topr"/>
+  <outline>
+    <component base="a"/>
+    <component base="brevecomb_hookabovecomb" xOffset="727.5617499043765"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>brevecomb_hookabovecomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

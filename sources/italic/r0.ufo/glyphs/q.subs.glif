@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="q.subs" format="2">
+  <advance width="3296"/>
+  <unicode hex="E0AE"/>
+  <anchor x="1916.0" y="-1996" name="bottom"/>
+  <anchor x="2004.0000000000002" y="-1468" name="cross"/>
+  <anchor x="1472.0" y="1196" name="top"/>
+  <anchor x="2544.0" y="1196" name="topr"/>
+  <outline>
+    <component base="q.sups" xOffset="-796.0" yOffset="-4800.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>q.sups</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

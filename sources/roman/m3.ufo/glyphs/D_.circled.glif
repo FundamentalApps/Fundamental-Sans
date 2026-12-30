@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="D.circled" format="2">
+  <advance width="11384"/>
+  <unicode hex="24B9"/>
+  <anchor x="5548.0" y="0" name="bottom"/>
+  <anchor x="4588.0" y="2980" name="cross"/>
+  <anchor x="5524.0" y="5960" name="top"/>
+  <anchor x="3780.0" y="5960" name="topl"/>
+  <outline>
+    <component base="largeCircle"/>
+    <component base="D" xOffset="3077.10555267334"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>D</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

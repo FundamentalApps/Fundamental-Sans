@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar" format="2">
+  <advance width="4748"/>
+  <unicode hex="0127"/>
+  <anchor x="2372.102958679199" y="0" name="bottom"/>
+  <anchor x="940.1029586791992" y="0" name="cedilla"/>
+  <anchor x="1280.1029586791992" y="5216" name="cross"/>
+  <anchor x="3440.102958679199" y="0" name="lfthook"/>
+  <anchor x="944.1029586791992" y="5960" name="top"/>
+  <outline>
+    <component base="h"/>
+    <component base="crossbar" xOffset="-571.8970413208008" yOffset="2236"/>
+  </outline>
+</glyph>

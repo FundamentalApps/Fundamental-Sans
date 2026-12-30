@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rdblgrave" format="2">
+  <advance width="5192"/>
+  <unicode hex="0210"/>
+  <anchor x="2604.5373458862305" y="0" name="bottom"/>
+  <anchor x="2500.5373458862305" y="7720" name="top"/>
+  <outline>
+    <component base="R"/>
+    <component base="dblgravecmb" xOffset="68.53734588623047" yOffset="1488"/>
+  </outline>
+</glyph>

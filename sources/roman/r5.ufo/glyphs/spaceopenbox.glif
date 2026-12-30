@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="spaceopenbox" format="2">
+  <advance width="6352"/>
+  <unicode hex="2423"/>
+  <outline>
+    <contour>
+      <point x="5320.0" y="-1432.0" type="line"/>
+      <point x="5629.279459905244" y="-1432.0"/>
+      <point x="5880.0" y="-1181.2794599052445"/>
+      <point x="5880.0" y="-872.0000000000001" type="curve"/>
+      <point x="5880.0" y="35.20000000000016" type="line"/>
+      <point x="5880.0" y="362.15257189982987"/>
+      <point x="5614.95257189983" y="627.2"/>
+      <point x="5288.0" y="627.2" type="curve"/>
+      <point x="5288.0" y="627.2" type="line"/>
+      <point x="4961.04742810017" y="627.2"/>
+      <point x="4696.0" y="362.1525718998298"/>
+      <point x="4696.0" y="35.19999999999993" type="curve"/>
+      <point x="4696.0" y="-312.0" type="line"/>
+      <point x="1648.0" y="-312.0" type="line"/>
+      <point x="1648.0" y="39.200000000000045" type="line"/>
+      <point x="1648.0" y="363.94343290050665"/>
+      <point x="1384.7434329005066" y="627.2"/>
+      <point x="1060.0" y="627.2" type="curve"/>
+      <point x="1060.0" y="627.2" type="line"/>
+      <point x="735.2565670994934" y="627.2"/>
+      <point x="472.0" y="363.94343290050665"/>
+      <point x="472.0" y="39.200000000000045" type="curve"/>
+      <point x="472.0" y="-872.0000000000001" type="line"/>
+      <point x="472.0" y="-1181.2794599052445"/>
+      <point x="722.7205400947556" y="-1432.0"/>
+      <point x="1032.0" y="-1432.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

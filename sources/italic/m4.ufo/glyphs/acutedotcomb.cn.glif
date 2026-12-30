@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutedotcomb.cn" format="2">
+  <advance width="3080"/>
+  <anchor x="2328.0" y="5960" name="_top"/>
+  <outline>
+    <contour>
+      <point x="2844.0" y="6632.0" type="line"/>
+      <point x="2844.0" y="6632.0"/>
+      <point x="2844.0" y="6632.0"/>
+      <point x="2844.0" y="6632.0" type="curve"/>
+      <point x="3812.0" y="7632.0" type="line"/>
+      <point x="3812.0" y="7632.0"/>
+      <point x="3812.0" y="7632.0"/>
+      <point x="3812.0" y="7632.0" type="curve"/>
+      <point x="2892.0" y="7632.0" type="line"/>
+      <point x="2892.0" y="7632.0"/>
+      <point x="2892.0" y="7632.0"/>
+      <point x="2892.0" y="7632.0" type="curve"/>
+      <point x="2116.0" y="6632.0" type="line"/>
+      <point x="2116.0" y="6632.0"/>
+      <point x="2116.0" y="6632.0"/>
+      <point x="2116.0" y="6632.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1024.0" y="7464" type="curve" smooth="yes"/>
+      <point x="976.513605611445" y="7183.10244"/>
+      <point x="1219.991643296451" y="6960"/>
+      <point x="1572.0" y="6960" type="curve" smooth="yes"/>
+      <point x="1925.520483296451" y="6960"/>
+      <point x="2232.513605611445" y="7183.10244"/>
+      <point x="2280.0" y="7464" type="curve" smooth="yes"/>
+      <point x="2323.8125059078343" y="7738.86744"/>
+      <point x="2089.99099294635" y="7960"/>
+      <point x="1736.0" y="7960" type="curve" smooth="yes"/>
+      <point x="1384.4621529463498" y="7960"/>
+      <point x="1067.8125059078343" y="7738.86744"/>
+    </contour>
+  </outline>
+</glyph>

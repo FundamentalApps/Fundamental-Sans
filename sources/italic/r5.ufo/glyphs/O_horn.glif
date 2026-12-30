@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohorn" format="2">
+  <advance width="6372"/>
+  <unicode hex="01A0"/>
+  <anchor x="2839.0700740728817" y="0" name="bottom"/>
+  <anchor x="3330.9267375277436" y="2980" name="center"/>
+  <anchor x="6397.0244035691285" y="3572" name="ogonek"/>
+  <anchor x="1316.7200725078583" y="5960" name="tonos"/>
+  <anchor x="3822.783400982605" y="5960" name="top"/>
+  <anchor x="3838.7949150112663" y="6056" name="tophorn"/>
+  <outline>
+    <contour>
+      <point x="4364.639697366923" y="5128.0"/>
+      <point x="4992.590226862862" y="5032.0"/>
+      <point x="5550.590226862862" y="5032.0" type="curve"/>
+      <point x="6123.158608599749" y="5032.0"/>
+      <point x="6638.577174335652" y="5352.40728"/>
+      <point x="6722.590226862862" y="5880.0" type="curve"/>
+      <point x="6851.688351111308" y="6660.112935202597" type="line"/>
+      <point x="6894.808070413286" y="6920.836819354093"/>
+      <point x="6718.42399740085" y="7132.172571619052"/>
+      <point x="6457.700109729825" y="7132.172571619052" type="curve"/>
+      <point x="6457.700109729825" y="7132.172571619052" type="line"/>
+      <point x="6196.560969241369" y="7132.172571619052"/>
+      <point x="5949.925074629741" y="6920.188397986"/>
+      <point x="5907.238961968597" y="6659.049826411942" type="curve"/>
+      <point x="5844.809797451836" y="6280.0" type="line"/>
+      <point x="5815.551342382804" y="6103.264"/>
+      <point x="5648.570140980657" y="5960.0"/>
+      <point x="5471.834140980657" y="5960.0" type="curve"/>
+      <point x="4606.754509312267" y="5960.0"/>
+      <point x="4343.725459359185" y="6056.0"/>
+      <point x="3834.365699709969" y="6056.0" type="curve"/>
+      <point x="3678.1113256658064" y="5128.0" type="line"/>
+    </contour>
+    <component base="O"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

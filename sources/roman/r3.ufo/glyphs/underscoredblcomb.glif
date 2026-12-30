@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscoredblcomb" format="2">
+  <unicode hex="EEC9"/>
+  <outline>
+    <contour>
+      <point x="-4032.0" y="-336.0" type="line"/>
+      <point x="-4208.731119945854" y="-336.0"/>
+      <point x="-4352.0" y="-479.26888005414605"/>
+      <point x="-4352.0" y="-656.0" type="curve"/>
+      <point x="-4352.0" y="-656.0" type="line"/>
+      <point x="-4352.0" y="-832.731119945854"/>
+      <point x="-4208.731119945854" y="-976.0"/>
+      <point x="-4032.0" y="-976.0" type="curve"/>
+      <point x="-952.0" y="-976.0" type="line"/>
+      <point x="-775.268880054146" y="-976.0"/>
+      <point x="-632.0" y="-832.731119945854"/>
+      <point x="-632.0" y="-656.0" type="curve"/>
+      <point x="-632.0" y="-656.0" type="line"/>
+      <point x="-632.0" y="-479.26888005414605"/>
+      <point x="-775.268880054146" y="-336.0"/>
+      <point x="-952.0" y="-336.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-4032.0" y="-1360.0" type="line"/>
+      <point x="-4208.731119945854" y="-1360.0"/>
+      <point x="-4352.0" y="-1503.268880054146"/>
+      <point x="-4352.0" y="-1680.0" type="curve"/>
+      <point x="-4352.0" y="-1680.0" type="line"/>
+      <point x="-4352.0" y="-1856.731119945854"/>
+      <point x="-4208.731119945854" y="-2000.0"/>
+      <point x="-4032.0" y="-2000.0" type="curve"/>
+      <point x="-952.0" y="-2000.0" type="line"/>
+      <point x="-775.268880054146" y="-2000.0"/>
+      <point x="-632.0" y="-1856.731119945854"/>
+      <point x="-632.0" y="-1680.0" type="curve"/>
+      <point x="-632.0" y="-1680.0" type="line"/>
+      <point x="-632.0" y="-1503.268880054146"/>
+      <point x="-775.268880054146" y="-1360.0"/>
+      <point x="-952.0" y="-1360.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

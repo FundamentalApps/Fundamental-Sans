@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tdotbelow" format="2">
+  <advance width="4824"/>
+  <unicode hex="1E6C"/>
+  <anchor x="2440.969207763672" y="0" name="bottom"/>
+  <anchor x="2800.969207763672" y="0" name="bottomr"/>
+  <anchor x="2444.969207763672" y="0" name="cedilla"/>
+  <anchor x="2440.969207763672" y="3072" name="cross"/>
+  <anchor x="2800.969207763672" y="0" name="cyrtic"/>
+  <anchor x="2600.969207763672" y="0" name="right"/>
+  <anchor x="2440.969207763672" y="5960" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="dotbelow" xOffset="1592.9692077636719"/>
+  </outline>
+</glyph>

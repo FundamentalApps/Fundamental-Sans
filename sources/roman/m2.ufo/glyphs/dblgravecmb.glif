@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dblgravecmb" format="2">
+  <unicode hex="030F"/>
+  <anchor x="2432" y="4472" name="_top"/>
+  <anchor x="2432" y="6232" name="top"/>
+  <outline>
+    <contour>
+      <point x="3384.0" y="5056.0" type="line"/>
+      <point x="3384.0" y="5056.0"/>
+      <point x="3384.0" y="5056.0"/>
+      <point x="3384.0" y="5056.0" type="curve"/>
+      <point x="2916.0" y="6232.0" type="line"/>
+      <point x="2916.0" y="6232.0"/>
+      <point x="2916.0" y="6232.0"/>
+      <point x="2916.0" y="6232.0" type="curve"/>
+      <point x="2116.0" y="6232.0" type="line"/>
+      <point x="2116.0" y="6232.0"/>
+      <point x="2116.0" y="6232.0"/>
+      <point x="2116.0" y="6232.0" type="curve"/>
+      <point x="2796.0" y="5056.0" type="line"/>
+      <point x="2796.0" y="5056.0"/>
+      <point x="2796.0" y="5056.0"/>
+      <point x="2796.0" y="5056.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2076.0" y="5056.0" type="line"/>
+      <point x="2076.0" y="5056.0"/>
+      <point x="2076.0" y="5056.0"/>
+      <point x="2076.0" y="5056.0" type="curve"/>
+      <point x="1404.0" y="6232.0" type="line"/>
+      <point x="1404.0" y="6232.0"/>
+      <point x="1404.0" y="6232.0"/>
+      <point x="1404.0" y="6232.0" type="curve"/>
+      <point x="600.0" y="6232.0" type="line"/>
+      <point x="600.0" y="6232.0"/>
+      <point x="600.0" y="6232.0"/>
+      <point x="600.0" y="6232.0" type="curve"/>
+      <point x="1484.0" y="5056.0" type="line"/>
+      <point x="1484.0" y="5056.0"/>
+      <point x="1484.0" y="5056.0"/>
+      <point x="1484.0" y="5056.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>1016</integer>
+    </dict>
+  </lib>
+</glyph>

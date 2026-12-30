@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sacutedotaccent" format="2">
+  <advance width="3856"/>
+  <unicode hex="1E65"/>
+  <anchor x="1603.0776917934418" y="0" name="bottom"/>
+  <anchor x="1631.0776917934418" y="0" name="cedilla"/>
+  <anchor x="167.07769179344177" y="1264" name="rthook"/>
+  <anchor x="2299.0776917934418" y="4224" name="top"/>
+  <anchor x="2883.0776917934418" y="7752" name="mkmktop_acc"/>
+  <outline>
+    <component base="s"/>
+    <component base="acutedotcomb.lc" xOffset="1335.0776917934418"/>
+  </outline>
+</glyph>

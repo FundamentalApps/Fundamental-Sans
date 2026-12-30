@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twostroke" format="2">
+  <advance width="5378"/>
+  <unicode hex="01BB"/>
+  <anchor x="3148.254535675049" y="2692" name="cross"/>
+  <anchor x="3212.254535675049" y="5960" name="top"/>
+  <outline>
+    <component base="two"/>
+    <component base="crossbar.uc" xOffset="1078.2545356750488" yOffset="-288.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>two</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

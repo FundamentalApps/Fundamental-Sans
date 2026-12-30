@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gacute" format="2">
+  <advance width="5896"/>
+  <unicode hex="01F4"/>
+  <anchor x="2898.71592718924" y="0" name="bottom"/>
+  <anchor x="4181.941015853882" y="1416" name="cross"/>
+  <anchor x="2898.71592718924" y="7696" name="top"/>
+  <anchor x="5285.941015853882" y="4096" name="topr"/>
+  <outline>
+    <component base="G"/>
+    <component base="acutecomb" xOffset="2394.825018988985" yOffset="1736"/>
+  </outline>
+</glyph>

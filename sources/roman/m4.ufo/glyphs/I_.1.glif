@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="I.1" format="2">
+  <advance width="4152"/>
+  <unicode hex="E00C"/>
+  <anchor x="2076" y="0" name="bottom"/>
+  <anchor x="2068" y="3152" name="cross"/>
+  <anchor x="3920" y="0" name="ogonek"/>
+  <anchor x="4024" y="0" name="right"/>
+  <anchor x="232" y="5960" name="tonos"/>
+  <anchor x="2076" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="3920.0" y="0.0" type="line"/>
+      <point x="3920.0" y="0.0"/>
+      <point x="3920.0" y="0.0"/>
+      <point x="3920.0" y="0.0" type="curve"/>
+      <point x="3920.0" y="1304.0" type="line"/>
+      <point x="3920.0" y="1304.0"/>
+      <point x="3920.0" y="1304.0"/>
+      <point x="3920.0" y="1304.0" type="curve"/>
+      <point x="2884.0" y="1304.0" type="line"/>
+      <point x="2884.0" y="4656.0" type="line"/>
+      <point x="3920.0" y="4656.0" type="line"/>
+      <point x="3920.0" y="4656.0"/>
+      <point x="3920.0" y="4656.0"/>
+      <point x="3920.0" y="4656.0" type="curve"/>
+      <point x="3920.0" y="5960.0" type="line"/>
+      <point x="3920.0" y="5960.0"/>
+      <point x="3920.0" y="5960.0"/>
+      <point x="3920.0" y="5960.0" type="curve"/>
+      <point x="232.0" y="5960.0" type="line"/>
+      <point x="232.0" y="5960.0"/>
+      <point x="232.0" y="5960.0"/>
+      <point x="232.0" y="5960.0" type="curve"/>
+      <point x="232.0" y="4656.0" type="line"/>
+      <point x="232.0" y="4656.0"/>
+      <point x="232.0" y="4656.0"/>
+      <point x="232.0" y="4656.0" type="curve"/>
+      <point x="1268.0" y="4656.0" type="line"/>
+      <point x="1268.0" y="1304.0" type="line"/>
+      <point x="232.0" y="1304.0" type="line"/>
+      <point x="232.0" y="1304.0"/>
+      <point x="232.0" y="1304.0"/>
+      <point x="232.0" y="1304.0" type="curve"/>
+      <point x="232.0" y="0.0" type="line"/>
+      <point x="232.0" y="0.0"/>
+      <point x="232.0" y="0.0"/>
+      <point x="232.0" y="0.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

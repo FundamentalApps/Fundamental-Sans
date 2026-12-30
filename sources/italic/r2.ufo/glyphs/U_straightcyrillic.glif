@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ustraightcyrillic" format="2">
+  <advance width="5488"/>
+  <unicode hex="04AE"/>
+  <anchor x="2386.699701309204" y="0.0" name="bottom"/>
+  <anchor x="2642.699701309204" y="1552.0" name="cross"/>
+  <anchor x="2766.699701309204" y="0.0" name="ogonek"/>
+  <anchor x="802.6997013092041" y="5960.0" name="tonos"/>
+  <anchor x="3374.699701309204" y="5960.0" name="top"/>
+  <outline>
+    <component base="Y"/>
+  </outline>
+</glyph>

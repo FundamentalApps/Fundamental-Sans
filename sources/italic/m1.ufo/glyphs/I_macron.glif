@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Imacron" format="2">
+  <advance width="1868"/>
+  <unicode hex="012A"/>
+  <anchor x="564.8434753417969" y="0" name="bottom"/>
+  <anchor x="1072.8434753417969" y="3072" name="cross"/>
+  <anchor x="656.8434753417969" y="0" name="ogonek"/>
+  <anchor x="688.8434753417969" y="0" name="right"/>
+  <anchor x="1460.8434753417969" y="5960" name="tonos"/>
+  <anchor x="1780.8434753417969" y="7340" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="macroncomb" xOffset="-335.1565246582031" yOffset="1736.0"/>
+  </outline>
+</glyph>

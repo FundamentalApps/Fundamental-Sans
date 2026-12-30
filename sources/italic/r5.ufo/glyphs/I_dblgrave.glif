@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idblgrave" format="2">
+  <advance width="2232"/>
+  <unicode hex="0208"/>
+  <anchor x="770.4084968566895" y="0" name="bottom"/>
+  <anchor x="1294.4084968566895" y="3152" name="cross"/>
+  <anchor x="1602.4084968566895" y="0" name="ogonek"/>
+  <anchor x="1706.4084968566895" y="0" name="right"/>
+  <anchor x="926.4084968566895" y="5960" name="tonos"/>
+  <anchor x="2058.4084968566895" y="7764" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="dblgravecmb" xOffset="-1245.5915031433105" yOffset="1736.0"/>
+  </outline>
+</glyph>

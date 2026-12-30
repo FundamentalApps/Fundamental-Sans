@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni024D" format="2">
+  <advance width="3636"/>
+  <unicode hex="024D"/>
+  <anchor x="873.1272964477539" y="0" name="bottom"/>
+  <anchor x="1665.127296447754" y="0" name="bottomr"/>
+  <anchor x="1213.127296447754" y="2144" name="cross"/>
+  <anchor x="2317.127296447754" y="4472" name="top"/>
+  <outline>
+    <component base="r"/>
+    <component base="crossbar" xOffset="-990.8727035522461" yOffset="-836.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>crossbar</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

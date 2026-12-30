@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbar.ss02" format="2">
+  <advance width="3608"/>
+  <unicode hex="E052"/>
+  <anchor x="2032.0" y="0" name="bottom"/>
+  <anchor x="2608.0" y="2980" name="centerr"/>
+  <anchor x="1808.0" y="3152" name="cross"/>
+  <anchor x="3080.0" y="5960" name="raccent"/>
+  <anchor x="1808.0" y="5960" name="top"/>
+  <outline>
+    <component base="l.ss02" xOffset="664"/>
+    <component base="crossbar" xOffset="-176.0" yOffset="172"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>l.ss02</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>crossbar</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

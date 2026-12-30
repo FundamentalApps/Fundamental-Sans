@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tdieresis.ss07" format="2">
+  <advance width="2564"/>
+  <unicode hex="E25E"/>
+  <anchor x="1239.0358848571777" y="0" name="bottom"/>
+  <anchor x="1295.0358848571777" y="0" name="cedilla"/>
+  <anchor x="2039.0358848571777" y="0" name="lfthook"/>
+  <anchor x="2023.0358848571777" y="7112" name="top"/>
+  <anchor x="2671.0358848571777" y="5960" name="raccent"/>
+  <outline>
+    <component base="t"/>
+    <component base="dieresiscomb.ss07" xOffset="-852.9641151428224" yOffset="1152.0"/>
+  </outline>
+</glyph>

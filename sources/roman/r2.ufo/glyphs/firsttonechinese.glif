@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="firsttonechinese" format="2">
+  <advance width="3904"/>
+  <unicode hex="02C9"/>
+  <anchor x="1956.0" y="4472" name="_top"/>
+  <anchor x="1956.0" y="5964" name="top"/>
+  <outline>
+    <component base="macroncomb"/>
+  </outline>
+</glyph>

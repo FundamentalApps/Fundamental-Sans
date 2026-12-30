@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pacute" format="2">
+  <advance width="5112"/>
+  <unicode hex="1E54"/>
+  <anchor x="566.8944473266602" y="5960" name="tonos"/>
+  <anchor x="2574.89444732666" y="7696" name="top"/>
+  <anchor x="702.8944473266602" y="5960" name="topl"/>
+  <outline>
+    <component base="P"/>
+    <component base="acutecomb" xOffset="1918.8944473266602" yOffset="1736"/>
+  </outline>
+</glyph>

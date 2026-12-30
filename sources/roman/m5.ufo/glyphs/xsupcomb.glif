@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="xsupcomb" format="2">
+  <advance width="56"/>
+  <unicode hex="EECA"/>
+  <outline>
+    <contour>
+      <point x="-1976.0" y="6456.0" type="line"/>
+      <point x="-1976.0" y="6456.0"/>
+      <point x="-1976.0" y="6456.0"/>
+      <point x="-1976.0" y="6456.0" type="curve"/>
+      <point x="-2424.0" y="6904.0" type="line"/>
+      <point x="-2424.0" y="6904.0"/>
+      <point x="-2424.0" y="6904.0"/>
+      <point x="-2424.0" y="6904.0" type="curve"/>
+      <point x="-3872.0" y="5536.0" type="line"/>
+      <point x="-3872.0" y="5536.0"/>
+      <point x="-3872.0" y="5536.0"/>
+      <point x="-3872.0" y="5536.0" type="curve"/>
+      <point x="-3416.0" y="5096.0" type="line"/>
+      <point x="-3416.0" y="5096.0"/>
+      <point x="-3416.0" y="5096.0"/>
+      <point x="-3416.0" y="5096.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-1976.0" y="5528.0" type="line"/>
+      <point x="-1976.0" y="5528.0"/>
+      <point x="-1976.0" y="5528.0"/>
+      <point x="-1976.0" y="5528.0" type="curve"/>
+      <point x="-3400.0" y="6912.0" type="line"/>
+      <point x="-3400.0" y="6912.0"/>
+      <point x="-3400.0" y="6912.0"/>
+      <point x="-3400.0" y="6912.0" type="curve"/>
+      <point x="-3872.0" y="6472.0" type="line"/>
+      <point x="-3872.0" y="6472.0"/>
+      <point x="-3872.0" y="6472.0"/>
+      <point x="-3872.0" y="6472.0" type="curve"/>
+      <point x="-2440.0" y="5088.0" type="line"/>
+      <point x="-2440.0" y="5088.0"/>
+      <point x="-2440.0" y="5088.0"/>
+      <point x="-2440.0" y="5088.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

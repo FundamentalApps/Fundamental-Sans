@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cdotaccent" format="2">
+  <advance width="4924"/>
+  <unicode hex="010B"/>
+  <anchor x="2594.0520454057396" y="0" name="bottom"/>
+  <anchor x="2594.0520454057396" y="0" name="cedilla"/>
+  <anchor x="2594.0520454057396" y="2236" name="center"/>
+  <anchor x="2594.0520454057396" y="6400" name="top"/>
+  <anchor x="4772.165242462158" y="2828" name="topr"/>
+  <outline>
+    <component base="c"/>
+    <component base="dotaccentcomb" xOffset="1258.0520454057396"/>
+  </outline>
+</glyph>

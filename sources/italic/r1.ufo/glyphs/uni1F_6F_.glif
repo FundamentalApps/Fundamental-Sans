@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F6F" format="2">
+  <advance width="7380"/>
+  <unicode hex="1F6F"/>
+  <anchor x="4106.811377581953" y="0" name="bottom"/>
+  <anchor x="3070.811377581953" y="5960" name="tonos"/>
+  <anchor x="5094.811377581952" y="5960" name="top"/>
+  <outline>
+    <component base="Omega" xOffset="1536.0"/>
+    <component base="uni1FDF.tonos" xOffset="330.8113775819528" yOffset="-8.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Omega</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>uni1FDF.tonos</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

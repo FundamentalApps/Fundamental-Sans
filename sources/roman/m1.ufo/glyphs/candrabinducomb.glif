@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="candrabinducomb" format="2">
+  <unicode hex="EEB0"/>
+  <outline>
+    <contour>
+      <point x="-1758.5686848027838" y="5592.599801955193"/>
+      <point x="-1688.0" y="5761.864470074845"/>
+      <point x="-1688.0" y="5960.0" type="curve"/>
+      <point x="-1688.0" y="5960.0"/>
+      <point x="-1688.0" y="5960.0"/>
+      <point x="-1688.0" y="5960.0" type="curve"/>
+      <point x="-1780.0" y="5960.0" type="line"/>
+      <point x="-1840.3654371027715" y="5960.0"/>
+      <point x="-1872.0" y="5960.0"/>
+      <point x="-1872.0" y="5960.0" type="curve"/>
+      <point x="-1872.0" y="5960.0"/>
+      <point x="-1872.782493125" y="5851.88028125"/>
+      <point x="-1905.6949587499998" y="5764.2563375" type="curve"/>
+      <point x="-1932.02493125" y="5694.1571825"/>
+      <point x="-1973.02609715" y="5634.6563375"/>
+      <point x="-2025.99416021" y="5588.4910193" type="curve"/>
+      <point x="-2105.4462548" y="5519.243042"/>
+      <point x="-2211.823868" y="5480.0"/>
+      <point x="-2336.0" y="5480.0" type="curve"/>
+      <point x="-2336.0" y="5480.0"/>
+      <point x="-2336.0" y="5480.0"/>
+      <point x="-2336.0" y="5480.0" type="curve"/>
+      <point x="-2336.0" y="5480.0"/>
+      <point x="-2336.0" y="5480.0"/>
+      <point x="-2336.0" y="5480.0" type="curve"/>
+      <point x="-2462.079686" y="5480.0"/>
+      <point x="-2569.4576546" y="5519.243042"/>
+      <point x="-2649.798815045" y="5588.4910193" type="curve"/>
+      <point x="-2703.359588675" y="5634.6563375"/>
+      <point x="-2744.904003125" y="5694.1571825"/>
+      <point x="-2771.962401875" y="5764.2563375" type="curve"/>
+      <point x="-2805.7854003125003" y="5851.88028125"/>
+      <point x="-2808.0" y="5960.0"/>
+      <point x="-2808.0" y="5960.0" type="curve"/>
+      <point x="-2808.0" y="5960.0"/>
+      <point x="-2837.991829330503" y="5960.0"/>
+      <point x="-2900.0" y="5960.0" type="curve"/>
+      <point x="-2992.0" y="5960.0" type="line"/>
+      <point x="-2992.0" y="5960.0"/>
+      <point x="-2992.0" y="5960.0"/>
+      <point x="-2992.0" y="5960.0" type="curve"/>
+      <point x="-2992.0" y="5771.424460616539"/>
+      <point x="-2927.609390611538" y="5609.000971574109"/>
+      <point x="-2817.0930851343587" y="5492.001347471012" type="curve"/>
+      <point x="-2700.746152837255" y="5368.829049179512"/>
+      <point x="-2533.2781322805013" y="5296.0"/>
+      <point x="-2336.0" y="5296.0" type="curve"/>
+      <point x="-2151.165470713305" y="5296.0"/>
+      <point x="-1992.371622092116" y="5361.983734158099"/>
+      <point x="-1878.2397611776814" y="5474.559911684388" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-2336" y="5768" type="curve" smooth="yes"/>
+      <point x="-2236" y="5764"/>
+      <point x="-2152" y="5852"/>
+      <point x="-2152" y="5952" type="curve" smooth="yes"/>
+      <point x="-2152" y="6052"/>
+      <point x="-2236" y="6136"/>
+      <point x="-2336" y="6136" type="curve" smooth="yes"/>
+      <point x="-2440" y="6136"/>
+      <point x="-2528" y="6052"/>
+      <point x="-2528" y="5952" type="curve" smooth="yes"/>
+      <point x="-2528" y="5852"/>
+      <point x="-2440" y="5764"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

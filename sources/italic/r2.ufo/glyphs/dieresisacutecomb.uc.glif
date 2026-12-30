@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresisacutecomb.uc" format="2">
+  <advance width="4800"/>
+  <unicode hex="E121"/>
+  <anchor x="3588.0" y="9052" name="top"/>
+  <anchor x="3016.0" y="5960" name="_top"/>
+  <outline>
+    <component base="dieresisacutecomb.lc" xOffset="248.0" yOffset="1488.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>dieresisacutecomb.lc</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

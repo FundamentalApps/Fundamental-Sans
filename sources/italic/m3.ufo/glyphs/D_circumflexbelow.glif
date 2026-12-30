@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dcircumflexbelow" format="2">
+  <advance width="5732"/>
+  <unicode hex="1E12"/>
+  <anchor x="2109.015556335449" y="0" name="bottom"/>
+  <anchor x="1645.0155563354492" y="2980" name="cross"/>
+  <anchor x="3073.015556335449" y="5960" name="top"/>
+  <anchor x="1329.0155563354492" y="5960" name="topl"/>
+  <outline>
+    <component base="D"/>
+    <component base="circumflexsubcomb" xOffset="4721.015556335449"/>
+  </outline>
+</glyph>

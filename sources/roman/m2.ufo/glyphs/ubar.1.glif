@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ubar.1" format="2">
+  <advance width="5200"/>
+  <unicode hex="EE28"/>
+  <anchor x="2620.0" y="0" name="bottom"/>
+  <anchor x="4412.0" y="1672" name="ogonek"/>
+  <anchor x="2620.0" y="4472" name="top"/>
+  <outline>
+    <contour>
+      <point x="80.0" y="2684.0" type="line"/>
+      <point x="80.0" y="2684.0"/>
+      <point x="80.0" y="2684.0"/>
+      <point x="80.0" y="2684.0" type="curve"/>
+      <point x="80.0" y="2132.0" type="line"/>
+      <point x="80.0" y="2132.0"/>
+      <point x="80.0" y="2132.0"/>
+      <point x="80.0" y="2132.0" type="curve"/>
+      <point x="5120.0" y="2132.0" type="line"/>
+      <point x="5120.0" y="2132.0"/>
+      <point x="5120.0" y="2132.0"/>
+      <point x="5120.0" y="2132.0" type="curve"/>
+      <point x="5120.0" y="2684.0" type="line"/>
+      <point x="5120.0" y="2684.0"/>
+      <point x="5120.0" y="2684.0"/>
+      <point x="5120.0" y="2684.0" type="curve"/>
+    </contour>
+    <component base="u.1" xOffset="200"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

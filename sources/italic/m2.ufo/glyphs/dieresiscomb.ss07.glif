@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscomb.ss07" format="2">
+  <unicode hex="E2BF"/>
+  <anchor x="2788.0" y="4472" name="_top"/>
+  <anchor x="3036.0" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="2460.0" y="5176.0" type="line"/>
+      <point x="2460.0" y="5176.0"/>
+      <point x="2460.0" y="5176.0"/>
+      <point x="2460.0" y="5176.0" type="curve"/>
+      <point x="2592.0" y="5960.0" type="line"/>
+      <point x="2592.0" y="5960.0"/>
+      <point x="2592.0" y="5960.0"/>
+      <point x="2592.0" y="5960.0" type="curve"/>
+      <point x="1808.0" y="5960.0" type="line"/>
+      <point x="1808.0" y="5960.0"/>
+      <point x="1808.0" y="5960.0"/>
+      <point x="1808.0" y="5960.0" type="curve"/>
+      <point x="1676.0" y="5176.0" type="line"/>
+      <point x="1676.0" y="5176.0"/>
+      <point x="1676.0" y="5176.0"/>
+      <point x="1676.0" y="5176.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="4140.0" y="5176.0" type="line"/>
+      <point x="4140.0" y="5176.0"/>
+      <point x="4140.0" y="5176.0"/>
+      <point x="4140.0" y="5176.0" type="curve"/>
+      <point x="4272.0" y="5960.0" type="line"/>
+      <point x="4272.0" y="5960.0"/>
+      <point x="4272.0" y="5960.0"/>
+      <point x="4272.0" y="5960.0" type="curve"/>
+      <point x="3488.0" y="5960.0" type="line"/>
+      <point x="3488.0" y="5960.0"/>
+      <point x="3488.0" y="5960.0"/>
+      <point x="3488.0" y="5960.0" type="curve"/>
+      <point x="3356.0" y="5176.0" type="line"/>
+      <point x="3356.0" y="5176.0"/>
+      <point x="3356.0" y="5176.0"/>
+      <point x="3356.0" y="5176.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>1211</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kacute" format="2">
+  <advance width="3340"/>
+  <unicode hex="1E31"/>
+  <anchor x="1618.292594909668" y="0.0" name="bottom"/>
+  <anchor x="1642.292594909668" y="7796.0" name="top"/>
+  <outline>
+    <component base="k"/>
+    <component base="acutecomb" xOffset="706.292594909668" yOffset="1736.0"/>
+  </outline>
+</glyph>

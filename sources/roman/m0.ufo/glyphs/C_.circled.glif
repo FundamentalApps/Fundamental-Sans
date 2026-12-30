@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="C.circled" format="2">
+  <advance width="11384"/>
+  <unicode hex="24B8"/>
+  <anchor x="5692.0" y="0" name="cedilla"/>
+  <anchor x="5668.0" y="2980" name="center"/>
+  <anchor x="5692.0" y="5960" name="top"/>
+  <anchor x="7972.0" y="4096" name="topr"/>
+  <outline>
+    <component base="largeCircle"/>
+    <component base="C" xOffset="2584.4660193878894"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>C</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

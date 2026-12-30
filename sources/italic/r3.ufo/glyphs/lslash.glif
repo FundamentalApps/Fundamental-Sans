@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash" format="2">
+  <advance width="1692"/>
+  <unicode hex="0142"/>
+  <anchor x="492.0" y="0" name="bottom"/>
+  <anchor x="836.0" y="0" name="bottomr"/>
+  <anchor x="1328.0" y="2980" name="centerr"/>
+  <anchor x="1000.0" y="3072" name="cross"/>
+  <anchor x="2400.0" y="5960" name="raccent"/>
+  <anchor x="1484.0" y="5960" name="top"/>
+  <outline>
+    <component base="l" xOffset="-48.00059509277344"/>
+    <component base="slashshort.lc" xOffset="-184.0"/>
+  </outline>
+</glyph>

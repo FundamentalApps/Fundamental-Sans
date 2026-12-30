@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Cstroke" format="2">
+  <advance width="6024"/>
+  <unicode hex="023B"/>
+  <anchor x="3188.1361863054976" y="0" name="cedilla"/>
+  <anchor x="3162.5509337602766" y="2980" name="center"/>
+  <anchor x="3188.1361863054976" y="5960" name="top"/>
+  <anchor x="5595.907581481933" y="4096" name="topr"/>
+  <outline>
+    <contour>
+      <point x="1516.5036546216245" y="-856.0" type="line"/>
+      <point x="1555.9767952549598" y="-856.0"/>
+      <point x="1591.6413111695717" y="-832.445473982577"/>
+      <point x="1607.1374023297653" y="-796.1412043960114" type="curve"/>
+      <point x="4798.2366440636915" y="6679.971703805676" type="line"/>
+      <point x="4824.124782309271" y="6740.622479555891"/>
+      <point x="4779.625494499226" y="6808.0"/>
+      <point x="4713.680727451908" y="6808.0" type="curve"/>
+      <point x="4713.680727451908" y="6808.0" type="line"/>
+      <point x="4676.908943954936" y="6808.0"/>
+      <point x="4643.674186164518" y="6786.0889839317415"/>
+      <point x="4629.183605424384" y="6752.292724799082" type="curve"/>
+      <point x="1425.9329276189521" y="-718.621789630444" type="line"/>
+      <point x="1398.051155220406" y="-783.65021202136"/>
+      <point x="1445.7499342195447" y="-856.0"/>
+      <point x="1516.5036546216245" y="-856.0" type="curve"/>
+    </contour>
+    <component base="C"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

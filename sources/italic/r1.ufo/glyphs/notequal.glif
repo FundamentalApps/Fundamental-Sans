@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="notequal" format="2">
+  <advance width="4892"/>
+  <unicode hex="2260"/>
+  <outline>
+    <contour>
+      <point x="1185.609663644767" y="242.79991195578287" type="line"/>
+      <point x="1151.8513478922375" y="184.38066178069505"/>
+      <point x="1184.1771542222255" y="120.21717916241964"/>
+      <point x="1247.367310174855" y="120.21717916241964" type="curve"/>
+      <point x="1247.367310174855" y="120.21717916241964" type="line"/>
+      <point x="1283.316536968931" y="120.21717916241964"/>
+      <point x="1319.3052374508259" y="141.9032651826518"/>
+      <point x="1338.5105287003596" y="175.13829747563184" type="curve"/>
+      <point x="3787.5290915191385" y="4413.2000880442165" type="line"/>
+      <point x="3821.2874072716686" y="4471.619338219305"/>
+      <point x="3788.9616009416804" y="4535.78282083758"/>
+      <point x="3725.7714449890505" y="4535.78282083758" type="curve"/>
+      <point x="3725.7714449890505" y="4535.78282083758" type="line"/>
+      <point x="3689.8222181949745" y="4535.78282083758"/>
+      <point x="3653.8335177130793" y="4514.096734817348"/>
+      <point x="3634.6282264635456" y="4480.8617025243675" type="curve"/>
+    </contour>
+    <component base="equal"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>equal</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

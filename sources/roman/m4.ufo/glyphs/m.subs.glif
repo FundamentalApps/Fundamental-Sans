@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="m.subs" format="2">
+  <advance width="5604"/>
+  <unicode hex="2098"/>
+  <anchor x="2803.624822637759" y="-1256" name="bottom"/>
+  <anchor x="3995.624822637759" y="-1256" name="lfthook"/>
+  <anchor x="2803.624822637759" y="1360" name="top"/>
+  <outline>
+    <component base="m.sups" yOffset="-4800"/>
+  </outline>
+</glyph>

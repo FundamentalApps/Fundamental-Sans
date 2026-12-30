@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexacutecomb.cn" format="2">
+  <advance width="3204"/>
+  <anchor x="2420.0" y="7060" name="top"/>
+  <anchor x="1952.0" y="4224" name="_top"/>
+  <outline>
+    <component base="circumflexcomb" xOffset="-16.0" yOffset="-104.0"/>
+    <component base="acute_compact" xOffset="1960.0" yOffset="996.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>circumflexcomb</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>acute_compact</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

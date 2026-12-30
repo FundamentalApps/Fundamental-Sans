@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DDD" format="2">
+  <unicode hex="1DDD"/>
+  <outline>
+    <contour>
+      <point x="-3112.0" y="4808.0" type="line"/>
+      <point x="-3112.0" y="4808.0"/>
+      <point x="-3112.0" y="4808.0"/>
+      <point x="-3112.0" y="4808.0" type="curve"/>
+      <point x="-2376.0" y="4808.0" type="line"/>
+      <point x="-2376.0" y="4808.0"/>
+      <point x="-2376.0" y="4808.0"/>
+      <point x="-2376.0" y="4808.0" type="curve"/>
+      <point x="-2376.0" y="7960.0" type="line"/>
+      <point x="-2376.0" y="7960.0"/>
+      <point x="-2376.0" y="7960.0"/>
+      <point x="-2376.0" y="7960.0" type="curve"/>
+      <point x="-3112.0" y="7960.0" type="line"/>
+      <point x="-3112.0" y="7960.0"/>
+      <point x="-3112.0" y="7960.0"/>
+      <point x="-3112.0" y="7960.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>26</integer>
+    </dict>
+  </lib>
+</glyph>

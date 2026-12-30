@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macroncomb" format="2">
+  <unicode hex="0304"/>
+  <anchor x="1888.0" y="4224.0" name="_top"/>
+  <anchor x="2116.0" y="5604.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="1279.233719268034" y="5604.0" type="line"/>
+      <point x="1228.7237636310228" y="5604.0"/>
+      <point x="1180.9178540486955" y="5563.277660779999"/>
+      <point x="1172.1338211912134" y="5512.769471849477" type="curve"/>
+      <point x="1172.1338211912134" y="5512.769471849477" type="line"/>
+      <point x="1163.2452696884313" y="5461.66030070848"/>
+      <point x="1197.6617579280942" y="5420.0"/>
+      <point x="1248.772716797106" y="5420.0" type="curve"/>
+      <point x="2920.7662807319657" y="5420.0" type="line"/>
+      <point x="2971.276236368977" y="5420.0"/>
+      <point x="3019.0821459513045" y="5460.722339220001"/>
+      <point x="3027.8661788087866" y="5511.230528150523" type="curve"/>
+      <point x="3027.8661788087866" y="5511.230528150523" type="line"/>
+      <point x="3036.754730311569" y="5562.33969929152"/>
+      <point x="3002.338242071906" y="5604.0"/>
+      <point x="2951.2272832028934" y="5604.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>768</integer>
+    </dict>
+  </lib>
+</glyph>

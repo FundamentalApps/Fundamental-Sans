@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresiscyrillic" format="2">
+  <advance width="5048"/>
+  <unicode hex="04F1"/>
+  <anchor x="4007.2908782958984" y="0" name="bottom"/>
+  <anchor x="3331.2908782958984" y="0" name="ogonek"/>
+  <anchor x="2491.2908782958984" y="6340" name="top"/>
+  <outline>
+    <component base="ydieresis"/>
+  </outline>
+</glyph>

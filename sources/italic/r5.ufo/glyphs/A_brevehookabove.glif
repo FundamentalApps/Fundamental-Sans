@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abrevehookabove" format="2">
+  <advance width="6304"/>
+  <unicode hex="1EB2"/>
+  <anchor x="2808.383318424225" y="0.0" name="bottom"/>
+  <anchor x="5936.383318424225" y="0.0" name="ogonek"/>
+  <anchor x="2384.383318424225" y="5960.0" name="tonos"/>
+  <anchor x="3796.383318424225" y="5960.0" name="top"/>
+  <outline>
+    <component base="A"/>
+    <component base="brevecomb_hookabovecomb" xOffset="1528.3833184242249" yOffset="1736.0"/>
+  </outline>
+</glyph>

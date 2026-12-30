@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Otildeacute" format="2">
+  <advance width="6656"/>
+  <unicode hex="1E4C"/>
+  <anchor x="2945.4586525565887" y="0" name="bottom"/>
+  <anchor x="3441.741133175823" y="2980" name="center"/>
+  <anchor x="6507.716121724519" y="3568" name="ogonek"/>
+  <anchor x="1395.3995742797852" y="5960" name="tonos"/>
+  <anchor x="4487.0868394513245" y="9058.4" name="top"/>
+  <anchor x="3945.4676102664725" y="6040" name="tophorn"/>
+  <outline>
+    <component base="O"/>
+    <component base="tildeacutecomb.uc" xOffset="1518.0126060257508" yOffset="1488.0"/>
+  </outline>
+</glyph>

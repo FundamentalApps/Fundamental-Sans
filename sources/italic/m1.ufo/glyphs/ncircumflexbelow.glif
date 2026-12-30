@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ncircumflexbelow" format="2">
+  <advance width="4424"/>
+  <unicode hex="1E4B"/>
+  <anchor x="1858.292594909668" y="0" name="bottom"/>
+  <anchor x="3458.292594909668" y="0" name="bottomr"/>
+  <anchor x="258.29259490966797" y="0" name="lfthook"/>
+  <anchor x="2562.292594909668" y="4224" name="top"/>
+  <anchor x="1138.292594909668" y="4224" name="topr"/>
+  <outline>
+    <component base="n"/>
+    <component base="circumflexsubcomb" xOffset="4302.292594909668"/>
+  </outline>
+</glyph>

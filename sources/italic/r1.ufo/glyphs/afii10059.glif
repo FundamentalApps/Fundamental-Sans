@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10059" format="2">
+  <advance width="8608"/>
+  <unicode hex="040A"/>
+  <anchor x="5432.716136932373" y="4704" name="cross"/>
+  <outline>
+    <contour>
+      <point x="534.1677589733888" y="-63.78282083758036" type="line"/>
+      <point x="584.9834108693507" y="-63.78282083758036"/>
+      <point x="632.9956164943526" y="-22.550329983116946"/>
+      <point x="641.3842641758162" y="28.293839933540937" type="curve"/>
+      <point x="1160.716136932373" y="3176.0" type="line"/>
+      <point x="4840.716136932373" y="3176.0" type="line"/>
+      <point x="4872.716136932373" y="3360.0" type="line"/>
+      <point x="1192.716136932373" y="3360.0" type="line"/>
+      <point x="1620.0164772118897" y="5931.715010941534" type="line"/>
+      <point x="1628.4635120896562" y="5982.553646779945"/>
+      <point x="1594.1096340587173" y="6023.78282083758"/>
+      <point x="1543.301714327653" y="6023.78282083758" type="curve"/>
+      <point x="1543.301714327653" y="6023.78282083758" type="line"/>
+      <point x="1492.4814714473187" y="6023.78282083758"/>
+      <point x="1444.462590370315" y="5982.600063249123"/>
+      <point x="1436.0399047501062" y="5931.791149993613" type="curve"/>
+      <point x="457.40129616972195" y="28.262701472266528" type="line"/>
+      <point x="448.9747802174181" y="-22.569317835153647"/>
+      <point x="483.347064342163" y="-63.78282083758036"/>
+      <point x="534.1677589733888" y="-63.78282083758036" type="curve"/>
+    </contour>
+    <component base="Softsign-cy" xOffset="3780.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Softsign-cy</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t.sc" format="2">
+  <advance width="4640"/>
+  <unicode hex="1D1B"/>
+  <anchor x="3104.8600463867188" y="0" name="cyrtic"/>
+  <anchor x="2300.8600463867188" y="4472" name="top"/>
+  <outline>
+    <contour>
+      <point x="3104.8600463867188" y="0.0" type="line"/>
+      <point x="3104.8600463867188" y="0.0"/>
+      <point x="3104.8600463867188" y="0.0"/>
+      <point x="3104.8600463867188" y="0.0" type="curve"/>
+      <point x="3104.8600463867188" y="3272.0" type="line"/>
+      <point x="4464.860046386719" y="3272.0" type="line"/>
+      <point x="4464.860046386719" y="3272.0"/>
+      <point x="4464.860046386719" y="3272.0"/>
+      <point x="4464.860046386719" y="3272.0" type="curve"/>
+      <point x="4464.860046386719" y="4472.0" type="line"/>
+      <point x="4464.860046386719" y="4472.0"/>
+      <point x="4464.860046386719" y="4472.0"/>
+      <point x="4464.860046386719" y="4472.0" type="curve"/>
+      <point x="136.86004638671875" y="4472.0" type="line"/>
+      <point x="136.86004638671875" y="4472.0"/>
+      <point x="136.86004638671875" y="4472.0"/>
+      <point x="136.86004638671875" y="4472.0" type="curve"/>
+      <point x="136.86004638671875" y="3272.0" type="line"/>
+      <point x="136.86004638671875" y="3272.0"/>
+      <point x="136.86004638671875" y="3272.0"/>
+      <point x="136.86004638671875" y="3272.0" type="curve"/>
+      <point x="1496.8600463867188" y="3272.0" type="line"/>
+      <point x="1496.8600463867188" y="0.0" type="line"/>
+      <point x="1496.8600463867188" y="0.0"/>
+      <point x="1496.8600463867188" y="0.0"/>
+      <point x="1496.8600463867188" y="0.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

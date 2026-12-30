@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="edblgrave" format="2">
+  <advance width="4772"/>
+  <unicode hex="0205"/>
+  <anchor x="2241.435294940086" y="0" name="bottom"/>
+  <anchor x="2227.909125122754" y="0" name="cedilla"/>
+  <anchor x="4638.866707329755" y="1440" name="ogonek"/>
+  <anchor x="3223.6638023829664" y="6028" name="top"/>
+  <outline>
+    <component base="e"/>
+    <component base="dblgravecmb" xOffset="-140.1190800503539"/>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Adotbelow.ss07" format="2">
+  <advance width="6324"/>
+  <unicode hex="E1E7"/>
+  <anchor x="3170.7691736221313" y="0.0" name="bottom"/>
+  <anchor x="6298.769173622131" y="0.0" name="ogonek"/>
+  <anchor x="1758.7691736221313" y="5960.0" name="tonos"/>
+  <anchor x="3170.7691736221313" y="5960.0" name="top"/>
+  <outline>
+    <component base="A"/>
+    <component base="dotbelow.ss07" xOffset="1890.7691736221313"/>
+  </outline>
+</glyph>

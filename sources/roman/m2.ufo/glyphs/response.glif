@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="response" format="2">
+  <advance width="5160"/>
+  <unicode hex="211F"/>
+  <anchor x="2604.5373458862305" y="0" name="bottom"/>
+  <anchor x="2500.5373458862305" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="2200.5373458862305" y="7264.0" type="line"/>
+      <point x="2200.5373458862305" y="7264.0"/>
+      <point x="2200.5373458862305" y="7264.0"/>
+      <point x="2200.5373458862305" y="7264.0" type="curve"/>
+      <point x="2040.5373458862305" y="6832.0" type="line"/>
+      <point x="2040.5373458862305" y="6832.0"/>
+      <point x="2040.5373458862305" y="6832.0"/>
+      <point x="2040.5373458862305" y="6832.0" type="curve"/>
+      <point x="3304.5373458862305" y="6456.0" type="line"/>
+      <point x="1096.5373458862305" y="-1312.0" type="line"/>
+      <point x="1096.5373458862305" y="-1312.0"/>
+      <point x="1096.5373458862305" y="-1312.0"/>
+      <point x="1096.5373458862305" y="-1312.0" type="curve"/>
+      <point x="1552.5373458862305" y="-1408.0" type="line"/>
+      <point x="1552.5373458862305" y="-1408.0"/>
+      <point x="1552.5373458862305" y="-1408.0"/>
+      <point x="1552.5373458862305" y="-1408.0" type="curve"/>
+      <point x="3856.5373458862305" y="6736.0" type="line"/>
+      <point x="3856.5373458862305" y="6736.0"/>
+      <point x="3856.5373458862305" y="6736.0"/>
+      <point x="3856.5373458862305" y="6736.0" type="curve"/>
+    </contour>
+    <component base="R"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

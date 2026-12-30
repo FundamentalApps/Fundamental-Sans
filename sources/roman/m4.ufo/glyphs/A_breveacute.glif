@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abreveacute" format="2">
+  <advance width="6444"/>
+  <unicode hex="1EAE"/>
+  <anchor x="3226.033504486084" y="0" name="bottom"/>
+  <anchor x="6314.033504486084" y="0" name="ogonek"/>
+  <anchor x="1890.033504486084" y="5960" name="tonos"/>
+  <anchor x="3226.033504486084" y="9060" name="top"/>
+  <outline>
+    <component base="A"/>
+    <component base="breveacutecomb.cn" xOffset="1306.033504486084" yOffset="1488"/>
+  </outline>
+</glyph>

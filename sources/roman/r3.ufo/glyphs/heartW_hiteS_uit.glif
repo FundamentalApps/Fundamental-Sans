@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="heartWhiteSuit" format="2">
+  <advance width="8120"/>
+  <unicode hex="2661"/>
+  <outline>
+    <contour>
+      <point x="7048.0" y="2896.0" type="line"/>
+      <point x="7768.0" y="3612.0"/>
+      <point x="7760.0" y="4796.0"/>
+      <point x="7048.0" y="5496.0" type="curve"/>
+      <point x="6324.0" y="6208.0"/>
+      <point x="5188.0" y="6204.0"/>
+      <point x="4456.0" y="5496.0" type="curve"/>
+      <point x="4064.0" y="5112.0" type="line"/>
+      <point x="3664.0" y="5496.0" type="line"/>
+      <point x="2936.0" y="6204.0"/>
+      <point x="1796.0" y="6208.0"/>
+      <point x="1072.0" y="5496.0" type="curve"/>
+      <point x="360.0" y="4796.0"/>
+      <point x="356.0" y="3612.0"/>
+      <point x="1072.0" y="2896.0" type="curve"/>
+      <point x="3837.3375811996298" y="130.66241880037003" type="line"/>
+      <point x="3962.470665426911" y="5.529334573088576"/>
+      <point x="4165.393327609819" y="5.665159587325064"/>
+      <point x="4290.35878569376" y="130.96564570902538" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1528.0" y="3352.0" type="line"/>
+      <point x="1060.0" y="3812.0"/>
+      <point x="1060.0" y="4584.0"/>
+      <point x="1520.0" y="5032.0" type="curve"/>
+      <point x="1996.0" y="5504.0"/>
+      <point x="2736.0" y="5504.0"/>
+      <point x="3224.0" y="5032.0" type="curve"/>
+      <point x="3840.944800391308" y="4432.682193905586" type="line"/>
+      <point x="3965.1667895493" y="4312.009404437823"/>
+      <point x="4162.833210450699" y="4312.009404437823"/>
+      <point x="4287.0551996086915" y="4432.682193905586" type="curve"/>
+      <point x="4904.0" y="5032.0" type="line"/>
+      <point x="5388.0" y="5504.0"/>
+      <point x="6128.0" y="5504.0"/>
+      <point x="6600.0" y="5032.0" type="curve"/>
+      <point x="7064.0" y="4584.0"/>
+      <point x="7060.0" y="3812.0"/>
+      <point x="6600.0" y="3352.0" type="curve"/>
+      <point x="4064.0" y="808.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

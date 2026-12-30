@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="z.subs" format="2">
+  <advance width="2840"/>
+  <unicode hex="E0B1"/>
+  <anchor x="1328.404526298712" y="-1136" name="bottom"/>
+  <anchor x="2452.404526298712" y="-1136" name="bottomr"/>
+  <anchor x="1372.404526298712" y="24" name="cross"/>
+  <anchor x="1372.404526298712" y="1196" name="top"/>
+  <outline>
+    <component base="z.sups" yOffset="-4800"/>
+  </outline>
+</glyph>

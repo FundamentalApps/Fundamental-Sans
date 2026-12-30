@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uinvertedbreve" format="2">
+  <advance width="4676"/>
+  <unicode hex="0217"/>
+  <anchor x="2304.6618041992188" y="0" name="bottom"/>
+  <anchor x="4092.6618041992188" y="0" name="ogonek"/>
+  <anchor x="3368.6618041992188" y="4472" name="rtophorn"/>
+  <anchor x="2300.6618041992188" y="6300" name="top"/>
+  <outline>
+    <component base="u"/>
+    <component base="breveinvcomb" xOffset="620.6618041992188"/>
+  </outline>
+</glyph>

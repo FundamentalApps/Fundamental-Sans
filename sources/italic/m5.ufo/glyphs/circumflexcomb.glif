@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb" format="2">
+  <unicode hex="0302"/>
+  <anchor x="2076.0" y="4224.0" name="_top"/>
+  <anchor x="2376.0" y="6028.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="2948.0" y="6028.0" type="line"/>
+      <point x="2948.0" y="6028.0"/>
+      <point x="2948.0" y="6028.0"/>
+      <point x="2948.0" y="6028.0" type="curve"/>
+      <point x="1764.0" y="6028.0" type="line"/>
+      <point x="1764.0" y="6028.0"/>
+      <point x="1764.0" y="6028.0"/>
+      <point x="1764.0" y="6028.0" type="curve"/>
+      <point x="532.2215384615386" y="4724.0" type="line"/>
+      <point x="532.2215384615386" y="4724.0"/>
+      <point x="532.2215384615386" y="4724.0"/>
+      <point x="532.2215384615386" y="4724.0" type="curve"/>
+      <point x="1672.0" y="4724.0" type="line"/>
+      <point x="1672.0" y="4724.0"/>
+      <point x="1672.0" y="4724.0"/>
+      <point x="1672.0" y="4724.0" type="curve"/>
+      <point x="2248.004" y="5364.0" type="line"/>
+      <point x="2648.0" y="4724.0" type="line"/>
+      <point x="2648.0" y="4724.0"/>
+      <point x="2648.0" y="4724.0"/>
+      <point x="2648.0" y="4724.0" type="curve"/>
+      <point x="3786.5723076923077" y="4724.0" type="line"/>
+      <point x="3786.5723076923077" y="4724.0"/>
+      <point x="3786.5723076923077" y="4724.0"/>
+      <point x="3786.5723076923077" y="4724.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>864</integer>
+    </dict>
+  </lib>
+</glyph>

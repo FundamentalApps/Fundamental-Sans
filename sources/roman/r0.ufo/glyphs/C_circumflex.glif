@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ccircumflex" format="2">
+  <advance width="5884"/>
+  <unicode hex="0108"/>
+  <anchor x="3113.874990792994" y="0" name="cedilla"/>
+  <anchor x="3088.289738247773" y="2980" name="center"/>
+  <anchor x="3113.874990792994" y="7740" name="top"/>
+  <anchor x="5456.587581481934" y="4096" name="topr"/>
+  <outline>
+    <component base="C"/>
+    <component base="circumflexcomb" xOffset="1385.8749907929941" yOffset="1488"/>
+  </outline>
+</glyph>

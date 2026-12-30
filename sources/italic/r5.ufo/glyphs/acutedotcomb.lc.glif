@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutedotcomb.lc" format="2">
+  <advance width="2772"/>
+  <unicode hex="EECB"/>
+  <anchor x="1244.0" y="4224" name="_top"/>
+  <anchor x="1928.0" y="8368" name="mkmktop_acc"/>
+  <outline>
+    <contour>
+      <point x="1675.7808807569213" y="4864.0" type="line"/>
+      <point x="1823.6550963542747" y="4864.0"/>
+      <point x="1974.988015000314" y="4926.496107288922"/>
+      <point x="2092.431983093543" y="5036.064823877357" type="curve"/>
+      <point x="2480.745834628291" y="5398.340137262546" type="line"/>
+      <point x="2788.0655962874152" y="5685.05245134686"/>
+      <point x="2660.6032335640766" y="6144.0"/>
+      <point x="2273.655573069213" y="6144.0" type="curve"/>
+      <point x="2004.2786698745974" y="6144.0" type="line"/>
+      <point x="1826.971418757516" y="6144.0"/>
+      <point x="1646.8495418672444" y="6054.313614549878"/>
+      <point x="1525.6012046934172" y="5905.6566494325425" type="curve"/>
+      <point x="1336.163734652597" y="5673.396149765636" type="line"/>
+      <point x="1051.914817096898" y="5324.891729773975"/>
+      <point x="1225.7182429650588" y="4864.0"/>
+      <point x="1641.3890503308694" y="4864.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1004.0" y="7216" type="curve" smooth="yes"/>
+      <point x="941.6870097803248" y="6854.1904"/>
+      <point x="1218.2512794240647" y="6576"/>
+      <point x="1632.0" y="6576" type="curve" smooth="yes"/>
+      <point x="2042.1331194240647" y="6576"/>
+      <point x="2397.687009780325" y="6854.1904"/>
+      <point x="2460.0" y="7216" type="curve" smooth="yes"/>
+      <point x="2521.220367304957" y="7583.2096"/>
+      <point x="2254.1035405759353" y="7856"/>
+      <point x="1844.0" y="7856" type="curve" smooth="yes"/>
+      <point x="1435.6217005759354" y="7856"/>
+      <point x="1065.220367304957" y="7583.2096"/>
+    </contour>
+  </outline>
+</glyph>

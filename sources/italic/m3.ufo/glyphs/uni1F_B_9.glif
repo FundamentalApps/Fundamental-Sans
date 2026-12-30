@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FB9" format="2">
+  <advance width="5452"/>
+  <unicode hex="1FB9"/>
+  <anchor x="2355.436007499695" y="0" name="bottom"/>
+  <anchor x="4939.436007499695" y="0" name="ogonek"/>
+  <anchor x="2587.436007499695" y="5960" name="tonos"/>
+  <anchor x="3583.436007499695" y="7400" name="top"/>
+  <outline>
+    <component base="A"/>
+    <component base="macroncomb" xOffset="1327.4360074996948" yOffset="1736.0"/>
+  </outline>
+</glyph>

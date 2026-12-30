@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Izhitsadblgravecyrillic" format="2">
+  <advance width="5656"/>
+  <unicode hex="0476"/>
+  <anchor x="2871.788619995117" y="7720.0" name="top"/>
+  <outline>
+    <component base="afii10148"/>
+    <component base="dblgravecmb" xOffset="439.7886199951172" yOffset="1488.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.brackquill_left" format="2">
+  <advance width="3808"/>
+  <anchor x="1212.0" y="2604" name="_cross"/>
+  <outline>
+    <contour>
+      <point x="1864.7078456217928" y="3164.0" type="line"/>
+      <point x="1555.1520932875894" y="3164.0"/>
+      <point x="1262.7393318798106" y="2912.8481070945"/>
+      <point x="1211.8837845715445" y="2603.2926017398363" type="curve"/>
+      <point x="1211.8837845715445" y="2603.2926017398363" type="line"/>
+      <point x="1161.1190071153446" y="2294.2896085281855"/>
+      <point x="1370.2898082222994" y="2044.0"/>
+      <point x="1679.293047972667" y="2044.0" type="curve"/>
+      <point x="2043.292154378207" y="2044.0" type="line"/>
+      <point x="2352.8479067124103" y="2044.0"/>
+      <point x="2645.2606681201896" y="2295.1518929055"/>
+      <point x="2696.1162154284557" y="2604.7073982601637" type="curve"/>
+      <point x="2696.1162154284557" y="2604.7073982601637" type="line"/>
+      <point x="2746.880992884655" y="2913.7103914718145"/>
+      <point x="2537.710191777701" y="3164.0"/>
+      <point x="2228.7069520273326" y="3164.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

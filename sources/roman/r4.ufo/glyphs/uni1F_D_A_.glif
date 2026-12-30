@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FDA" format="2">
+  <advance width="4352"/>
+  <unicode hex="1FDA"/>
+  <anchor x="3023.5240440368652" y="0" name="bottom"/>
+  <anchor x="3023.5240440368652" y="3152" name="cross"/>
+  <anchor x="3839.5240440368652" y="0" name="ogonek"/>
+  <anchor x="3943.5240440368652" y="0" name="right"/>
+  <anchor x="2223.5240440368652" y="5960" name="tonos"/>
+  <anchor x="3039.5240440368652" y="5960" name="top"/>
+  <outline>
+    <component base="I" xOffset="1800"/>
+    <component base="uni1FEF.tonos" xOffset="-552"/>
+  </outline>
+</glyph>

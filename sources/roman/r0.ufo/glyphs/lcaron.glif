@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcaron" format="2">
+  <advance width="2048"/>
+  <unicode hex="013E"/>
+  <anchor x="798.6656112670898" y="0" name="bottom"/>
+  <anchor x="886.6656112670898" y="0" name="bottomr"/>
+  <anchor x="886.6656112670898" y="2980" name="centerr"/>
+  <anchor x="798.6656112670898" y="3072" name="cross"/>
+  <anchor x="1407.0716228485107" y="5960" name="raccent"/>
+  <anchor x="794.6656112670898" y="5960" name="top"/>
+  <outline>
+    <component base="l"/>
+    <component base="commaaccentright.cn" xOffset="367.07162284851074"/>
+  </outline>
+</glyph>

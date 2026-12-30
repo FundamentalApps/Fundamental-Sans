@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sacutedotaccent" format="2">
+  <advance width="5060"/>
+  <unicode hex="1E64"/>
+  <anchor x="2170.5382690429688" y="0" name="bottom"/>
+  <anchor x="2174.5382690429688" y="0" name="cedilla"/>
+  <anchor x="3154.5382690429688" y="5960" name="top"/>
+  <outline>
+    <component base="S"/>
+    <component base="acutedotcomb.cn" xOffset="1358.5382690429688"/>
+  </outline>
+</glyph>

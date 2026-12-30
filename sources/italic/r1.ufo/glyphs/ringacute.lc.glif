@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringacute.lc" format="2">
+  <advance width="1728"/>
+  <unicode hex="EECE"/>
+  <anchor x="1256.0" y="4608" name="_top"/>
+  <outline>
+    <contour>
+      <point x="1419.2894755078464" y="5580.812746514324" type="line"/>
+      <point x="1441.5570810605393" y="5580.812746514324"/>
+      <point x="1464.2965105280957" y="5590.893466720098"/>
+      <point x="1481.1393716469158" y="5608.231706107119" type="curve"/>
+      <point x="1969.4692125923345" y="6110.924189433285" type="line"/>
+      <point x="2027.3622278206808" y="6170.519940403642"/>
+      <point x="1999.620223435379" y="6259.187253485676"/>
+      <point x="1923.081040557458" y="6259.187253485676" type="curve"/>
+      <point x="1923.081040557458" y="6259.187253485676" type="line"/>
+      <point x="1893.7850979552306" y="6259.187253485676"/>
+      <point x="1863.9443115462186" y="6245.09841626186"/>
+      <point x="1842.8884035890383" y="6221.325616955366" type="curve"/>
+      <point x="1378.8676409974873" y="5697.431207577808" type="line"/>
+      <point x="1335.744731313725" y="5648.744051483238"/>
+      <point x="1359.2908143479656" y="5580.812746514324"/>
+      <point x="1419.2894755078464" y="5580.812746514324" type="curve"/>
+    </contour>
+    <component base="ringcomb.uc" yScale="0.95" xOffset="-216.0" yOffset="-1784.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

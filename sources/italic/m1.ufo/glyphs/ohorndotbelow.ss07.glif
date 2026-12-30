@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorndotbelow.ss07" format="2">
+  <advance width="4592"/>
+  <unicode hex="E253"/>
+  <anchor x="1897.7704718661162" y="0" name="bottom"/>
+  <anchor x="2245.6884889069343" y="2112" name="center"/>
+  <anchor x="4176.738826967785" y="2112" name="ogonek"/>
+  <anchor x="2593.606505947753" y="4224" name="top"/>
+  <anchor x="2605.676763372053" y="4288" name="tophorn"/>
+  <outline>
+    <component base="ohorn"/>
+    <component base="dotbelow.ss07" xOffset="1753.7700863821474"/>
+  </outline>
+</glyph>

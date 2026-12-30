@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexgravecomb.cn" format="2">
+  <advance width="3324"/>
+  <anchor x="2544.0" y="7560" name="top"/>
+  <anchor x="2032.0" y="4472" name="_top"/>
+  <outline>
+    <component base="circumflexcomb" xOffset="-20.0" yOffset="-112.0"/>
+    <component base="grave_compact" xOffset="1236.0" yOffset="1332.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>circumflexcomb</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>grave_compact</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

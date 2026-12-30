@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcrosstail" format="2">
+  <advance width="4620"/>
+  <unicode hex="029D"/>
+  <anchor x="3152.9590492248535" y="-1840" name="bottom"/>
+  <anchor x="3032.9590492248535" y="2440" name="cross"/>
+  <anchor x="3848.9590492248535" y="0" name="ogonek"/>
+  <anchor x="3040.9590492248535" y="6400" name="top"/>
+  <outline>
+    <contour>
+      <point x="3251.3770092248533" y="-1768.0"/>
+      <point x="3848.9590492248535" y="-920.0"/>
+      <point x="3848.9590492248535" y="-72.0" type="curve"/>
+      <point x="3848.9590492248535" y="1016.0" type="line"/>
+      <point x="2240.9590492248535" y="1016.0" type="line"/>
+      <point x="2240.9590492248535" y="-504.0" type="line"/>
+      <point x="2240.9590492248535" y="-728.64576"/>
+      <point x="2170.2132492248534" y="-888.0"/>
+      <point x="1960.9590492248535" y="-888.0" type="curve"/>
+      <point x="1802.5590492248534" y="-888.0"/>
+      <point x="1608.9590492248535" y="-860.0"/>
+      <point x="1616.9590492248535" y="-664.0" type="curve"/>
+      <point x="1616.9590492248535" y="-452.0"/>
+      <point x="1828.9590492248535" y="-444.0"/>
+      <point x="2008.9590492248535" y="-440.0" type="curve"/>
+      <point x="5072.9590492248535" y="-440.0" type="line"/>
+      <point x="5072.9590492248535" y="-440.0"/>
+      <point x="5072.9590492248535" y="-440.0"/>
+      <point x="5072.9590492248535" y="-440.0" type="curve"/>
+      <point x="5072.9590492248535" y="536.0" type="line"/>
+      <point x="5072.9590492248535" y="536.0"/>
+      <point x="5072.9590492248535" y="536.0"/>
+      <point x="5072.9590492248535" y="536.0" type="curve"/>
+      <point x="1824.9590492248535" y="536.0" type="line"/>
+      <point x="905.4964892248536" y="536.0"/>
+      <point x="320.9590492248535" y="43.707160000000044"/>
+      <point x="320.9590492248535" y="-608.0" type="curve"/>
+      <point x="328.15904922485356" y="-1234.4"/>
+      <point x="944.5590492248534" y="-1768.0"/>
+      <point x="1984.9590492248535" y="-1768.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="3848.9590492248535" y="0.0" type="line"/>
+      <point x="3848.9590492248535" y="4472.0" type="line"/>
+      <point x="3848.9590492248535" y="4472.0"/>
+      <point x="3848.9590492248535" y="4472.0"/>
+      <point x="3848.9590492248535" y="4472.0" type="curve"/>
+      <point x="2240.9590492248535" y="4472.0" type="line"/>
+      <point x="2240.9590492248535" y="4472.0"/>
+      <point x="2240.9590492248535" y="4472.0"/>
+      <point x="2240.9590492248535" y="4472.0" type="curve"/>
+      <point x="2240.9590492248535" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="3040.9590492248535" y="4928" type="curve" smooth="yes"/>
+      <point x="3476.9590492248535" y="4928.0"/>
+      <point x="3832.9590492248535" y="5256.82896"/>
+      <point x="3832.9590492248535" y="5664" type="curve" smooth="yes"/>
+      <point x="3832.9590492248535" y="6071.17104"/>
+      <point x="3476.9590492248535" y="6400.0"/>
+      <point x="3040.9590492248535" y="6400" type="curve" smooth="yes"/>
+      <point x="2604.9590492248535" y="6400.0"/>
+      <point x="2248.9590492248535" y="6071.17104"/>
+      <point x="2248.9590492248535" y="5664" type="curve" smooth="yes"/>
+      <point x="2248.9590492248535" y="5256.82896"/>
+      <point x="2604.9590492248535" y="4928.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>jcrosstail.ccmp</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

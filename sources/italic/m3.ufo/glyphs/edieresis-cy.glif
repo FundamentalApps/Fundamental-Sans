@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="edieresis-cy" format="2">
+  <advance width="4300"/>
+  <unicode hex="04ED"/>
+  <anchor x="2669.76411318779" y="5960" name="top"/>
+  <outline>
+    <component base="ereversedcyrillic"/>
+    <component base="dieresiscomb" xOffset="-210.23588681221008"/>
+  </outline>
+</glyph>

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbelt.ss02" format="2">
+  <advance width="3168"/>
+  <unicode hex="E054"/>
+  <anchor x="2292.0" y="0" name="bottom"/>
+  <anchor x="2372.0" y="2980" name="centerr"/>
+  <anchor x="2044.0" y="3072" name="cross"/>
+  <anchor x="2956.0" y="5960" name="raccent"/>
+  <anchor x="2032.0" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="2968.0" y="2400.0" type="line"/>
+      <point x="2968.0" y="2400.0"/>
+      <point x="2968.0" y="2400.0"/>
+      <point x="2968.0" y="2400.0" type="curve"/>
+      <point x="2968.0" y="2984.0" type="line"/>
+      <point x="2968.0" y="2984.0"/>
+      <point x="2968.0" y="2984.0"/>
+      <point x="2968.0" y="2984.0" type="curve"/>
+      <point x="1260.0" y="2984.0" type="line"/>
+      <point x="988.1928" y="2984.0"/>
+      <point x="780.0" y="3236.0"/>
+      <point x="780.0" y="3464.0" type="curve"/>
+      <point x="780.0" y="3712.0"/>
+      <point x="970.97352" y="3920.0"/>
+      <point x="1212.0" y="3920.0" type="curve"/>
+      <point x="1505.4072" y="3920.0"/>
+      <point x="1692.0" y="3700.0"/>
+      <point x="1692.0" y="3448.0" type="curve"/>
+      <point x="1692.0" y="3208.0" type="line"/>
+      <point x="2060.0" y="3208.0" type="line"/>
+      <point x="2060.0" y="3376.0" type="line"/>
+      <point x="2060.0" y="4013.93728"/>
+      <point x="1696.49392" y="4528.0"/>
+      <point x="1132.0" y="4528.0" type="curve"/>
+      <point x="536.36392" y="4528.0"/>
+      <point x="60.0" y="4055.40596"/>
+      <point x="60.0" y="3464.0" type="curve"/>
+      <point x="60.0" y="2872.59404"/>
+      <point x="617.29888" y="2400.0"/>
+      <point x="1468.0" y="2400.0" type="curve"/>
+    </contour>
+    <component base="l.ss02" xOffset="1188"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

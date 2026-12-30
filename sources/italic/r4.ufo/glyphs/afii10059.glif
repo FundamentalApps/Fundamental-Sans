@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10059" format="2">
+  <advance width="9208"/>
+  <unicode hex="040A"/>
+  <anchor x="5656.0124497413635" y="4948" name="cross"/>
+  <outline>
+    <contour>
+      <point x="833.0370228359651" y="-67.20175348833459" type="line"/>
+      <point x="1279.2173665001324" y="-67.20175348833459"/>
+      <point x="1700.8127343427493" y="294.45595454395544"/>
+      <point x="1774.7583518793124" y="740.6362908662682" type="curve"/>
+      <point x="2124.0124497413635" y="2848.0" type="line"/>
+      <point x="4852.0124497413635" y="2848.0" type="line"/>
+      <point x="5056.0124497413635" y="4088.0" type="line"/>
+      <point x="2328.0124497413635" y="4088.0" type="line"/>
+      <point x="2516.4508760543326" y="5218.630557877816" type="line"/>
+      <point x="2590.8534212505856" y="5665.045829055332"/>
+      <point x="2289.056591327979" y="6027.201753488334"/>
+      <point x="1842.6410412876207" y="6027.201753488334" type="curve"/>
+      <point x="1842.6410412876205" y="6027.201753488334" type="line"/>
+      <point x="1396.6483826350254" y="6027.201753488334"/>
+      <point x="975.226797760209" y="5665.7059860246145"/>
+      <point x="901.2937883971737" y="5219.7133384500285" type="curve"/>
+      <point x="158.84322163921945" y="740.9629559830175" type="line"/>
+      <point x="84.85795168197723" y="294.6550521923661"/>
+      <point x="386.7291079594733" y="-67.20175348833459"/>
+      <point x="833.0370228359651" y="-67.20175348833459" type="curve"/>
+    </contour>
+    <component base="Softsign-cy" xOffset="3720.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gheupturncyrillic" format="2">
+  <advance width="3620"/>
+  <unicode hex="0491"/>
+  <anchor x="1366.0301055908203" y="2112" name="cross"/>
+  <anchor x="1886.0301055908203" y="0" name="cyrtic"/>
+  <anchor x="1958.0301055908203" y="4224" name="top"/>
+  <outline>
+    <contour>
+      <point x="3574.0301055908203" y="4224.0" type="line"/>
+      <point x="3574.0301055908203" y="4700.16" type="line"/>
+      <point x="3574.0301055908203" y="5124.314687870049"/>
+      <point x="3230.1847934608695" y="5468.16"/>
+      <point x="2806.0301055908203" y="5468.16" type="curve"/>
+      <point x="2806.0301055908203" y="5468.16" type="line"/>
+      <point x="2381.875417720771" y="5468.16"/>
+      <point x="2038.0301055908203" y="5124.314687870049"/>
+      <point x="2038.0301055908203" y="4700.16" type="curve"/>
+      <point x="2038.0301055908203" y="4224.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1054.0301055908203" y="4224.0" type="line"/>
+      <point x="629.8754177207709" y="4224.0"/>
+      <point x="286.0301055908203" y="3880.154687870049"/>
+      <point x="286.0301055908203" y="3456.0" type="curve"/>
+      <point x="286.0301055908203" y="707.8399999999999" type="line"/>
+      <point x="286.0301055908203" y="266.0122001353651"/>
+      <point x="644.2023057261854" y="-92.16"/>
+      <point x="1086.0301055908203" y="-92.16" type="curve"/>
+      <point x="1086.0301055908203" y="-92.16" type="line"/>
+      <point x="1527.8579054554552" y="-92.16"/>
+      <point x="1886.0301055908203" y="266.01220013536516"/>
+      <point x="1886.0301055908203" y="707.84" type="curve"/>
+      <point x="1886.0301055908203" y="2944.0" type="line"/>
+      <point x="2806.0301055908203" y="2944.0" type="line"/>
+      <point x="3230.1847934608695" y="2944.0"/>
+      <point x="3574.0301055908203" y="3287.845312129951"/>
+      <point x="3574.0301055908203" y="3712.0" type="curve"/>
+      <point x="3574.0301055908203" y="4224.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>ge-cy</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbar" format="2">
+  <advance width="1660"/>
+  <unicode hex="019A"/>
+  <anchor x="444.66390228271484" y="0" name="bottom"/>
+  <anchor x="532.6639022827148" y="0" name="bottomr"/>
+  <anchor x="1024.6639022827148" y="2980" name="centerr"/>
+  <anchor x="952.6639022827148" y="3072" name="cross"/>
+  <anchor x="2072.663902282715" y="5960" name="raccent"/>
+  <anchor x="1428.6639022827148" y="5960" name="top"/>
+  <outline>
+    <component base="l"/>
+    <component base="crossbar" xOffset="-867.3360977172852" yOffset="92.0"/>
+  </outline>
+</glyph>

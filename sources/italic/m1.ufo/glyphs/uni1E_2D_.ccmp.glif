@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E2D.ccmp" format="2">
+  <advance width="1396"/>
+  <unicode hex="E04B"/>
+  <anchor x="345.6488265991211" y="0" name="bottom"/>
+  <anchor x="729.6488265991211" y="2328" name="cross"/>
+  <anchor x="437.6488265991211" y="0" name="ogonek"/>
+  <anchor x="1045.648826599121" y="4224" name="top"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="tildesubcomb" xOffset="2817.648826599121"/>
+  </outline>
+</glyph>

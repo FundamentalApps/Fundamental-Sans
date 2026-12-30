@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="squaresubcomb" format="2">
+  <unicode hex="EED8"/>
+  <outline>
+    <contour>
+      <point x="-2352.0" y="-1944.0" type="line"/>
+      <point x="-2352.0" y="-1944.0"/>
+      <point x="-2352.0" y="-1944.0"/>
+      <point x="-2352.0" y="-1944.0" type="curve"/>
+      <point x="-2080.0" y="-328.0" type="line"/>
+      <point x="-2080.0" y="-328.0"/>
+      <point x="-2080.0" y="-328.0"/>
+      <point x="-2080.0" y="-328.0" type="curve"/>
+      <point x="-3704.0" y="-328.0" type="line"/>
+      <point x="-3704.0" y="-328.0"/>
+      <point x="-3704.0" y="-328.0"/>
+      <point x="-3704.0" y="-328.0" type="curve"/>
+      <point x="-3968.0" y="-1944.0" type="line"/>
+      <point x="-3968.0" y="-1944.0"/>
+      <point x="-3968.0" y="-1944.0"/>
+      <point x="-3968.0" y="-1944.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-3352.0" y="-760" type="line"/>
+      <point x="-2608.0" y="-760" type="line"/>
+      <point x="-2720.0" y="-1504" type="line"/>
+      <point x="-3464.0" y="-1504" type="line"/>
+    </contour>
+  </outline>
+</glyph>

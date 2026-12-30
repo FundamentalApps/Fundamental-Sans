@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="radical" format="2">
+  <advance width="4808"/>
+  <unicode hex="221A"/>
+  <outline>
+    <contour>
+      <point x="1928.0" y="0.0" type="line"/>
+      <point x="2048.0" y="0.0" type="line"/>
+      <point x="2048.0" y="0.0"/>
+      <point x="2048.0" y="0.0"/>
+      <point x="2048.0" y="0.0" type="curve"/>
+      <point x="4816.0" y="5960.0" type="line"/>
+      <point x="4816.0" y="5960.0"/>
+      <point x="4816.0" y="5960.0"/>
+      <point x="4816.0" y="5960.0" type="curve"/>
+      <point x="4616.0" y="5960.0" type="line"/>
+      <point x="4616.0" y="5960.0"/>
+      <point x="4616.0" y="5960.0"/>
+      <point x="4616.0" y="5960.0" type="curve"/>
+      <point x="1928.0" y="184.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="504.0" y="3296.0" type="line"/>
+      <point x="1888.0" y="0.0" type="line"/>
+      <point x="1888.0" y="0.0"/>
+      <point x="1888.0" y="0.0"/>
+      <point x="1888.0" y="0.0" type="curve"/>
+      <point x="2016.0" y="0.0" type="line"/>
+      <point x="2016.0" y="0.0"/>
+      <point x="2016.0" y="0.0"/>
+      <point x="2016.0" y="0.0" type="curve"/>
+      <point x="2016.0" y="176.0" type="line"/>
+      <point x="696.0" y="3296.0" type="line"/>
+      <point x="696.0" y="3296.0"/>
+      <point x="696.0" y="3296.0"/>
+      <point x="696.0" y="3296.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="648.0" y="3104.0" type="line"/>
+      <point x="648.0" y="3296.0" type="line"/>
+      <point x="648.0" y="3296.0"/>
+      <point x="648.0" y="3296.0"/>
+      <point x="648.0" y="3296.0" type="curve"/>
+      <point x="56.0" y="3296.0" type="line"/>
+      <point x="56.0" y="3296.0"/>
+      <point x="56.0" y="3296.0"/>
+      <point x="56.0" y="3296.0" type="curve"/>
+      <point x="56.0" y="3104.0" type="line"/>
+      <point x="56.0" y="3104.0"/>
+      <point x="56.0" y="3104.0"/>
+      <point x="56.0" y="3104.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

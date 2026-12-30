@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="T.circled" format="2">
+  <advance width="11384"/>
+  <unicode hex="24C9"/>
+  <anchor x="5324.0" y="0" name="bottom"/>
+  <anchor x="5420.0" y="0" name="bottomr"/>
+  <anchor x="5328.0" y="0" name="cedilla"/>
+  <anchor x="5832.0" y="3072" name="cross"/>
+  <anchor x="5420.0" y="0" name="cyrtic"/>
+  <anchor x="5372.0" y="0" name="right"/>
+  <anchor x="6312.0" y="5960" name="top"/>
+  <outline>
+    <component base="largeCircle"/>
+    <component base="T" xOffset="3262.3239135742188"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>T</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

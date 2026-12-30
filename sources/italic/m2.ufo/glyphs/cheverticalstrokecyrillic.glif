@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cheverticalstrokecyrillic" format="2">
+  <advance width="4648"/>
+  <unicode hex="04B9"/>
+  <anchor x="2227.93834460777" y="1744" name="cross"/>
+  <anchor x="3671.93834460777" y="0" name="cyrtic"/>
+  <anchor x="2679.93834460777" y="4472" name="top"/>
+  <outline>
+    <component base="checyrillic"/>
+    <component base="_part.crossbar_vert" xOffset="1267.93834460777" yOffset="-1236.0"/>
+  </outline>
+</glyph>

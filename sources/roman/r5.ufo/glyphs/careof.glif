@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="careof" format="2">
+  <advance width="7120"/>
+  <unicode hex="2105"/>
+  <anchor x="5520.0" y="0" name="bottom"/>
+  <anchor x="1568.0" y="3608" name="cedilla"/>
+  <anchor x="5520.0" y="1192" name="center"/>
+  <anchor x="5520.0" y="2388" name="top"/>
+  <anchor x="2904.0" y="4948" name="topr"/>
+  <anchor x="6940.0" y="1196" name="ogonek"/>
+  <anchor x="5520.0" y="2444" name="tophorn"/>
+  <outline>
+    <component base="c.sups" xOffset="7.472185401829847" yOffset="192"/>
+    <component base="fraction" xOffset="2520"/>
+    <component base="o.subs" xOffset="3927.47218540183" yOffset="1384"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>c.sups</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>o.subs</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

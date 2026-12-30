@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="y.sc" format="2">
+  <advance width="4576"/>
+  <unicode hex="028F"/>
+  <outline>
+    <contour>
+      <point x="3033.2117309570312" y="0.0" type="line"/>
+      <point x="3033.2117309570312" y="0.0"/>
+      <point x="3033.2117309570312" y="0.0"/>
+      <point x="3033.2117309570312" y="0.0" type="curve"/>
+      <point x="3033.2117309570312" y="1824.0" type="line"/>
+      <point x="1481.2117309570312" y="1824.0" type="line"/>
+      <point x="1481.2117309570312" y="0.0" type="line"/>
+      <point x="1481.2117309570312" y="0.0"/>
+      <point x="1481.2117309570312" y="0.0"/>
+      <point x="1481.2117309570312" y="0.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2401.2117309570312" y="1288.0" type="line"/>
+      <point x="2545.2117309570312" y="2040.0" type="line"/>
+      <point x="1545.2117309570312" y="4224.0" type="line"/>
+      <point x="1545.2117309570312" y="4224.0"/>
+      <point x="1545.2117309570312" y="4224.0"/>
+      <point x="1545.2117309570312" y="4224.0" type="curve"/>
+      <point x="-102.78826904296875" y="4224.0" type="line"/>
+      <point x="-102.78826904296875" y="4224.0"/>
+      <point x="-102.78826904296875" y="4224.0"/>
+      <point x="-102.78826904296875" y="4224.0" type="curve"/>
+      <point x="1481.2117309570312" y="1288.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="3033.2117309570312" y="1288.0" type="line"/>
+      <point x="4641.211730957031" y="4224.0" type="line"/>
+      <point x="4641.211730957031" y="4224.0"/>
+      <point x="4641.211730957031" y="4224.0"/>
+      <point x="4641.211730957031" y="4224.0" type="curve"/>
+      <point x="3017.2117309570312" y="4224.0" type="line"/>
+      <point x="3017.2117309570312" y="4224.0"/>
+      <point x="3017.2117309570312" y="4224.0"/>
+      <point x="3017.2117309570312" y="4224.0" type="curve"/>
+      <point x="2017.2117309570312" y="2064.0" type="line"/>
+      <point x="2153.2117309570312" y="1288.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

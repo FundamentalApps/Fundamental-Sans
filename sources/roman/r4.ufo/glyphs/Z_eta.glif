@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zeta" format="2">
+  <advance width="5500"/>
+  <unicode hex="0396"/>
+  <anchor x="2746.3181343078613" y="0" name="bottom"/>
+  <anchor x="5170.318134307861" y="0" name="bottomr"/>
+  <anchor x="2738.3181343078613" y="2980" name="cross"/>
+  <anchor x="2762.3181343078613" y="5960" name="top"/>
+  <outline>
+    <component base="Z"/>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaabovecmb" format="2">
+  <unicode hex="0313"/>
+  <anchor x="2488.0" y="3680.0" name="_markbottom"/>
+  <anchor x="2488.0" y="1200.0" name="mkmkbottom"/>
+  <anchor x="2296.0" y="2848.0" name="parent_bottom"/>
+  <outline>
+    <component base="commaturnsupcomb" xScale="-1.0" yScale="-1.0" yOffset="7936.0"/>
+  </outline>
+</glyph>

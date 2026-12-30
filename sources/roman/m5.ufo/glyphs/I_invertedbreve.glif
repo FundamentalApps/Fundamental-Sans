@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iinvertedbreve" format="2">
+  <advance width="2220"/>
+  <unicode hex="020A"/>
+  <anchor x="1115.3964576721191" y="0" name="bottom"/>
+  <anchor x="1115.3964576721191" y="3152" name="cross"/>
+  <anchor x="1947.3964576721191" y="0" name="ogonek"/>
+  <anchor x="2051.396457672119" y="0" name="right"/>
+  <anchor x="283.39645767211914" y="5960" name="tonos"/>
+  <anchor x="1115.3964576721191" y="7764" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="breveinvcomb" xOffset="-612.6035423278809" yOffset="1736"/>
+  </outline>
+</glyph>

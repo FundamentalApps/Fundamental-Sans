@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sixroman" format="2">
+  <advance width="5717"/>
+  <unicode hex="2175"/>
+  <anchor x="4772.2413511276245" y="0" name="bottom"/>
+  <anchor x="4772.2413511276245" y="5976" name="top"/>
+  <anchor x="4776.2413511276245" y="2376" name="cross"/>
+  <anchor x="5112.2413511276245" y="0" name="ogonek"/>
+  <outline>
+    <component base="v" xOffset="-48"/>
+    <component base="i" xOffset="3876.9805517196655"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>v</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>i</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

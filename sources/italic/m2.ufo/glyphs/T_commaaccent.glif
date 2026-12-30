@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcommaaccent" format="2">
+  <advance width="5120"/>
+  <unicode hex="0162"/>
+  <anchor x="2221.52774810791" y="0" name="bottom"/>
+  <anchor x="2601.52774810791" y="0" name="bottomr"/>
+  <anchor x="2225.52774810791" y="0" name="cedilla"/>
+  <anchor x="2725.52774810791" y="3052" name="cross"/>
+  <anchor x="2601.52774810791" y="0" name="cyrtic"/>
+  <anchor x="2401.52774810791" y="0" name="right"/>
+  <anchor x="3209.52774810791" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="2717.52774810791" y="5292.0" type="line"/>
+      <point x="1841.5277481079102" y="0.0" type="line"/>
+      <point x="1841.5277481079102" y="0.0"/>
+      <point x="1841.5277481079102" y="0.0"/>
+      <point x="1841.5277481079102" y="0.0" type="curve"/>
+      <point x="2601.52774810791" y="0.0" type="line"/>
+      <point x="2601.52774810791" y="0.0"/>
+      <point x="2601.52774810791" y="0.0"/>
+      <point x="2601.52774810791" y="0.0" type="curve"/>
+      <point x="3477.52774810791" y="5292.0" type="line"/>
+      <point x="5345.52774810791" y="5292.0" type="line"/>
+      <point x="5345.52774810791" y="5292.0"/>
+      <point x="5345.52774810791" y="5292.0"/>
+      <point x="5345.52774810791" y="5292.0" type="curve"/>
+      <point x="5457.52774810791" y="5960.0" type="line"/>
+      <point x="5457.52774810791" y="5960.0"/>
+      <point x="5457.52774810791" y="5960.0"/>
+      <point x="5457.52774810791" y="5960.0" type="curve"/>
+      <point x="953.5277481079102" y="5960.0" type="line"/>
+      <point x="953.5277481079102" y="5960.0"/>
+      <point x="953.5277481079102" y="5960.0"/>
+      <point x="953.5277481079102" y="5960.0" type="curve"/>
+      <point x="841.5277481079102" y="5292.0" type="line"/>
+      <point x="841.5277481079102" y="5292.0"/>
+      <point x="841.5277481079102" y="5292.0"/>
+      <point x="841.5277481079102" y="5292.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2556.62901311018" y="-1672.0"/>
+      <point x="2950.0691820606635" y="-1404.40538"/>
+      <point x="3017.52774810791" y="-980.0" type="curve"/>
+      <point x="3078.72774810791" y="-594.8"/>
+      <point x="2873.52774810791" y="-364.0"/>
+      <point x="2369.52774810791" y="-344.0" type="curve"/>
+      <point x="2425.52774810791" y="0.0" type="line"/>
+      <point x="2457.52774810791" y="192.0" type="line"/>
+      <point x="2077.52774810791" y="192.0" type="line"/>
+      <point x="1805.5277481079102" y="-728.0" type="line"/>
+      <point x="1805.5277481079102" y="-728.0"/>
+      <point x="1805.5277481079102" y="-728.0"/>
+      <point x="1805.5277481079102" y="-728.0" type="curve"/>
+      <point x="1805.5277481079102" y="-728.0"/>
+      <point x="1887.5277481079102" y="-728.0"/>
+      <point x="1969.52774810791" y="-728.0" type="curve"/>
+      <point x="2024.194414774577" y="-728.0"/>
+      <point x="2078.8610814412436" y="-728.0"/>
+      <point x="2133.52774810791" y="-728.0" type="curve"/>
+      <point x="2261.420870101697" y="-728.0"/>
+      <point x="2355.3693844397176" y="-752.35151"/>
+      <point x="2413.870361110282" y="-797.5272649999999" type="curve"/>
+      <point x="2472.371337780846" y="-842.70302"/>
+      <point x="2495.4247767839524" y="-908.70302"/>
+      <point x="2481.52774810791" y="-992.0" type="curve"/>
+      <point x="2453.934842634426" y="-1157.3789"/>
+      <point x="2296.294415998936" y="-1252.0"/>
+      <point x="2045.5277481079102" y="-1252.0" type="curve"/>
+      <point x="1573.5277481079102" y="-1252.0" type="line"/>
+      <point x="1573.5277481079102" y="-1252.0"/>
+      <point x="1573.5277481079102" y="-1252.0"/>
+      <point x="1573.5277481079102" y="-1252.0" type="curve"/>
+      <point x="1505.5277481079102" y="-1672.0" type="line"/>
+      <point x="1505.5277481079102" y="-1672.0"/>
+      <point x="1505.5277481079102" y="-1672.0"/>
+      <point x="1505.5277481079102" y="-1672.0" type="curve"/>
+      <point x="1981.5277481079102" y="-1672.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>cedilla</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>cedillacomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

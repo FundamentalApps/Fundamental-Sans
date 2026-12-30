@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ugrave" format="2">
+  <advance width="5588"/>
+  <unicode hex="00D9"/>
+  <anchor x="2447.426040649414" y="0" name="bottom"/>
+  <anchor x="4927.426040649414" y="2016" name="ogonek"/>
+  <anchor x="2695.426040649414" y="0" name="right"/>
+  <anchor x="5387.426040649414" y="5960" name="rtophorn"/>
+  <anchor x="3711.426040649414" y="7716" name="top"/>
+  <outline>
+    <component base="U"/>
+    <component base="gravecomb" xOffset="1607.426040649414" yOffset="1488.0"/>
+  </outline>
+</glyph>

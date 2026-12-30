@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlaut" format="2">
+  <advance width="4928"/>
+  <unicode hex="02DD"/>
+  <anchor x="2608.0" y="4472" name="_top"/>
+  <outline>
+    <contour>
+      <point x="3052.0" y="6328.0" type="line"/>
+      <point x="3052.0" y="6328.0"/>
+      <point x="3052.0" y="6328.0"/>
+      <point x="3052.0" y="6328.0" type="curve"/>
+      <point x="1748.0" y="6328.0" type="line"/>
+      <point x="1748.0" y="6328.0"/>
+      <point x="1748.0" y="6328.0"/>
+      <point x="1748.0" y="6328.0" type="curve"/>
+      <point x="1140.0" y="5024.0" type="line"/>
+      <point x="1140.0" y="5024.0"/>
+      <point x="1140.0" y="5024.0"/>
+      <point x="1140.0" y="5024.0" type="curve"/>
+      <point x="2196.0" y="5024.0" type="line"/>
+      <point x="2196.0" y="5024.0"/>
+      <point x="2196.0" y="5024.0"/>
+      <point x="2196.0" y="5024.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="4924.0" y="6328.0" type="line"/>
+      <point x="4924.0" y="6328.0"/>
+      <point x="4924.0" y="6328.0"/>
+      <point x="4924.0" y="6328.0" type="curve"/>
+      <point x="3484.0" y="6328.0" type="line"/>
+      <point x="3484.0" y="6328.0"/>
+      <point x="3484.0" y="6328.0"/>
+      <point x="3484.0" y="6328.0" type="curve"/>
+      <point x="2588.0" y="5024.0" type="line"/>
+      <point x="2588.0" y="5024.0"/>
+      <point x="2588.0" y="5024.0"/>
+      <point x="2588.0" y="5024.0" type="curve"/>
+      <point x="3676.0" y="5024.0" type="line"/>
+      <point x="3676.0" y="5024.0"/>
+      <point x="3676.0" y="5024.0"/>
+      <point x="3676.0" y="5024.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

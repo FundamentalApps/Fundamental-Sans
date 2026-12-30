@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dasiapneumatacyrilliccmb" format="2">
+  <unicode hex="0485"/>
+  <outline>
+    <contour>
+      <point x="-1863.8860262123803" y="5394.7616448230165" type="line"/>
+      <point x="-1771.9933227503866" y="5471.338897708011"/>
+      <point x="-1749.9721344875984" y="5603.6315760925"/>
+      <point x="-1812.1032901819967" y="5705.84734836393" type="curve"/>
+      <point x="-1952.0" y="5936.0" type="line"/>
+      <point x="-1945.075278019229" y="6247.612489134699" type="line"/>
+      <point x="-1940.0960906605267" y="6471.675920276309"/>
+      <point x="-2120.369586224748" y="6656.0"/>
+      <point x="-2344.488334841869" y="6656.0" type="curve"/>
+      <point x="-2344.488334841869" y="6656.0" type="line"/>
+      <point x="-2565.132534888211" y="6656.0"/>
+      <point x="-2744.0" y="6477.132534888211"/>
+      <point x="-2744.0" y="6256.488334841869" type="curve"/>
+      <point x="-2744.0" y="6164.834954230923" type="line"/>
+      <point x="-2744.0" y="6064.012970663419"/>
+      <point x="-2705.935713283771" y="5966.90787229498"/>
+      <point x="-2637.420923863419" y="5892.9430428071" type="curve"/>
+      <point x="-2195.7889224397295" y="5416.181223088344" type="line"/>
+      <point x="-2108.459173873084" y="5321.904789976625"/>
+      <point x="-1962.6092782195678" y="5312.49226815036"/>
+      <point x="-1863.8860262123803" y="5394.7616448230165" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>8</integer>
+    </dict>
+  </lib>
+</glyph>

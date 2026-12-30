@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rlinebelow" format="2">
+  <advance width="2848"/>
+  <unicode hex="1E5F"/>
+  <anchor x="940.1029586791992" y="0" name="bottom"/>
+  <anchor x="1304.1029586791992" y="0" name="bottomr"/>
+  <anchor x="948.1029586791992" y="2144" name="cross"/>
+  <anchor x="1660.1029586791992" y="4472" name="top"/>
+  <outline>
+    <component base="r"/>
+    <component base="macronsub" xOffset="-1011.8970413208008"/>
+  </outline>
+</glyph>

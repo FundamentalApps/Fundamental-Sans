@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bracketleft_quill" format="2">
+  <advance width="2928"/>
+  <unicode hex="2045"/>
+  <anchor x="1224.5278145981702" y="2544" name="cross"/>
+  <outline>
+    <contour>
+      <point x="2296.52781459817" y="-1176.0" type="line"/>
+      <point x="2517.4417145304874" y="-1176.0"/>
+      <point x="2696.52781459817" y="-996.9138999323175"/>
+      <point x="2696.52781459817" y="-776.0" type="curve"/>
+      <point x="2696.52781459817" y="-360.0" type="line"/>
+      <point x="2696.52781459817" y="-139.08610006768257"/>
+      <point x="2517.4417145304874" y="40.0"/>
+      <point x="2296.52781459817" y="40.0" type="curve"/>
+      <point x="2024.5278145981702" y="40.0" type="line"/>
+      <point x="2024.5278145981702" y="5048.0" type="line"/>
+      <point x="2296.52781459817" y="5048.0" type="line"/>
+      <point x="2517.4417145304874" y="5048.0"/>
+      <point x="2696.52781459817" y="5227.086100067682"/>
+      <point x="2696.52781459817" y="5448.0" type="curve"/>
+      <point x="2696.52781459817" y="5864.0" type="line"/>
+      <point x="2696.52781459817" y="6084.913899932318"/>
+      <point x="2517.4417145304874" y="6264.0"/>
+      <point x="2296.52781459817" y="6264.0" type="curve"/>
+      <point x="824.52781459817" y="6264.0" type="line"/>
+      <point x="603.6139146658526" y="6264.0"/>
+      <point x="424.52781459817004" y="6084.913899932318"/>
+      <point x="424.52781459817004" y="5864.0" type="curve"/>
+      <point x="424.52781459817004" y="-776.0" type="line"/>
+      <point x="424.52781459817004" y="-996.9138999323175"/>
+      <point x="603.6139146658526" y="-1176.0"/>
+      <point x="824.52781459817" y="-1176.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1224.5278145981702" y="3120.0" type="line"/>
+      <point x="1224.5278145981702" y="1968.0" type="line"/>
+      <point x="2296.52781459817" y="1968.0" type="line"/>
+      <point x="2517.4417145304874" y="1968.0"/>
+      <point x="2696.52781459817" y="2147.0861000676828"/>
+      <point x="2696.52781459817" y="2368.0" type="curve"/>
+      <point x="2696.52781459817" y="2720.0" type="line"/>
+      <point x="2696.52781459817" y="2940.9138999323172"/>
+      <point x="2517.4417145304874" y="3120.0"/>
+      <point x="2296.52781459817" y="3120.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>bracketleft</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

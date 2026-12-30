@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotless" format="2">
+  <advance width="1396"/>
+  <unicode hex="0131"/>
+  <anchor x="345.6488265991211" y="0" name="bottom"/>
+  <anchor x="729.6488265991211" y="2328" name="cross"/>
+  <anchor x="437.6488265991211" y="0" name="ogonek"/>
+  <anchor x="1045.648826599121" y="4224" name="top"/>
+  <outline>
+    <contour>
+      <point x="437.6488265991211" y="0.0" type="line"/>
+      <point x="437.6488265991211" y="0.0"/>
+      <point x="437.6488265991211" y="0.0"/>
+      <point x="437.6488265991211" y="0.0" type="curve"/>
+      <point x="1137.648826599121" y="4224.0" type="line"/>
+      <point x="1137.648826599121" y="4224.0"/>
+      <point x="1137.648826599121" y="4224.0"/>
+      <point x="1137.648826599121" y="4224.0" type="curve"/>
+      <point x="953.6488265991211" y="4224.0" type="line"/>
+      <point x="953.6488265991211" y="4224.0"/>
+      <point x="953.6488265991211" y="4224.0"/>
+      <point x="953.6488265991211" y="4224.0" type="curve"/>
+      <point x="253.6488265991211" y="0.0" type="line"/>
+      <point x="253.6488265991211" y="0.0"/>
+      <point x="253.6488265991211" y="0.0"/>
+      <point x="253.6488265991211" y="0.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

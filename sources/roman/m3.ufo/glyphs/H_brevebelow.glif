@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbrevebelow" format="2">
+  <advance width="6072"/>
+  <unicode hex="1E2A"/>
+  <anchor x="3010.89444732666" y="0" name="bottom"/>
+  <anchor x="1058.8944473266602" y="0" name="cedilla"/>
+  <anchor x="5318.89444732666" y="0" name="cyrtic"/>
+  <anchor x="4598.89444732666" y="0" name="lfthook"/>
+  <anchor x="5326.89444732666" y="0" name="right"/>
+  <anchor x="702.8944473266602" y="5960" name="tonos"/>
+  <anchor x="3010.89444732666" y="5960" name="top"/>
+  <outline>
+    <component base="H"/>
+    <component base="brevesubcomb" xOffset="5278.89444732666"/>
+  </outline>
+</glyph>

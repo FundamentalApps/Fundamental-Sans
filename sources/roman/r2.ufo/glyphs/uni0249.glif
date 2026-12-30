@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0249" format="2">
+  <advance width="1916"/>
+  <unicode hex="0249"/>
+  <anchor x="1832.089126586914" y="0" name="_right"/>
+  <anchor x="696.0891265869141" y="-1828" name="bottom"/>
+  <anchor x="920.0891265869141" y="2600" name="cross"/>
+  <anchor x="924.0891265869141" y="6156" name="top"/>
+  <outline>
+    <component base="uni0249.ccmp"/>
+    <component base="dotaccentcomb" xOffset="-63.91087341308594"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>uni0249.ccmp</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

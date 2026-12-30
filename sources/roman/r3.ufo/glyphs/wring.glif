@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wring" format="2">
+  <advance width="6140"/>
+  <unicode hex="1E98"/>
+  <anchor x="3075.267114639282" y="0.0" name="bottom"/>
+  <anchor x="3075.267114639282" y="4224.0" name="top"/>
+  <outline>
+    <component base="w"/>
+    <component base="ringcomb" xOffset="1923.2671146392822"/>
+  </outline>
+</glyph>

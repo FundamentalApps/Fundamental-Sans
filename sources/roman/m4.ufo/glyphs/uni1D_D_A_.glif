@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DDA" format="2">
+  <unicode hex="1DDA"/>
+  <outline>
+    <contour>
+      <point x="-1664.0" y="7048.0" type="line"/>
+      <point x="-1664.0" y="7048.0"/>
+      <point x="-1664.0" y="7048.0"/>
+      <point x="-1664.0" y="7048.0" type="curve"/>
+      <point x="-2304.0" y="7048.0" type="line"/>
+      <point x="-2304.0" y="7048.0"/>
+      <point x="-2304.0" y="7048.0"/>
+      <point x="-2304.0" y="7048.0" type="curve"/>
+      <point x="-2408.0" y="6520.0" type="line"/>
+      <point x="-2408.0" y="4960.0" type="line"/>
+      <point x="-2408.0" y="4712.31328"/>
+      <point x="-2588.68316" y="4512.0"/>
+      <point x="-2864.0" y="4512.0" type="curve"/>
+      <point x="-2937.601707698594" y="4512.0"/>
+      <point x="-3006.135610264792" y="4525.333333333333"/>
+      <point x="-3068.5059806351624" y="4546.074074074074" type="curve"/>
+      <point x="-3130.876351005533" y="4566.814814814815"/>
+      <point x="-3187.083189180076" y="4594.9629629629635"/>
+      <point x="-3236.030768095359" y="4624.592592592592" type="curve"/>
+      <point x="-3309.452136468284" y="4669.0370370370365"/>
+      <point x="-3360.0" y="4712.0"/>
+      <point x="-3360.0" y="4712.0" type="curve"/>
+      <point x="-3360.0" y="4712.0"/>
+      <point x="-3360.0" y="4712.0"/>
+      <point x="-3360.0" y="4712.0" type="curve"/>
+      <point x="-3680.0" y="4272.0" type="line"/>
+      <point x="-3680.0" y="4272.0"/>
+      <point x="-3680.0" y="4272.0"/>
+      <point x="-3680.0" y="4272.0" type="curve"/>
+      <point x="-3680.0" y="4272.0"/>
+      <point x="-3622.2190110448046" y="4215.423999999999"/>
+      <point x="-3545.11208835844" y="4168.191999999999" type="curve"/>
+      <point x="-3493.7074732341966" y="4136.704"/>
+      <point x="-3436.7815395030266" y="4108.448"/>
+      <point x="-3377.0962650753195" y="4083.776" type="curve"/>
+      <point x="-3317.4109906476124" y="4059.104"/>
+      <point x="-3254.966375523369" y="4038.016"/>
+      <point x="-3192.524397612979" y="4020.864" type="curve"/>
+      <point x="-3130.082419702589" y="4003.712"/>
+      <point x="-3067.6430790060526" y="3990.4959999999996"/>
+      <point x="-3007.968353433759" y="3981.5679999999998" type="curve"/>
+      <point x="-2948.293627861466" y="3972.64"/>
+      <point x="-2891.3835174134165" y="3968.0"/>
+      <point x="-2840.0" y="3968.0" type="curve"/>
+      <point x="-2162.37236" y="3968.0"/>
+      <point x="-1664.0" y="4381.12536"/>
+      <point x="-1664.0" y="4944.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-2912" y="4792" type="curve" smooth="yes"/>
+      <point x="-2407.8955051481325" y="4795.679594852933"/>
+      <point x="-2152" y="5328"/>
+      <point x="-2048" y="5912" type="curve"/>
+      <point x="-2048" y="5936" type="line"/>
+      <point x="-2152" y="6576"/>
+      <point x="-2338.9866205100025" y="7088.0"/>
+      <point x="-2912" y="7088" type="curve" smooth="yes"/>
+      <point x="-3460.29392" y="7088"/>
+      <point x="-3840" y="6599.64692"/>
+      <point x="-3840" y="5960" type="curve" smooth="yes"/>
+      <point x="-3840" y="5920" type="line" smooth="yes"/>
+      <point x="-3840" y="5291.15308"/>
+      <point x="-3460.29392" y="4796"/>
+    </contour>
+    <contour>
+      <point x="-2712" y="5376" type="curve" smooth="yes"/>
+      <point x="-2951.67588" y="5376"/>
+      <point x="-3108" y="5632.0"/>
+      <point x="-3104" y="5920" type="curve" smooth="yes"/>
+      <point x="-3104" y="5960" type="line" smooth="yes"/>
+      <point x="-3104" y="6270.5084"/>
+      <point x="-2946.27588" y="6520"/>
+      <point x="-2712" y="6520" type="curve" smooth="yes"/>
+      <point x="-2445.579069772966" y="6520.0"/>
+      <point x="-2340" y="6320"/>
+      <point x="-2312" y="5936" type="curve"/>
+      <point x="-2312" y="5896" type="line"/>
+      <point x="-2340" y="5584"/>
+      <point x="-2438.4" y="5376.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>40</integer>
+    </dict>
+  </lib>
+</glyph>

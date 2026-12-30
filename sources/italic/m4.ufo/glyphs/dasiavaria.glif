@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dasiavaria" format="2">
+  <advance width="4408"/>
+  <unicode hex="1FDD"/>
+  <anchor x="2328.0" y="4472" name="_top"/>
+  <outline>
+    <component base="dasia"/>
+    <component base="varia" xScale="0.8656" yScale="1.0407" xOffset="1488.0" yOffset="-204.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>dasia</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>varia</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zerothird" format="2">
+  <advance width="8632"/>
+  <unicode hex="2189"/>
+  <anchor x="2048.0" y="4276" name="center"/>
+  <anchor x="7188.0" y="3368" name="top"/>
+  <outline>
+    <component base="zero.numr"/>
+    <component base="fraction" xOffset="3440.0"/>
+    <component base="three.dnom" xOffset="5416.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>three.dnom</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

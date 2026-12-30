@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nine.ss01" format="2">
+  <advance width="4513"/>
+  <unicode hex="E070"/>
+  <outline>
+    <contour>
+      <point x="1306.1242000000002" y="6040.0"/>
+      <point x="537.0" y="5206.61796"/>
+      <point x="537.0" y="4176.0" type="curve"/>
+      <point x="537.0" y="3152.0"/>
+      <point x="1306.1242000000002" y="2320.0"/>
+      <point x="2257.0" y="2320.0" type="curve"/>
+      <point x="2772.390664705882" y="2320.0"/>
+      <point x="3117.0" y="2552.0"/>
+      <point x="3225.0" y="2728.0" type="curve"/>
+      <point x="3185.0" y="2728.0" type="line"/>
+      <point x="1297.0" y="0.0" type="line"/>
+      <point x="1297.0" y="0.0"/>
+      <point x="1297.0" y="0.0"/>
+      <point x="1297.0" y="0.0" type="curve"/>
+      <point x="1521.0" y="0.0" type="line"/>
+      <point x="1521.0" y="0.0"/>
+      <point x="1521.0" y="0.0"/>
+      <point x="1521.0" y="0.0" type="curve"/>
+      <point x="3585.0" y="2992.0" type="line"/>
+      <point x="3817.0" y="3328.0"/>
+      <point x="3977.0" y="3728.927048851219"/>
+      <point x="3977.0" y="4176.0" type="curve"/>
+      <point x="3977.0" y="5206.61796"/>
+      <point x="3207.8758" y="6040.0"/>
+      <point x="2257.0" y="6040.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2257.0" y="5856.0" type="curve" smooth="yes"/>
+      <point x="3105.0" y="5856.0"/>
+      <point x="3793.0" y="5103.9252"/>
+      <point x="3793.0" y="4176.0" type="curve" smooth="yes"/>
+      <point x="3793.0" y="3256.0"/>
+      <point x="3105.0" y="2504.0"/>
+      <point x="2257.0" y="2504.0" type="curve" smooth="yes"/>
+      <point x="1413.0" y="2504.0"/>
+      <point x="721.0" y="3256.0"/>
+      <point x="721.0" y="4176.0" type="curve" smooth="yes"/>
+      <point x="721.0" y="5103.9252"/>
+      <point x="1413.0" y="5856.0"/>
+    </contour>
+  </outline>
+</glyph>

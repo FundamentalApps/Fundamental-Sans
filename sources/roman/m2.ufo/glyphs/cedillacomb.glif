@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedillacomb" format="2">
+  <unicode hex="0327"/>
+  <anchor x="1064" y="0" name="_cedilla"/>
+  <outline>
+    <contour>
+      <point x="1664.67886" y="-1672.0"/>
+      <point x="2020.0" y="-1410.9602"/>
+      <point x="2020.0" y="-992.0" type="curve"/>
+      <point x="2020.0" y="-603.2"/>
+      <point x="1784.0" y="-364.0"/>
+      <point x="1264.0" y="-344.0" type="curve"/>
+      <point x="1264.0" y="0.0" type="line"/>
+      <point x="1264.0" y="192.0" type="line"/>
+      <point x="1264.0" y="192.0"/>
+      <point x="1264.0" y="192.0"/>
+      <point x="1264.0" y="192.0" type="curve"/>
+      <point x="884.0" y="192.0" type="line"/>
+      <point x="884.0" y="192.0"/>
+      <point x="884.0" y="192.0"/>
+      <point x="884.0" y="192.0" type="curve"/>
+      <point x="764.0" y="-728.0" type="line"/>
+      <point x="764.0" y="-728.0"/>
+      <point x="764.0" y="-728.0"/>
+      <point x="764.0" y="-728.0" type="curve"/>
+      <point x="764.0" y="-728.0"/>
+      <point x="846.0" y="-728.0"/>
+      <point x="928.0" y="-728.0" type="curve"/>
+      <point x="982.6666666666666" y="-728.0"/>
+      <point x="1037.3333333333333" y="-728.0"/>
+      <point x="1092.0" y="-728.0" type="curve"/>
+      <point x="1217.23794" y="-728.0"/>
+      <point x="1315.23794" y="-751.205275"/>
+      <point x="1381.928455" y="-795.3079125" type="curve"/>
+      <point x="1448.61897" y="-839.4105500000001"/>
+      <point x="1484.0" y="-904.4105500000001"/>
+      <point x="1484.0" y="-988.0" type="curve"/>
+      <point x="1484.0" y="-1156.3939599999999"/>
+      <point x="1342.47588" y="-1252.0"/>
+      <point x="1092.0" y="-1252.0" type="curve"/>
+      <point x="620.0" y="-1252.0" type="line"/>
+      <point x="620.0" y="-1252.0"/>
+      <point x="620.0" y="-1252.0"/>
+      <point x="620.0" y="-1252.0" type="curve"/>
+      <point x="620.0" y="-1672.0" type="line"/>
+      <point x="620.0" y="-1672.0"/>
+      <point x="620.0" y="-1672.0"/>
+      <point x="620.0" y="-1672.0" type="curve"/>
+      <point x="1096.0" y="-1672.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>549</integer>
+    </dict>
+  </lib>
+</glyph>

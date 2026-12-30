@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zero.numr.slash" format="2">
+  <advance width="3164"/>
+  <anchor x="1920.0" y="4336" name="center"/>
+  <anchor x="2188.0" y="5960" name="top"/>
+  <outline>
+    <component base="zero.dnom.slash" xOffset="448.0" yOffset="2712.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>zero.dnom.slash</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

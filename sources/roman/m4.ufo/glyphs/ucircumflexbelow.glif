@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ucircumflexbelow" format="2">
+  <advance width="5284"/>
+  <unicode hex="1E77"/>
+  <anchor x="2684.153175354004" y="0" name="bottom"/>
+  <anchor x="4872.153175354004" y="0" name="ogonek"/>
+  <anchor x="3264.153175354004" y="4472" name="rtophorn"/>
+  <anchor x="2624.153175354004" y="4472" name="top"/>
+  <outline>
+    <component base="u"/>
+    <component base="circumflexsubcomb" xOffset="5344.153175354004"/>
+  </outline>
+</glyph>

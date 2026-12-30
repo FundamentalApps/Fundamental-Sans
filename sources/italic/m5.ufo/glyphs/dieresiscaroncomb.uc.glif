@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscaroncomb.uc" format="2">
+  <advance width="5192"/>
+  <unicode hex="E117"/>
+  <anchor x="3778.0" y="9117.2" name="top"/>
+  <anchor x="3232.0" y="5960" name="_top"/>
+  <outline>
+    <component base="dieresiscaroncomb.lc" xOffset="288.0" yOffset="1736.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>dieresiscaroncomb.lc</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

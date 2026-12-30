@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="M.circled" format="2">
+  <advance width="11388"/>
+  <unicode hex="24C2"/>
+  <anchor x="5364.0" y="0" name="bottom"/>
+  <anchor x="8832.0" y="0" name="cyrtic"/>
+  <anchor x="6352.0" y="5960" name="top"/>
+  <outline>
+    <component base="largeCircle"/>
+    <component base="M" xScale="0.78495" yxScale="0.00978" yScale="0.84403" xOffset="2762.50831" yOffset="464.79285"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>M</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

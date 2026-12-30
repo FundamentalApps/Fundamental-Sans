@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_tildecross.cn" format="2">
+  <advance width="3832"/>
+  <anchor x="2002.0" y="3488" name="top"/>
+  <anchor x="1912.0" y="3072" name="_cross"/>
+  <outline>
+    <component base="tildecomb" xScale="1.25" xOffset="-568" yOffset="-2504"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>tildecomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

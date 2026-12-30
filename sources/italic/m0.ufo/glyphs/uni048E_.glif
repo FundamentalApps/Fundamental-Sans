@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni048E" format="2">
+  <advance width="4736"/>
+  <unicode hex="048E"/>
+  <anchor x="1214.6934814453125" y="5960" name="tonos"/>
+  <anchor x="3006.6934814453125" y="5960" name="top"/>
+  <anchor x="1382.6934814453125" y="5960" name="topl"/>
+  <outline>
+    <contour>
+      <point x="3174.6934814453125" y="3528.0" type="line"/>
+      <point x="3174.6934814453125" y="3528.0"/>
+      <point x="3174.6934814453125" y="3528.0"/>
+      <point x="3174.6934814453125" y="3528.0" type="curve"/>
+      <point x="4006.6934814453125" y="2104.0" type="line"/>
+      <point x="4006.6934814453125" y="2104.0"/>
+      <point x="4006.6934814453125" y="2104.0"/>
+      <point x="4006.6934814453125" y="2104.0" type="curve"/>
+      <point x="4158.6934814453125" y="2208.0" type="line"/>
+      <point x="4158.6934814453125" y="2208.0"/>
+      <point x="4158.6934814453125" y="2208.0"/>
+      <point x="4158.6934814453125" y="2208.0" type="curve"/>
+      <point x="3326.6934814453125" y="3624.0" type="line"/>
+      <point x="3326.6934814453125" y="3624.0"/>
+      <point x="3326.6934814453125" y="3624.0"/>
+      <point x="3326.6934814453125" y="3624.0" type="curve"/>
+    </contour>
+    <component base="P" xOffset="-24.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>P</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

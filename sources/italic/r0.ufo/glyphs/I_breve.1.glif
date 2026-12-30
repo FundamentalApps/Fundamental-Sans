@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ibreve.1" format="2">
+  <advance width="3076"/>
+  <unicode hex="E016"/>
+  <anchor x="1168.0" y="0" name="bottom"/>
+  <anchor x="1672.0" y="3072" name="cross"/>
+  <anchor x="2224.0" y="0" name="ogonek"/>
+  <anchor x="2324.0" y="0" name="right"/>
+  <anchor x="1260.0" y="5960" name="tonos"/>
+  <anchor x="2432.0" y="7616" name="top"/>
+  <outline>
+    <component base="I.1"/>
+    <component base="brevecomb" xOffset="380.0" yOffset="1488.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>I.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

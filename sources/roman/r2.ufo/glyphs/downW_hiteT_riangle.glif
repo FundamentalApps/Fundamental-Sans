@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="downWhiteTriangle" format="2">
+  <advance width="8280"/>
+  <unicode hex="25BD"/>
+  <outline>
+    <contour>
+      <point x="3849.7793735216187" y="110.45222354265638" type="line"/>
+      <point x="3978.257519025508" y="-107.9054829789749"/>
+      <point x="4293.9937245840365" y="-108.05346922792918"/>
+      <point x="4422.676503062027" y="110.18370540712169" type="curve"/>
+      <point x="7576.408832330032" y="5458.697634272774" type="line"/>
+      <point x="7707.084149735995" y="5680.314018395949"/>
+      <point x="7547.313249463238" y="5960.0"/>
+      <point x="7290.039348161571" y="5960.0" type="curve"/>
+      <point x="989.3278637781706" y="5960.0" type="line"/>
+      <point x="732.1928166825147" y="5960.0"/>
+      <point x="572.403117618672" y="5680.585259326206"/>
+      <point x="702.8002184062227" y="5458.9661524083085" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1572" y="5296" type="line"/>
+      <point x="6708" y="5296" type="line"/>
+      <point x="4136" y="932" type="line"/>
+    </contour>
+  </outline>
+</glyph>

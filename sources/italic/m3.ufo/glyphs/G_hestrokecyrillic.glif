@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ghestrokecyrillic" format="2">
+  <advance width="4440"/>
+  <unicode hex="0492"/>
+  <anchor x="1628.6648695468903" y="2980" name="cross"/>
+  <anchor x="1048.6648695468903" y="0" name="cyrtic"/>
+  <anchor x="3124.6648695468903" y="5960" name="top"/>
+  <outline>
+    <component base="Ge-cy"/>
+    <component base="crossbar.uc" xOffset="-331.33513045310974"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>crossbar.uc</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Mdotbelow" format="2">
+  <advance width="7084"/>
+  <unicode hex="1E42"/>
+  <anchor x="3154.6934814453125" y="0" name="bottom"/>
+  <anchor x="5762.6934814453125" y="0" name="cyrtic"/>
+  <anchor x="4142.6934814453125" y="5960" name="top"/>
+  <outline>
+    <component base="M"/>
+    <component base="dotbelow" xOffset="2782.6934814453125"/>
+  </outline>
+</glyph>

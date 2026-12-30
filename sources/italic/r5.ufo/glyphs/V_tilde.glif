@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Vtilde" format="2">
+  <advance width="6188"/>
+  <unicode hex="1E7C"/>
+  <anchor x="2744.383318424225" y="0.0" name="bottom"/>
+  <anchor x="4032.383318424225" y="7728.0" name="top"/>
+  <outline>
+    <component base="V"/>
+    <component base="tildecomb" xOffset="1332.3833184242249" yOffset="1736.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ldot" format="2">
+  <advance width="4396"/>
+  <unicode hex="013F"/>
+  <anchor x="1993.801742553711" y="0" name="bottom"/>
+  <anchor x="1605.801742553711" y="2980" name="cross"/>
+  <anchor x="2485.801742553711" y="3188" name="dot"/>
+  <anchor x="2993.801742553711" y="5960" name="raccent"/>
+  <anchor x="3033.801742553711" y="3884" name="top"/>
+  <outline>
+    <component base="L"/>
+    <component base="dotaccentcomb" xOffset="1393.801742553711" yOffset="-2272.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>L</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dotaccentcomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

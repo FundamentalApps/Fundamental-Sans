@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="crossbar.uc" format="2">
+  <advance width="4240"/>
+  <unicode hex="EEDE"/>
+  <anchor x="2120.0" y="2980.0" name="_cross"/>
+  <outline>
+    <contour>
+      <point x="3528.0" y="2468.0" type="line"/>
+      <point x="3810.769791913366" y="2468.0"/>
+      <point x="4040.0" y="2697.230208086634"/>
+      <point x="4040.0" y="2980.0" type="curve"/>
+      <point x="4040.0" y="2980.0" type="line"/>
+      <point x="4040.0" y="3262.769791913366"/>
+      <point x="3810.769791913366" y="3492.0"/>
+      <point x="3528.0" y="3492.0" type="curve"/>
+      <point x="712.0" y="3492.0" type="line"/>
+      <point x="429.2302080866337" y="3492.0"/>
+      <point x="200.0" y="3262.769791913366"/>
+      <point x="200.0" y="2980.0" type="curve"/>
+      <point x="200.0" y="2980.0" type="line"/>
+      <point x="200.0" y="2697.230208086634"/>
+      <point x="429.2302080866337" y="2468.0"/>
+      <point x="712.0" y="2468.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

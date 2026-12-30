@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twofifths" format="2">
+  <advance width="8252"/>
+  <unicode hex="2156"/>
+  <anchor x="1728.0" y="4068" name="cross"/>
+  <anchor x="1508.0" y="5960" name="top"/>
+  <outline>
+    <component base="two.numr"/>
+    <component base="fraction" xOffset="3196"/>
+    <component base="five.dnom" xOffset="5276.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>five.dnom</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

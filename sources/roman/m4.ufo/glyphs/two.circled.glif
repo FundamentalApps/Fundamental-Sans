@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="two.circled" format="2">
+  <advance width="11384"/>
+  <unicode hex="2461"/>
+  <unicode hex="2781"/>
+  <anchor x="6164.0" y="2692" name="cross"/>
+  <anchor x="5684.0" y="5960" name="top"/>
+  <outline>
+    <component base="largeCircle"/>
+    <component base="two" xScale="0.95033" yScale="0.95033" xOffset="3132.94323" yOffset="148.02932"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>two</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

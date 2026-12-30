@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="insertionsymbol" format="2">
+  <advance width="6376"/>
+  <unicode hex="2380"/>
+  <anchor x="3052.52781459817" y="2672" name="bottom"/>
+  <anchor x="4344.52781459817" y="2672" name="ogonek"/>
+  <anchor x="3060.52781459817" y="5060" name="top"/>
+  <outline>
+    <contour>
+      <point x="5784.496070565796" y="2503.9682559676257" type="line"/>
+      <point x="5925.236373164384" y="2644.7085585662135"/>
+      <point x="5923.421102027637" y="2873.4471278027036"/>
+      <point x="5780.464834341728" y="3011.9360121234276" type="curve"/>
+      <point x="5780.464834341728" y="3011.9360121234276" type="line"/>
+      <point x="5640.681710380748" y="3147.3509134606275"/>
+      <point x="5418.1124163399345" y="3145.5846017417643"/>
+      <point x="5280.496070565796" y="3007.9682559676257" type="curve"/>
+      <point x="3184.52781459817" y="912.0" type="line"/>
+      <point x="1088.711129951982" y="3007.816684646188" type="line"/>
+      <point x="951.3232788700037" y="3145.2045357281663"/>
+      <point x="728.8495602591231" y="3146.0944163647478"/>
+      <point x="590.367037738309" y="3009.8100291220417" type="curve"/>
+      <point x="590.367037738309" y="3009.8100291220417" type="line"/>
+      <point x="450.44721700465436" y="2872.111157923842"/>
+      <point x="449.38808841574155" y="2646.822702941368"/>
+      <point x="588.0070501283333" y="2507.814362122842" type="curve"/>
+      <point x="2932.5283106482243" y="156.7073677250861" type="line"/>
+      <point x="3071.6465851306866" y="17.198311572729324"/>
+      <point x="3297.5676962970806" y="17.039881698910563"/>
+      <point x="3436.881498634644" y="156.35368403647357" type="curve"/>
+    </contour>
+    <component base="a.sups" xOffset="1536" yOffset="-744"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.sups</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

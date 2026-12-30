@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circleblack" format="2">
+  <advance width="7272"/>
+  <unicode hex="25CF"/>
+  <outline>
+    <contour>
+      <point x="3278.2279205322266" y="-92" type="curve" smooth="yes"/>
+      <point x="4966.227920532227" y="-92"/>
+      <point x="6562.406564378783" y="1277.0791"/>
+      <point x="6842.227920532227" y="2968" type="curve" smooth="yes"/>
+      <point x="7126.227920532227" y="4668.0"/>
+      <point x="5970.227920532227" y="6052"/>
+      <point x="4270.227920532227" y="6052" type="curve" smooth="yes"/>
+      <point x="2578.875587660917" y="6052"/>
+      <point x="982.0492766856702" y="4682.9209"/>
+      <point x="702.2279205322266" y="2992" type="curve" smooth="yes"/>
+      <point x="422.22792053222656" y="1291.9999999999998"/>
+      <point x="1574.2279205322266" y="-92"/>
+    </contour>
+  </outline>
+</glyph>

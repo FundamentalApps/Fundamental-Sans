@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="downArrowHead" format="2">
+  <advance width="6404"/>
+  <unicode hex="2304"/>
+  <outline>
+    <contour>
+      <point x="5604.0" y="2296.0" type="line"/>
+      <point x="5604.0" y="2296.0"/>
+      <point x="5604.0" y="2296.0"/>
+      <point x="5604.0" y="2296.0" type="curve"/>
+      <point x="5208.0" y="2752.0" type="line"/>
+      <point x="5208.0" y="2752.0"/>
+      <point x="5208.0" y="2752.0"/>
+      <point x="5208.0" y="2752.0" type="curve"/>
+      <point x="2952.0" y="824.0" type="line"/>
+      <point x="1336.0" y="2752.0" type="line"/>
+      <point x="1336.0" y="2752.0"/>
+      <point x="1336.0" y="2752.0"/>
+      <point x="1336.0" y="2752.0" type="curve"/>
+      <point x="816.0" y="2296.0" type="line"/>
+      <point x="816.0" y="2296.0"/>
+      <point x="816.0" y="2296.0"/>
+      <point x="816.0" y="2296.0" type="curve"/>
+      <point x="2828.0" y="-96.0" type="line"/>
+      <point x="2828.0" y="-96.0"/>
+      <point x="2828.0" y="-96.0"/>
+      <point x="2828.0" y="-96.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

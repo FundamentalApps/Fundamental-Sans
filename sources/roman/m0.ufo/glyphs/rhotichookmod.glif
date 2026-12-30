@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhotichookmod" format="2">
+  <advance width="2208"/>
+  <unicode hex="02DE"/>
+  <anchor x="80" y="2536" name="_rhotichook"/>
+  <outline>
+    <contour>
+      <point x="1152.0" y="2032.0"/>
+      <point x="1416.0" y="1712.0"/>
+      <point x="1800.0" y="1704.0" type="curve"/>
+      <point x="1856.0" y="1704.0"/>
+      <point x="1911.0" y="1710.0"/>
+      <point x="1965.5" y="1721.0" type="curve"/>
+      <point x="2047.25" y="1737.5"/>
+      <point x="2128.0" y="1768.0"/>
+      <point x="2128.0" y="1768.0" type="curve"/>
+      <point x="2128.0" y="1768.0"/>
+      <point x="2128.0" y="1768.0"/>
+      <point x="2128.0" y="1768.0" type="curve"/>
+      <point x="2080.0" y="1928.0" type="line"/>
+      <point x="2080.0" y="1928.0"/>
+      <point x="2080.0" y="1928.0"/>
+      <point x="2080.0" y="1928.0" type="curve"/>
+      <point x="2080.0" y="1928.0"/>
+      <point x="2055.875" y="1918.9375"/>
+      <point x="2027.75" y="1911.625" type="curve"/>
+      <point x="2009.0" y="1906.75"/>
+      <point x="1989.0" y="1902.5"/>
+      <point x="1968.0" y="1899.0" type="curve"/>
+      <point x="1947.0" y="1895.5"/>
+      <point x="1925.0" y="1892.75"/>
+      <point x="1902.25" y="1890.875" type="curve"/>
+      <point x="1879.5" y="1889.0"/>
+      <point x="1856.0" y="1888.0"/>
+      <point x="1832.0" y="1888.0" type="curve"/>
+      <point x="1747.0" y="1890.0"/>
+      <point x="1670.75" y="1908.75"/>
+      <point x="1603.125" y="1945.4375" type="curve"/>
+      <point x="1535.5" y="1982.125"/>
+      <point x="1476.5" y="2036.75"/>
+      <point x="1426.0" y="2110.5" type="curve"/>
+      <point x="1375.5" y="2184.25"/>
+      <point x="1333.5" y="2277.125"/>
+      <point x="1299.875" y="2390.3125" type="curve"/>
+      <point x="1266.25" y="2503.5"/>
+      <point x="1241.0" y="2637.0"/>
+      <point x="1224.0" y="2792.0" type="curve"/>
+      <point x="1224.0" y="2792.0"/>
+      <point x="1224.0" y="2792.0"/>
+      <point x="1224.0" y="2792.0" type="curve"/>
+      <point x="72.0" y="2608.0" type="line"/>
+      <point x="72.0" y="2608.0"/>
+      <point x="72.0" y="2608.0"/>
+      <point x="72.0" y="2608.0" type="curve"/>
+      <point x="72.0" y="2424.0" type="line"/>
+      <point x="72.0" y="2424.0"/>
+      <point x="72.0" y="2424.0"/>
+      <point x="72.0" y="2424.0" type="curve"/>
+      <point x="1096.0" y="2576.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

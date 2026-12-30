@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="baht" format="2">
+  <advance width="5248"/>
+  <unicode hex="0E3F"/>
+  <anchor x="2121.801742553711" y="0" name="bottom"/>
+  <anchor x="1169.801742553711" y="1688" name="cross"/>
+  <anchor x="3077.801742553711" y="5960" name="top"/>
+  <anchor x="1225.801742553711" y="5960" name="topl"/>
+  <outline>
+    <contour>
+      <point x="2249.801742553711" y="-744.0" type="line"/>
+      <point x="2249.801742553711" y="-744.0"/>
+      <point x="2249.801742553711" y="-744.0"/>
+      <point x="2249.801742553711" y="-744.0" type="curve"/>
+      <point x="3481.801742553711" y="6704.0" type="line"/>
+      <point x="3481.801742553711" y="6704.0"/>
+      <point x="3481.801742553711" y="6704.0"/>
+      <point x="3481.801742553711" y="6704.0" type="curve"/>
+      <point x="3001.801742553711" y="6704.0" type="line"/>
+      <point x="3001.801742553711" y="6704.0"/>
+      <point x="3001.801742553711" y="6704.0"/>
+      <point x="3001.801742553711" y="6704.0" type="curve"/>
+      <point x="1769.801742553711" y="-744.0" type="line"/>
+      <point x="1769.801742553711" y="-744.0"/>
+      <point x="1769.801742553711" y="-744.0"/>
+      <point x="1769.801742553711" y="-744.0" type="curve"/>
+    </contour>
+    <component base="B"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

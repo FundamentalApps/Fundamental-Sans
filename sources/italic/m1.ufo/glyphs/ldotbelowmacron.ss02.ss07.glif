@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldotbelowmacron.ss02.ss07" format="2">
+  <advance width="1444"/>
+  <unicode hex="E27F"/>
+  <anchor x="572.0" y="0" name="bottom"/>
+  <anchor x="864.0" y="2980" name="centerr"/>
+  <anchor x="792.0" y="3072" name="cross"/>
+  <anchor x="1912.0" y="5960" name="raccent"/>
+  <anchor x="1496.0" y="7340" name="top"/>
+  <outline>
+    <component base="l.ss02"/>
+    <component base="dotbelow.ss07" xOffset="428.0"/>
+    <component base="macroncomb" xOffset="-620.0" yOffset="1736.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>l.ss02</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

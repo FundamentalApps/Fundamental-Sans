@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Udieresisacute" format="2">
+  <advance width="5864"/>
+  <unicode hex="01D7"/>
+  <anchor x="2537.7931327819824" y="0" name="bottom"/>
+  <anchor x="5461.793132781982" y="2092" name="ogonek"/>
+  <anchor x="3049.7931327819824" y="0" name="right"/>
+  <anchor x="4485.793132781982" y="5960" name="rtophorn"/>
+  <anchor x="4087.393132781983" y="9058.4" name="top"/>
+  <outline>
+    <component base="U"/>
+    <component base="dieresisacutecomb.uc" xOffset="249.79313278198242"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dieresisacutecomb.uc</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

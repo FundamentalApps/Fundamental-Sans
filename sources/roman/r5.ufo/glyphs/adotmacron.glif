@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adotmacron" format="2">
+  <advance width="4604"/>
+  <unicode hex="01E1"/>
+  <anchor x="2243.909019470215" y="0" name="bottom"/>
+  <anchor x="4315.909019470215" y="0" name="ogonek"/>
+  <anchor x="2251.909019470215" y="4224" name="top"/>
+  <outline>
+    <component base="a"/>
+    <component base="dotmacron.lc" xOffset="971.9090194702148"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dotmacron.lc</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

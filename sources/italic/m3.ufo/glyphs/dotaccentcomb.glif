@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccentcomb" format="2">
+  <unicode hex="0307"/>
+  <anchor x="1200.0" y="4224" name="_top"/>
+  <anchor x="1488.0" y="5976" name="top"/>
+  <outline>
+    <contour>
+      <point x="1336.0" y="5048" type="curve" smooth="yes"/>
+      <point x="1591.8994820824469" y="5048"/>
+      <point x="1836.0" y="5256.0"/>
+      <point x="1876.0" y="5512" type="curve" smooth="yes"/>
+      <point x="1920.0" y="5768.0"/>
+      <point x="1744.0" y="5976"/>
+      <point x="1488.0" y="5976" type="curve" smooth="yes"/>
+      <point x="1232.1005179175531" y="5976"/>
+      <point x="992.0" y="5768.0"/>
+      <point x="948.0" y="5512" type="curve" smooth="yes"/>
+      <point x="908.0" y="5256.0"/>
+      <point x="1080.0" y="5048"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>424</integer>
+    </dict>
+  </lib>
+</glyph>

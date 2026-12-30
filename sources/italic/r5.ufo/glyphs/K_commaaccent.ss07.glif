@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kcommaaccent.ss07" format="2">
+  <advance width="5948"/>
+  <anchor x="2554.4084968566895" y="0.0" name="bottom"/>
+  <anchor x="3542.4084968566895" y="5960.0" name="top"/>
+  <outline>
+    <component base="K"/>
+    <component base="commaaccent.ss07" xOffset="2062.4084968566895"/>
+  </outline>
+</glyph>

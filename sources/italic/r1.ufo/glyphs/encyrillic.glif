@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="encyrillic" format="2">
+  <advance width="4396"/>
+  <unicode hex="043D"/>
+  <anchor x="1854.292594909668" y="0" name="bottom"/>
+  <anchor x="3426.292594909668" y="0" name="cyrtic"/>
+  <anchor x="3242.292594909668" y="0" name="lfthook"/>
+  <anchor x="2554.292594909668" y="4224" name="top"/>
+  <outline>
+    <component base="h.sc"/>
+  </outline>
+</glyph>

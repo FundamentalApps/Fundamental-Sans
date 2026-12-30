@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccentcomb.ss07" format="2">
+  <unicode hex="E2C0"/>
+  <anchor x="1628.0" y="4224.0" name="_top"/>
+  <anchor x="1916.0" y="5960.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="1816.0889198556847" y="4608.0" type="line"/>
+      <point x="2189.3986835667256" y="4608.0"/>
+      <point x="2542.135128916108" y="4910.601313815079"/>
+      <point x="2603.9852667472887" y="5283.911074296135" type="curve"/>
+      <point x="2603.9852667472887" y="5283.911074296135" type="line"/>
+      <point x="2665.8469119645697" y="5657.290290071868"/>
+      <point x="2413.2902874527354" y="5960.0"/>
+      <point x="2039.9110684464154" y="5960.0" type="curve"/>
+      <point x="1791.9110801443157" y="5960.0" type="line"/>
+      <point x="1418.6013164332746" y="5960.0"/>
+      <point x="1065.8648710838922" y="5657.398686184921"/>
+      <point x="1004.0147332527114" y="5284.088925703865" type="curve"/>
+      <point x="1004.0147332527114" y="5284.088925703865" type="line"/>
+      <point x="942.1530880354301" y="4910.709709928132"/>
+      <point x="1194.7097125472646" y="4608.0"/>
+      <point x="1568.088931553585" y="4608.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>640</integer>
+    </dict>
+  </lib>
+</glyph>

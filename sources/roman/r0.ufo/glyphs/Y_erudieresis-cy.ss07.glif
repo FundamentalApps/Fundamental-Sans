@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yerudieresis-cy.ss07" format="2">
+  <advance width="5948"/>
+  <unicode hex="E296"/>
+  <anchor x="5096.738293552398" y="3072" name="cross"/>
+  <anchor x="5096.738293552398" y="0" name="bottom"/>
+  <anchor x="5188.738293552398" y="0" name="ogonek"/>
+  <anchor x="5220.738293552398" y="0" name="right"/>
+  <anchor x="5004.738293552398" y="5960" name="tonos"/>
+  <anchor x="3121.5212416648865" y="7224" name="top"/>
+  <outline>
+    <component base="afii10045"/>
+    <component base="dieresiscomb.ss07" xOffset="729.5212416648865" yOffset="1488"/>
+  </outline>
+</glyph>

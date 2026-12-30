@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0244" format="2">
+  <advance width="5748"/>
+  <unicode hex="0244"/>
+  <anchor x="2533.8945236206055" y="0" name="bottom"/>
+  <anchor x="5193.8945236206055" y="2004" name="ogonek"/>
+  <anchor x="2877.8945236206055" y="0" name="right"/>
+  <anchor x="5085.8945236206055" y="5960" name="rtophorn"/>
+  <anchor x="3521.8945236206055" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="277.65527651436616" y="3456.0" type="line"/>
+      <point x="143.6473606560824" y="3456.0"/>
+      <point x="17.433587817962007" y="3346.2604279823768"/>
+      <point x="-2.6651700781661702" y="3212.268708674856" type="curve"/>
+      <point x="-2.6651700781661702" y="3212.268708674856" type="line"/>
+      <point x="-22.32681189377695" y="3081.1910965707843"/>
+      <point x="67.09833540203266" y="2976.0"/>
+      <point x="198.19179180759755" y="2976.0" type="curve"/>
+      <point x="5838.133770726845" y="2976.0" type="line"/>
+      <point x="5972.141686585129" y="2976.0"/>
+      <point x="6098.355459423249" y="3085.7395720176232"/>
+      <point x="6118.454217319377" y="3219.731291325144" type="curve"/>
+      <point x="6118.454217319377" y="3219.731291325144" type="line"/>
+      <point x="6138.115859134988" y="3350.8089034292157"/>
+      <point x="6048.690711839178" y="3456.0"/>
+      <point x="5917.597255433613" y="3456.0" type="curve"/>
+    </contour>
+    <component base="U" xOffset="-28.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

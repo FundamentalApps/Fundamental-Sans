@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="odieresis" format="2">
+  <advance width="4772"/>
+  <unicode hex="00F6"/>
+  <anchor x="1946.8775031104842" y="0" name="bottom"/>
+  <anchor x="2318.969108401004" y="2236" name="center"/>
+  <anchor x="4249.993453541213" y="2224" name="ogonek"/>
+  <anchor x="2923.1053865638123" y="5868" name="top"/>
+  <anchor x="2698.9309921465792" y="4536" name="tophorn"/>
+  <outline>
+    <component base="o"/>
+    <component base="dieresiscomb" xOffset="-72.93844169542353"/>
+  </outline>
+</glyph>

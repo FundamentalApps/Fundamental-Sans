@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni214D" format="2">
+  <advance width="7428"/>
+  <unicode hex="214D"/>
+  <anchor x="5948.0" y="-4" name="bottom"/>
+  <anchor x="3268.0" y="3572" name="ogonek"/>
+  <anchor x="928.0" y="5960" name="tonos"/>
+  <anchor x="5948.0" y="2384" name="top"/>
+  <anchor x="5936.0" y="-4" name="cedilla"/>
+  <anchor x="4596.0" y="792" name="rthook"/>
+  <outline>
+    <component base="_part.A_frac"/>
+    <component base="fraction" xOffset="3184"/>
+    <component base="s.subs" xOffset="4451.47218540183" yOffset="1380"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>s.subs</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

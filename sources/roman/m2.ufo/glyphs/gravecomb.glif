@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb" format="2">
+  <unicode hex="0300"/>
+  <anchor x="1656" y="4472" name="_top"/>
+  <anchor x="1656" y="6232" name="top"/>
+  <outline>
+    <contour>
+      <point x="1964.0" y="5056.0" type="line"/>
+      <point x="1964.0" y="5056.0"/>
+      <point x="1964.0" y="5056.0"/>
+      <point x="1964.0" y="5056.0" type="curve"/>
+      <point x="1404.0" y="6232.0" type="line"/>
+      <point x="1404.0" y="6232.0"/>
+      <point x="1404.0" y="6232.0"/>
+      <point x="1404.0" y="6232.0" type="curve"/>
+      <point x="600.0" y="6232.0" type="line"/>
+      <point x="600.0" y="6232.0"/>
+      <point x="600.0" y="6232.0"/>
+      <point x="600.0" y="6232.0" type="curve"/>
+      <point x="1372.0" y="5056.0" type="line"/>
+      <point x="1372.0" y="5056.0"/>
+      <point x="1372.0" y="5056.0"/>
+      <point x="1372.0" y="5056.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>661</integer>
+    </dict>
+  </lib>
+</glyph>

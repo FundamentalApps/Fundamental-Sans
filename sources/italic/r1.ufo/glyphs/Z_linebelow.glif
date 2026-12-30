@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zlinebelow" format="2">
+  <advance width="4572"/>
+  <unicode hex="1E94"/>
+  <anchor x="1942.666748046875" y="0" name="bottom"/>
+  <anchor x="3822.666748046875" y="0" name="bottomr"/>
+  <anchor x="2434.666748046875" y="2976" name="cross"/>
+  <anchor x="2930.666748046875" y="5960" name="top"/>
+  <outline>
+    <component base="Z"/>
+    <component base="macronsub" xOffset="758.666748046875"/>
+  </outline>
+</glyph>

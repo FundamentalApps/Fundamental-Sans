@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sevenroman" format="2">
+  <advance width="10004"/>
+  <unicode hex="2176"/>
+  <anchor x="8767.672800064087" y="0.0" name="bottom"/>
+  <anchor x="8751.672800064087" y="6400.0" name="top"/>
+  <anchor x="8743.672800064087" y="2440.0" name="cross"/>
+  <anchor x="9559.672800064087" y="0.0" name="ogonek"/>
+  <outline>
+    <component base="v" xOffset="-16.0"/>
+    <component base="i" xOffset="5017.004217147827"/>
+    <component base="i" xOffset="7510.713750839233"/>
+  </outline>
+</glyph>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t" format="2">
+  <advance width="3380"/>
+  <unicode hex="0074"/>
+  <anchor x="1519.9382858276367" y="0" name="bottom"/>
+  <anchor x="1691.9382858276367" y="0" name="cedilla"/>
+  <anchor x="2863.9382858276367" y="60" name="lfthook"/>
+  <anchor x="2079.9382858276367" y="5536" name="top"/>
+  <anchor x="3519.9382858276367" y="6248" name="raccent"/>
+  <outline>
+    <contour>
+      <point x="527.9382858276367" y="4472.0" type="line"/>
+      <point x="527.9382858276367" y="4472.0"/>
+      <point x="527.9382858276367" y="4472.0"/>
+      <point x="527.9382858276367" y="4472.0" type="curve"/>
+      <point x="335.83760778849546" y="3303.3936587657727" type="line"/>
+      <point x="335.83760778849546" y="3303.3936587657727"/>
+      <point x="335.83760778849546" y="3303.3936587657727"/>
+      <point x="335.83760778849546" y="3303.3936587657727" type="curve"/>
+      <point x="3280.1437767877987" y="3303.3936587657727" type="line"/>
+      <point x="3280.1437767877987" y="3303.3936587657727"/>
+      <point x="3280.1437767877987" y="3303.3936587657727"/>
+      <point x="3280.1437767877987" y="3303.3936587657727" type="curve"/>
+      <point x="3472.2444548269405" y="4472.0" type="line"/>
+      <point x="3472.2444548269405" y="4472.0"/>
+      <point x="3472.2444548269405" y="4472.0"/>
+      <point x="3472.2444548269405" y="4472.0" type="curve"/>
+    </contour>
+    <component base="_part.t_base" xOffset="31.93828582763672"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

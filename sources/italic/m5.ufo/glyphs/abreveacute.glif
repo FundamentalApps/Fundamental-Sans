@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abreveacute" format="2">
+  <advance width="5156"/>
+  <unicode hex="1EAF"/>
+  <anchor x="2360.1683368912927" y="0" name="bottom"/>
+  <anchor x="4514.802017977261" y="0" name="bottomr"/>
+  <anchor x="4514.802017977261" y="0" name="ogonek"/>
+  <anchor x="3527.461312241172" y="7320" name="top"/>
+  <anchor x="5214.802017977261" y="4224" name="topr"/>
+  <outline>
+    <component base="a"/>
+    <component base="breveacutecomb.cn" xOffset="747.8380292293559"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>breveacutecomb.cn</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

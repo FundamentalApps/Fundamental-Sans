@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar" format="2">
+  <advance width="5884"/>
+  <unicode hex="0126"/>
+  <anchor x="2554.6934814453125" y="0" name="bottom"/>
+  <anchor x="566.6934814453125" y="0" name="cedilla"/>
+  <anchor x="4634.6934814453125" y="0" name="cyrtic"/>
+  <anchor x="4450.6934814453125" y="0" name="lfthook"/>
+  <anchor x="4634.6934814453125" y="0" name="right"/>
+  <anchor x="1454.6934814453125" y="5960" name="tonos"/>
+  <anchor x="3542.6934814453125" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="818.6740024770032" y="4320.0" type="line"/>
+      <point x="767.2506844642551" y="4320.0"/>
+      <point x="718.251786901202" y="4279.47986618827"/>
+      <point x="707.548387485184" y="4228.103548991383" type="curve"/>
+      <point x="707.548387485184" y="4228.103548991383" type="line"/>
+      <point x="696.1776333912436" y="4173.523929340469"/>
+      <point x="732.259057636645" y="4128.0"/>
+      <point x="786.8886085942961" y="4128.0" type="curve"/>
+      <point x="5690.712960413622" y="4128.0" type="line"/>
+      <point x="5742.13627842637" y="4128.0"/>
+      <point x="5791.135175989424" y="4168.52013381173"/>
+      <point x="5801.838575405442" y="4219.896451008617" type="curve"/>
+      <point x="5801.838575405442" y="4219.896451008617" type="line"/>
+      <point x="5813.209329499381" y="4274.476070659531"/>
+      <point x="5777.12790525398" y="4320.0"/>
+      <point x="5722.498354296329" y="4320.0" type="curve"/>
+    </contour>
+    <component base="H" xOffset="48.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>H</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

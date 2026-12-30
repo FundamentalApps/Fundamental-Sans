@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Otildedieresis" format="2">
+  <advance width="6360"/>
+  <unicode hex="1E4E"/>
+  <anchor x="2814.0628012099555" y="0" name="bottom"/>
+  <anchor x="3310.229510851627" y="2980" name="center"/>
+  <anchor x="6120.739164801492" y="3644" name="ogonek"/>
+  <anchor x="1562.9594802856445" y="5960" name="tonos"/>
+  <anchor x="4303.723145012894" y="8828" name="top"/>
+  <anchor x="3814.068087719908" y="6040" name="tophorn"/>
+  <outline>
+    <component base="O"/>
+    <component base="tildedieresiscomb.uc" xOffset="1387.606700921486" yOffset="1488.0"/>
+  </outline>
+</glyph>

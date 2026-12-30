@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slashlongcomb" format="2">
+  <unicode hex="0338"/>
+  <outline>
+    <contour>
+      <point x="-1080.0" y="6208.0" type="line"/>
+      <point x="-1080.0" y="6208.0"/>
+      <point x="-1080.0" y="6208.0"/>
+      <point x="-1080.0" y="6208.0" type="curve"/>
+      <point x="-4920.0" y="-248.0" type="line"/>
+      <point x="-4920.0" y="-248.0"/>
+      <point x="-4920.0" y="-248.0"/>
+      <point x="-4920.0" y="-248.0" type="curve"/>
+      <point x="-4120.0" y="-248.0" type="line"/>
+      <point x="-4120.0" y="-248.0"/>
+      <point x="-4120.0" y="-248.0"/>
+      <point x="-4120.0" y="-248.0" type="curve"/>
+      <point x="-280.0" y="6208.0" type="line"/>
+      <point x="-280.0" y="6208.0"/>
+      <point x="-280.0" y="6208.0"/>
+      <point x="-280.0" y="6208.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>2</integer>
+    </dict>
+  </lib>
+</glyph>

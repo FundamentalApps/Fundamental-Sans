@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hdotbelow" format="2">
+  <advance width="5704"/>
+  <unicode hex="1E24"/>
+  <anchor x="2863.3685760498047" y="0" name="bottom"/>
+  <anchor x="875.3685760498047" y="0" name="cedilla"/>
+  <anchor x="4943.368576049805" y="0" name="cyrtic"/>
+  <anchor x="4759.368576049805" y="0" name="lfthook"/>
+  <anchor x="4943.368576049805" y="0" name="right"/>
+  <anchor x="783.3685760498047" y="5960" name="tonos"/>
+  <anchor x="2863.3685760498047" y="5960" name="top"/>
+  <outline>
+    <component base="H"/>
+    <component base="dotbelow" xOffset="2119.3685760498047"/>
+  </outline>
+</glyph>

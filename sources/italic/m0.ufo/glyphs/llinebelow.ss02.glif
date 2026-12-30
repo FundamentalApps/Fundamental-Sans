@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="llinebelow.ss02" format="2">
+  <advance width="1884"/>
+  <unicode hex="E05B"/>
+  <anchor x="804.0" y="0" name="bottom"/>
+  <anchor x="1096.0" y="2980" name="centerr"/>
+  <anchor x="1024.0" y="3072" name="cross"/>
+  <anchor x="2144.0" y="5960" name="raccent"/>
+  <anchor x="1500.0" y="5960" name="top"/>
+  <outline>
+    <component base="l.ss02"/>
+    <component base="macronsub" xOffset="-428.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>l.ss02</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

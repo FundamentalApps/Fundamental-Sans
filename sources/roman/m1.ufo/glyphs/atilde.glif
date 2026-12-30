@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="atilde" format="2">
+  <advance width="4032"/>
+  <unicode hex="00E3"/>
+  <anchor x="1911.6657524108887" y="0" name="bottom"/>
+  <anchor x="3431.6657524108887" y="0" name="ogonek"/>
+  <anchor x="1895.6657524108887" y="5960" name="top"/>
+  <outline>
+    <component base="a"/>
+    <component base="tildecomb" xOffset="103.66575241088867"/>
+  </outline>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iotatonos" format="2">
+  <advance width="2268"/>
+  <unicode hex="038A"/>
+  <anchor x="1415.3685760498047" y="0" name="bottom"/>
+  <anchor x="1415.3685760498047" y="3072" name="cross"/>
+  <anchor x="1507.3685760498047" y="0" name="ogonek"/>
+  <anchor x="1539.3685760498047" y="0" name="right"/>
+  <anchor x="1323.3685760498047" y="5960" name="tonos"/>
+  <anchor x="1415.3685760498047" y="5960" name="top"/>
+  <outline>
+    <component base="I" xOffset="540"/>
+    <component base="tonos" xOffset="32" yOffset="-268"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>I</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

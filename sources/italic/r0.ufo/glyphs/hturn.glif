@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturn" format="2">
+  <advance width="4664"/>
+  <unicode hex="0265"/>
+  <anchor x="2782.7111282348633" y="4472" name="top"/>
+  <anchor x="4222.711128234863" y="4472.0" name="cedilla"/>
+  <anchor x="3266.7111282348633" y="-744.0" name="cross"/>
+  <anchor x="1298.7111282348633" y="4472.0" name="lfthook"/>
+  <anchor x="3234.7111282348633" y="-1488.0" name="bottom"/>
+  <outline>
+    <component base="h" xScale="-1.0" yScale="-1.0" xOffset="4664.434379577637" yOffset="4472.0"/>
+  </outline>
+</glyph>

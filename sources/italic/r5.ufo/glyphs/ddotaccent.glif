@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ddotaccent" format="2">
+  <advance width="5180"/>
+  <unicode hex="1E0B"/>
+  <anchor x="2344.8003498398007" y="0" name="bottom"/>
+  <anchor x="4543.463440327765" y="0" name="bottomr"/>
+  <anchor x="4195.463440327765" y="5048" name="cross"/>
+  <anchor x="5999.463440327765" y="5960" name="raccent"/>
+  <anchor x="2622.4395116944806" y="7116" name="top"/>
+  <anchor x="5527.463440327765" y="5960" name="topbar"/>
+  <outline>
+    <component base="d"/>
+    <component base="dotaccentcomb" xOffset="678.0173563175042" yOffset="992.0"/>
+  </outline>
+</glyph>

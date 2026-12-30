@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ukcyrillic" format="2">
+  <advance width="10668"/>
+  <unicode hex="0478"/>
+  <anchor x="9650.769104919433" y="0" name="bottom"/>
+  <anchor x="3208.1799396726465" y="2980" name="center"/>
+  <anchor x="8890.769104919433" y="0" name="ogonek"/>
+  <anchor x="1000.9499816894531" y="5960" name="tonos"/>
+  <anchor x="8530.769104919433" y="4472" name="top"/>
+  <anchor x="3208.1799396726465" y="6040" name="tophorn"/>
+  <outline>
+    <component base="O"/>
+    <component base="ucyrillic" xOffset="6353.154396972656"/>
+  </outline>
+</glyph>

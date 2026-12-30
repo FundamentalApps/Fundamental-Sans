@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dong" format="2">
+  <advance width="5212"/>
+  <unicode hex="20AB"/>
+  <anchor x="2640.38948775358" y="0" name="bottom"/>
+  <anchor x="3726.4708831024172" y="5048" name="cross"/>
+  <anchor x="1818.422976125673" y="5216" name="top"/>
+  <anchor x="4910.470883102417" y="5960" name="topbar"/>
+  <anchor x="4910.470883102417" y="0" name="bottomr"/>
+  <anchor x="5382.470883102417" y="5960" name="raccent"/>
+  <outline>
+    <component base="d"/>
+    <component base="crossbar" xOffset="1742.4708831024172" yOffset="2068"/>
+    <component base="underscore" xOffset="620.3894877535799" yOffset="-548"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>underscore</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

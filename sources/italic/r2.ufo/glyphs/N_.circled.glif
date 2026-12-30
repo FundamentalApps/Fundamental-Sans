@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="N.circled" format="2">
+  <advance width="11384"/>
+  <unicode hex="24C3"/>
+  <anchor x="5324.0" y="0" name="bottom"/>
+  <anchor x="2956.0" y="0" name="lfthook"/>
+  <anchor x="7688.0" y="0" name="lfthook2"/>
+  <anchor x="6312.0" y="5960" name="top"/>
+  <outline>
+    <component base="largeCircle"/>
+    <component base="N" xOffset="2718.198257446289"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>N</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

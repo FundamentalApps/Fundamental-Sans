@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acute_compact" format="2">
+  <advance width="1812"/>
+  <unicode hex="EE9E"/>
+  <anchor x="872.0" y="4224" name="_top"/>
+  <anchor x="1176.0" y="6060" name="top"/>
+  <outline>
+    <contour>
+      <point x="1076.0" y="4964.0" type="line"/>
+      <point x="1076.0" y="4964.0"/>
+      <point x="1076.0" y="4964.0"/>
+      <point x="1076.0" y="4964.0" type="curve"/>
+      <point x="2064.0" y="6060.0" type="line"/>
+      <point x="2064.0" y="6060.0"/>
+      <point x="2064.0" y="6060.0"/>
+      <point x="2064.0" y="6060.0" type="curve"/>
+      <point x="1832.0" y="6060.0" type="line"/>
+      <point x="1832.0" y="6060.0"/>
+      <point x="1832.0" y="6060.0"/>
+      <point x="1832.0" y="6060.0" type="curve"/>
+      <point x="872.0" y="4964.0" type="line"/>
+      <point x="872.0" y="4964.0"/>
+      <point x="872.0" y="4964.0"/>
+      <point x="872.0" y="4964.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

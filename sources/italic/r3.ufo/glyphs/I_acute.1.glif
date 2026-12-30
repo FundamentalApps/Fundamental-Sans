@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iacute.1" format="2">
+  <advance width="2720"/>
+  <unicode hex="E012"/>
+  <anchor x="1012.0" y="0" name="bottom"/>
+  <anchor x="1520.0" y="3072" name="cross"/>
+  <anchor x="2080.0" y="0" name="ogonek"/>
+  <anchor x="2144.0" y="0" name="right"/>
+  <anchor x="996.0" y="5960" name="tonos"/>
+  <anchor x="2304.0" y="7796" name="top"/>
+  <outline>
+    <component base="I.1"/>
+    <component base="acutecomb" xOffset="1152.0" yOffset="1736.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>I.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F18" format="2">
+  <advance width="6076"/>
+  <unicode hex="1F18"/>
+  <anchor x="3461.801742553711" y="0" name="bottom"/>
+  <anchor x="3461.801742553711" y="0" name="cedilla"/>
+  <anchor x="5293.801742553711" y="0" name="ogonek"/>
+  <anchor x="2613.801742553711" y="5960" name="tonos"/>
+  <anchor x="4449.801742553711" y="5960" name="top"/>
+  <outline>
+    <component base="E" xOffset="1388.0"/>
+    <component base="koronisaccentleft.cn" xOffset="56.0" yOffset="-144.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>E</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

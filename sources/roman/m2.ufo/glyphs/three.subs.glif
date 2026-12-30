@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="three.subs" format="2">
+  <advance width="3652"/>
+  <unicode hex="2083"/>
+  <anchor x="1844.0" y="2040" name="top"/>
+  <outline>
+    <component base="three.sups" yOffset="-4800"/>
+  </outline>
+</glyph>

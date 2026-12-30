@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gcommaaccent.ss07" format="2">
+  <advance width="5896"/>
+  <anchor x="2898.71592718924" y="0" name="bottom"/>
+  <anchor x="4181.941015853882" y="1416" name="cross"/>
+  <anchor x="2898.71592718924" y="5960" name="top"/>
+  <anchor x="5285.941015853882" y="4096" name="topr"/>
+  <outline>
+    <component base="G"/>
+    <component base="commaaccent.ss07" xOffset="2173.9624246909543"/>
+  </outline>
+</glyph>

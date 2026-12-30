@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="degreefarenheit" format="2">
+  <advance width="8216"/>
+  <unicode hex="2109"/>
+  <anchor x="4291.179132463857" y="0" name="bottom"/>
+  <anchor x="4523.179132463857" y="1400" name="cross"/>
+  <anchor x="3931.179132463857" y="0" name="lfthook"/>
+  <anchor x="6795.179132463857" y="5960" name="top"/>
+  <outline>
+    <component base="degree"/>
+    <component base="F" xOffset="3590.163576128408"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>degree</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

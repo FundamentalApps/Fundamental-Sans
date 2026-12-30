@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookabovecomb" format="2">
+  <unicode hex="0309"/>
+  <anchor x="1408.0" y="4224.0" name="_top"/>
+  <outline>
+    <contour>
+      <point x="2036.0" y="5136.0" type="line"/>
+      <point x="2400.0" y="5604.0"/>
+      <point x="2244.0" y="5960.0"/>
+      <point x="1616.0" y="5960.0" type="curve"/>
+      <point x="1298.0762530886598" y="5960.0" type="line"/>
+      <point x="1171.0209879031343" y="5960.0"/>
+      <point x="1050.984782272117" y="5857.0131558575495"/>
+      <point x="1030.0" y="5730.0" type="curve"/>
+      <point x="1030.0" y="5730.0" type="line"/>
+      <point x="1009.0111419026555" y="5602.962174673968"/>
+      <point x="1094.9280390920803" y="5500.0"/>
+      <point x="1221.92374691134" y="5500.0" type="curve"/>
+      <point x="1540.0" y="5500.0" type="line"/>
+      <point x="1660.0" y="5500.0"/>
+      <point x="1676.0" y="5440.0"/>
+      <point x="1604.0" y="5336.0" type="curve"/>
+      <point x="1404.8761943165478" y="5044.499171061338" type="line"/>
+      <point x="1297.1570659065396" y="4886.807251120913"/>
+      <point x="1380.4695577995822" y="4698.697611822347"/>
+      <point x="1558.0293751324098" y="4698.697611822347" type="curve"/>
+      <point x="1558.0293751324098" y="4698.697611822347" type="line"/>
+      <point x="1639.536014257359" y="4698.697611822347"/>
+      <point x="1722.2557322600887" y="4740.596265314084"/>
+      <point x="1777.0267290286956" y="4809.622726995069" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>510</integer>
+    </dict>
+  </lib>
+</glyph>

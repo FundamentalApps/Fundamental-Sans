@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ushortcyrillic" format="2">
+  <advance width="4396"/>
+  <unicode hex="045E"/>
+  <anchor x="2970.8312454223633" y="0.0" name="bottom"/>
+  <anchor x="2210.8312454223633" y="0.0" name="ogonek"/>
+  <anchor x="2878.8312454223633" y="6232.0" name="top"/>
+  <outline>
+    <component base="y"/>
+    <component base="brevecomb" xOffset="662.8312454223633"/>
+  </outline>
+</glyph>

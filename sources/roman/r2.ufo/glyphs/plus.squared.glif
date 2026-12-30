@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plus.squared" format="2">
+  <advance width="11312"/>
+  <unicode hex="E155"/>
+  <outline>
+    <contour>
+      <point x="5656.0" y="200.8" type="line"/>
+      <point x="5834.940258945177" y="200.8"/>
+      <point x="5980.0" y="345.85974105482296"/>
+      <point x="5980.0" y="524.8000000000001" type="curve"/>
+      <point x="5980.0" y="5435.2" type="line"/>
+      <point x="5980.0" y="5614.140258945177"/>
+      <point x="5834.940258945177" y="5759.2"/>
+      <point x="5656.0" y="5759.2" type="curve"/>
+      <point x="5656.0" y="5759.2" type="line"/>
+      <point x="5477.059741054823" y="5759.2"/>
+      <point x="5332.0" y="5614.140258945177"/>
+      <point x="5332.0" y="5435.2" type="curve"/>
+      <point x="5332.0" y="524.8" type="line"/>
+      <point x="5332.0" y="345.85974105482285"/>
+      <point x="5477.059741054823" y="200.8"/>
+      <point x="5656.0" y="200.8" type="curve"/>
+    </contour>
+    <contour>
+      <point x="8040.0" y="2676.0" type="line"/>
+      <point x="8207.894563948561" y="2676.0"/>
+      <point x="8344.0" y="2812.1054360514386"/>
+      <point x="8344.0" y="2980.0" type="curve"/>
+      <point x="8344.0" y="2980.0" type="line"/>
+      <point x="8344.0" y="3147.8945639485614"/>
+      <point x="8207.894563948561" y="3284.0"/>
+      <point x="8040.0" y="3284.0" type="curve"/>
+      <point x="3272.0" y="3284.0" type="line"/>
+      <point x="3104.1054360514386" y="3284.0"/>
+      <point x="2968.0" y="3147.8945639485614"/>
+      <point x="2968.0" y="2980.0" type="curve"/>
+      <point x="2968.0" y="2980.0" type="line"/>
+      <point x="2968.0" y="2812.1054360514386"/>
+      <point x="3104.1054360514386" y="2676.0"/>
+      <point x="3272.0" y="2676.0" type="curve"/>
+    </contour>
+    <component base="whiteLargeSquare"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>whiteLargeSquare</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CPP</string>
+    </dict>
+  </lib>
+</glyph>

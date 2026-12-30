@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tackrightsubcomb" format="2">
+  <unicode hex="EEDB"/>
+  <anchor x="-2320" y="0" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="-2804.0" y="-1512.0" type="line"/>
+      <point x="-2753.189803015567" y="-1512.0"/>
+      <point x="-2712.0" y="-1470.810196984433"/>
+      <point x="-2712.0" y="-1420.0" type="curve"/>
+      <point x="-2712.0" y="-260.0" type="line"/>
+      <point x="-2712.0" y="-209.189803015567"/>
+      <point x="-2753.189803015567" y="-168.0"/>
+      <point x="-2804.0" y="-168.0" type="curve"/>
+      <point x="-2804.0" y="-168.0" type="line"/>
+      <point x="-2854.810196984433" y="-168.0"/>
+      <point x="-2896.0" y="-209.189803015567"/>
+      <point x="-2896.0" y="-260.0" type="curve"/>
+      <point x="-2896.0" y="-1420.0" type="line"/>
+      <point x="-2896.0" y="-1470.810196984433"/>
+      <point x="-2854.810196984433" y="-1512.0"/>
+      <point x="-2804.0" y="-1512.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-1836.0" y="-928.0" type="line"/>
+      <point x="-1785.189803015567" y="-928.0"/>
+      <point x="-1744.0" y="-886.810196984433"/>
+      <point x="-1744.0" y="-836.0" type="curve"/>
+      <point x="-1744.0" y="-836.0" type="line"/>
+      <point x="-1744.0" y="-785.189803015567"/>
+      <point x="-1785.189803015567" y="-744.0"/>
+      <point x="-1836.0" y="-744.0" type="curve"/>
+      <point x="-2896.0" y="-744.0" type="line"/>
+      <point x="-2896.0" y="-928.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

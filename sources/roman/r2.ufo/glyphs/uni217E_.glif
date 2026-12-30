@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni217E" format="2">
+  <advance width="5232"/>
+  <unicode hex="217E"/>
+  <anchor x="2371.05752929639" y="0" name="bottom"/>
+  <anchor x="3745.9326962280275" y="5216" name="cross"/>
+  <anchor x="2316.187195433115" y="5216" name="top"/>
+  <anchor x="4445.932696228027" y="5960" name="topbar"/>
+  <anchor x="4413.932696228027" y="0" name="bottomr"/>
+  <anchor x="4989.932696228027" y="5960" name="raccent"/>
+  <outline>
+    <component base="d" xOffset="-48"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>d</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

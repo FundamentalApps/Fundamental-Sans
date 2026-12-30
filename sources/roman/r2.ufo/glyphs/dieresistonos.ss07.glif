@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresistonos.ss07" format="2">
+  <advance width="5464"/>
+  <unicode hex="E2BB"/>
+  <anchor x="2732.0" y="4472" name="_top"/>
+  <anchor x="1580.0" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="1580.0" y="5080.0" type="line"/>
+      <point x="1796.4956219336711" y="5080.0"/>
+      <point x="1972.0" y="5255.504378066329"/>
+      <point x="1972.0" y="5472.0" type="curve"/>
+      <point x="1972.0" y="5664.0" type="line"/>
+      <point x="1972.0" y="5880.495621933671"/>
+      <point x="1796.4956219336711" y="6056.0"/>
+      <point x="1580.0" y="6056.0" type="curve"/>
+      <point x="1580.0" y="6056.0" type="line"/>
+      <point x="1363.5043780663289" y="6056.0"/>
+      <point x="1188.0" y="5880.495621933671"/>
+      <point x="1188.0" y="5664.0" type="curve"/>
+      <point x="1188.0" y="5472.0" type="line"/>
+      <point x="1188.0" y="5255.504378066329"/>
+      <point x="1363.5043780663289" y="5080.0"/>
+      <point x="1580.0" y="5080.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="3884.0" y="5080.0" type="line"/>
+      <point x="4100.495621933671" y="5080.0"/>
+      <point x="4276.0" y="5255.504378066329"/>
+      <point x="4276.0" y="5472.0" type="curve"/>
+      <point x="4276.0" y="5664.0" type="line"/>
+      <point x="4276.0" y="5880.495621933671"/>
+      <point x="4100.495621933671" y="6056.0"/>
+      <point x="3884.0" y="6056.0" type="curve"/>
+      <point x="3884.0" y="6056.0" type="line"/>
+      <point x="3667.504378066329" y="6056.0"/>
+      <point x="3492.0" y="5880.495621933671"/>
+      <point x="3492.0" y="5664.0" type="curve"/>
+      <point x="3492.0" y="5472.0" type="line"/>
+      <point x="3492.0" y="5255.504378066329"/>
+      <point x="3667.504378066329" y="5080.0"/>
+      <point x="3884.0" y="5080.0" type="curve"/>
+    </contour>
+    <component base="tonos.top" xOffset="1808" yOffset="900"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CPP</string>
+    </dict>
+  </lib>
+</glyph>

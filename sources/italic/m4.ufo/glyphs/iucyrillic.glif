@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iucyrillic" format="2">
+  <advance width="7416"/>
+  <unicode hex="044E"/>
+  <anchor x="4401.778194870303" y="0" name="bottom"/>
+  <anchor x="4774.0646042682565" y="2236" name="center"/>
+  <anchor x="7189.683865363057" y="2224" name="ogonek"/>
+  <anchor x="5146.35101366621" y="4472" name="top"/>
+  <anchor x="5154.152415082923" y="4528" name="tophorn"/>
+  <outline>
+    <contour>
+      <point x="1601.923999786377" y="0.0" type="line"/>
+      <point x="1601.923999786377" y="0.0"/>
+      <point x="1601.923999786377" y="0.0"/>
+      <point x="1601.923999786377" y="0.0" type="curve"/>
+      <point x="2341.923999786377" y="4472.0" type="line"/>
+      <point x="2341.923999786377" y="4472.0"/>
+      <point x="2341.923999786377" y="4472.0"/>
+      <point x="2341.923999786377" y="4472.0" type="curve"/>
+      <point x="733.923999786377" y="4472.0" type="line"/>
+      <point x="733.923999786377" y="4472.0"/>
+      <point x="733.923999786377" y="4472.0"/>
+      <point x="733.923999786377" y="4472.0" type="curve"/>
+      <point x="-6.076000213623047" y="0.0" type="line"/>
+      <point x="-6.076000213623047" y="0.0"/>
+      <point x="-6.076000213623047" y="0.0"/>
+      <point x="-6.076000213623047" y="0.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1397.923999786377" y="1644" type="line"/>
+      <point x="2613.923999786377" y="1644" type="line"/>
+      <point x="2813.923999786377" y="2844" type="line"/>
+      <point x="1597.923999786377" y="2844" type="line"/>
+    </contour>
+    <component base="o" xOffset="2156.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>o</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

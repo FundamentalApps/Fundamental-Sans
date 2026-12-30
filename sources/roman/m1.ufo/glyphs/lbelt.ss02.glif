@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbelt.ss02" format="2">
+  <advance width="2536"/>
+  <unicode hex="E054"/>
+  <anchor x="2016.0" y="0" name="bottom"/>
+  <anchor x="1816.0" y="2980" name="centerr"/>
+  <anchor x="1728.0" y="3072" name="cross"/>
+  <anchor x="2368.0" y="5960" name="raccent"/>
+  <anchor x="1724.0" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="2416.0" y="2704.0" type="line"/>
+      <point x="2416.0" y="2704.0"/>
+      <point x="2416.0" y="2704.0"/>
+      <point x="2416.0" y="2704.0" type="curve"/>
+      <point x="2416.0" y="2888.0" type="line"/>
+      <point x="2416.0" y="2888.0"/>
+      <point x="2416.0" y="2888.0"/>
+      <point x="2416.0" y="2888.0" type="curve"/>
+      <point x="912.0" y="2888.0" type="line"/>
+      <point x="511.4892" y="2888.0"/>
+      <point x="192.0" y="3210.27414"/>
+      <point x="192.0" y="3612.0" type="curve"/>
+      <point x="192.0" y="4013.72586"/>
+      <point x="511.4892" y="4336.0"/>
+      <point x="912.0" y="4336.0" type="curve"/>
+      <point x="1312.5108" y="4336.0"/>
+      <point x="1632.0" y="4013.72586"/>
+      <point x="1632.0" y="3612.0" type="curve"/>
+      <point x="1632.0" y="3280.0" type="line"/>
+      <point x="1768.0" y="3280.0" type="line"/>
+      <point x="1768.0" y="3620.0" type="line"/>
+      <point x="1768.0" y="4121.9885"/>
+      <point x="1400.62284" y="4520.0"/>
+      <point x="912.0" y="4520.0" type="curve"/>
+      <point x="404.56632" y="4520.0"/>
+      <point x="0.0" y="4116.41862"/>
+      <point x="0.0" y="3612.0" type="curve"/>
+      <point x="0.0" y="3107.58138"/>
+      <point x="404.56632" y="2704.0"/>
+      <point x="912.0" y="2704.0" type="curve"/>
+    </contour>
+    <component base="l.ss02" xOffset="1096"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>l.ss02</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

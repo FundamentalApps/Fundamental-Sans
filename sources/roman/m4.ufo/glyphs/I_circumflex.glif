@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Icircumflex" format="2">
+  <advance width="2552"/>
+  <unicode hex="00CE"/>
+  <anchor x="1223.5240440368652" y="0" name="bottom"/>
+  <anchor x="1223.5240440368652" y="3152" name="cross"/>
+  <anchor x="2039.5240440368652" y="0" name="ogonek"/>
+  <anchor x="2143.5240440368652" y="0" name="right"/>
+  <anchor x="423.52404403686523" y="5960" name="tonos"/>
+  <anchor x="1239.5240440368652" y="7816" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="circumflexcomb" xOffset="-808.4759559631348" yOffset="1488"/>
+  </outline>
+</glyph>

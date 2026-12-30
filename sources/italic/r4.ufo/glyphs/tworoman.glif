@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tworoman" format="2">
+  <advance width="4904"/>
+  <unicode hex="2171"/>
+  <anchor x="3326.154881000519" y="0" name="bottom"/>
+  <anchor x="3706.154881000519" y="2440" name="cross"/>
+  <anchor x="4118.154881000519" y="0" name="ogonek"/>
+  <anchor x="4370.154881000519" y="6400" name="top"/>
+  <outline>
+    <component base="i"/>
+    <component base="i" xOffset="2451.212065219879"/>
+  </outline>
+</glyph>

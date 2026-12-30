@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="NJ" format="2">
+  <advance width="10464"/>
+  <unicode hex="01CA"/>
+  <anchor x="3018.89444732666" y="0" name="bottom"/>
+  <anchor x="702.8944473266602" y="0" name="lfthook"/>
+  <anchor x="5334.89444732666" y="0" name="lfthook2"/>
+  <anchor x="9554.848534107208" y="5960" name="top"/>
+  <anchor x="9554.848534107208" y="3536" name="cross"/>
+  <outline>
+    <component base="N"/>
+    <component base="J" xOffset="6088.40811920166"/>
+  </outline>
+</glyph>

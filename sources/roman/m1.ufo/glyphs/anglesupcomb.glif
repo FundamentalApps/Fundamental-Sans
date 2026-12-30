@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="anglesupcomb" format="2">
+  <unicode hex="EED4"/>
+  <outline>
+    <contour>
+      <point x="-232.0" y="6448.0" type="line"/>
+      <point x="-232.0" y="6632.0" type="line"/>
+      <point x="-2536.0" y="6632.0" type="line"/>
+      <point x="-2536.0" y="6632.0"/>
+      <point x="-2536.0" y="6632.0"/>
+      <point x="-2536.0" y="6632.0" type="curve"/>
+      <point x="-2536.0" y="6448.0" type="line"/>
+      <point x="-2536.0" y="6448.0"/>
+      <point x="-2536.0" y="6448.0"/>
+      <point x="-2536.0" y="6448.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-152.0" y="5128.0" type="line"/>
+      <point x="-152.0" y="5128.0"/>
+      <point x="-152.0" y="5128.0"/>
+      <point x="-152.0" y="5128.0" type="curve"/>
+      <point x="-152.0" y="6632.0" type="line"/>
+      <point x="-152.0" y="6632.0"/>
+      <point x="-152.0" y="6632.0"/>
+      <point x="-152.0" y="6632.0" type="curve"/>
+      <point x="-336.0" y="6632.0" type="line"/>
+      <point x="-336.0" y="5128.0" type="line"/>
+      <point x="-336.0" y="5128.0"/>
+      <point x="-336.0" y="5128.0"/>
+      <point x="-336.0" y="5128.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pamphyliandigamma" format="2">
+  <advance width="6256"/>
+  <unicode hex="0376"/>
+  <anchor x="2893.9555633068085" y="0" name="bottom"/>
+  <anchor x="5605.9555633068085" y="0" name="cyrtic"/>
+  <anchor x="5605.9555633068085" y="0" name="lfthook"/>
+  <anchor x="197.95556330680847" y="0" name="lfthook2"/>
+  <anchor x="3889.9555633068085" y="5960" name="top"/>
+  <outline>
+    <component base="Ii-cy" xOffset="264.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Ii-cy</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

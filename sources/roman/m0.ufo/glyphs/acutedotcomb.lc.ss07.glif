@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutedotcomb.lc.ss07" format="2">
+  <advance width="1424"/>
+  <unicode hex="E2CA"/>
+  <anchor x="408.0" y="4472" name="_top"/>
+  <anchor x="408.0" y="7376" name="mkmktop_acc"/>
+  <outline>
+    <contour>
+      <point x="352.0" y="5016.0" type="line"/>
+      <point x="352.0" y="5016.0"/>
+      <point x="352.0" y="5016.0"/>
+      <point x="352.0" y="5016.0" type="curve"/>
+      <point x="1264.0" y="6144.0" type="line"/>
+      <point x="1264.0" y="6144.0"/>
+      <point x="1264.0" y="6144.0"/>
+      <point x="1264.0" y="6144.0" type="curve"/>
+      <point x="1032.0" y="6144.0" type="line"/>
+      <point x="1032.0" y="6144.0"/>
+      <point x="1032.0" y="6144.0"/>
+      <point x="1032.0" y="6144.0" type="curve"/>
+      <point x="160.0" y="5016.0" type="line"/>
+      <point x="160.0" y="5016.0"/>
+      <point x="160.0" y="5016.0"/>
+      <point x="160.0" y="5016.0" type="curve"/>
+    </contour>
+    <component base="dotaccentcomb.ss07" xOffset="-320" yOffset="1188"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

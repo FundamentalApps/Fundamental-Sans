@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kjecyrillic" format="2">
+  <advance width="4916"/>
+  <unicode hex="045C"/>
+  <anchor x="4751.973257064819" y="0.0" name="cyrtic"/>
+  <anchor x="2535.9732570648193" y="6328.0" name="top"/>
+  <outline>
+    <component base="kacyrillic"/>
+    <component base="acutecomb" xOffset="1319.9732570648193"/>
+  </outline>
+</glyph>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macrondieresiscomb.lc" format="2">
+  <advance width="3076"/>
+  <unicode hex="E111"/>
+  <anchor x="2339.2" y="7308.0" name="top"/>
+  <anchor x="1852.0" y="4224" name="_top"/>
+  <outline>
+    <component base="macroncomb" xOffset="-36.0" yOffset="-8.0"/>
+    <component base="dieresiscomb" xScale="0.9" yScale="0.9" xOffset="-512.0" yOffset="1944.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>macroncomb</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dieresiscomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

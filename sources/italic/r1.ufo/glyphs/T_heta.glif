@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Theta" format="2">
+  <advance width="5804"/>
+  <unicode hex="0398"/>
+  <anchor x="2562.875392916296" y="0" name="bottom"/>
+  <anchor x="3054.8104054614028" y="2980" name="center"/>
+  <anchor x="5689.432426963604" y="3704" name="ogonek"/>
+  <anchor x="1466.2227163967907" y="5960" name="tonos"/>
+  <anchor x="3546.7454180065097" y="5960" name="top"/>
+  <anchor x="3562.8795031149866" y="6040" name="tophorn"/>
+  <outline>
+    <contour>
+      <point x="1515.668583666014" y="3072.0" type="line"/>
+      <point x="1464.3537655931377" y="3072.0"/>
+      <point x="1416.0081539226787" y="3030.0195325725713"/>
+      <point x="1408.233532582255" y="2978.7097610983005" type="curve"/>
+      <point x="1408.233532582255" y="2978.7097610983005" type="line"/>
+      <point x="1400.611598067667" y="2928.407669072035"/>
+      <point x="1434.9005416810382" y="2888.0"/>
+      <point x="1485.2075811950863" y="2888.0" type="curve"/>
+      <point x="4581.368420593829" y="2888.0" type="line"/>
+      <point x="4632.683238666706" y="2888.0"/>
+      <point x="4681.028850337165" y="2929.9804674274287"/>
+      <point x="4688.803471677588" y="2981.2902389016995" type="curve"/>
+      <point x="4688.803471677588" y="2981.2902389016995" type="line"/>
+      <point x="4696.4254061921765" y="3031.592330927965"/>
+      <point x="4662.136462578806" y="3072.0"/>
+      <point x="4611.829423064757" y="3072.0" type="curve"/>
+    </contour>
+    <component base="O" xOffset="4.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

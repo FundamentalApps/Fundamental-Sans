@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenright.dnom" format="2">
+  <advance width="1816"/>
+  <unicode hex="E0CC"/>
+  <outline>
+    <contour>
+      <point x="1044.0" y="-288.0"/>
+      <point x="1044.0" y="-288.0"/>
+      <point x="1044.0" y="-288.0" type="curve"/>
+      <point x="1368.0" y="256.0"/>
+      <point x="1540.0" y="932.0"/>
+      <point x="1540.0" y="1660.0" type="curve"/>
+      <point x="1540.0" y="2452.0"/>
+      <point x="1340.0" y="3324.0"/>
+      <point x="1044.0" y="3804.0" type="curve"/>
+      <point x="1044.0" y="3804.0"/>
+      <point x="1044.0" y="3804.0"/>
+      <point x="1044.0" y="3804.0" type="curve"/>
+      <point x="144.0" y="3804.0" type="line"/>
+      <point x="144.0" y="3804.0"/>
+      <point x="144.0" y="3804.0"/>
+      <point x="144.0" y="3804.0" type="curve"/>
+      <point x="144.0" y="3804.0"/>
+      <point x="233.90625" y="3583.0"/>
+      <point x="312.9375" y="3329.5" type="curve"/>
+      <point x="365.625" y="3160.5"/>
+      <point x="413.75" y="2982.0"/>
+      <point x="454.5" y="2798.0" type="curve"/>
+      <point x="495.25" y="2614.0"/>
+      <point x="528.625" y="2424.5"/>
+      <point x="551.8125" y="2233.5" type="curve"/>
+      <point x="575.0" y="2042.5"/>
+      <point x="588.0" y="1850.0"/>
+      <point x="588.0" y="1660.0" type="curve"/>
+      <point x="588.0" y="1008.0"/>
+      <point x="424.0" y="468.0"/>
+      <point x="144.0" y="-288.0" type="curve"/>
+      <point x="144.0" y="-288.0"/>
+      <point x="144.0" y="-288.0"/>
+      <point x="144.0" y="-288.0" type="curve"/>
+      <point x="1044.0" y="-288.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

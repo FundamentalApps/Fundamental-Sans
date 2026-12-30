@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="whiteSquare" format="2">
+  <advance width="7264"/>
+  <unicode hex="25A1"/>
+  <outline>
+    <contour>
+      <point x="6249.9555633068085" y="0.0" type="line"/>
+      <point x="6249.9555633068085" y="0.0"/>
+      <point x="6249.9555633068085" y="0.0"/>
+      <point x="6249.9555633068085" y="0.0" type="curve"/>
+      <point x="7241.9555633068085" y="5960.0" type="line"/>
+      <point x="7241.9555633068085" y="5960.0"/>
+      <point x="7241.9555633068085" y="5960.0"/>
+      <point x="7241.9555633068085" y="5960.0" type="curve"/>
+      <point x="1281.9555633068085" y="5960.0" type="line"/>
+      <point x="1281.9555633068085" y="5960.0"/>
+      <point x="1281.9555633068085" y="5960.0"/>
+      <point x="1281.9555633068085" y="5960.0" type="curve"/>
+      <point x="289.9555633068085" y="0.0" type="line"/>
+      <point x="289.9555633068085" y="0.0"/>
+      <point x="289.9555633068085" y="0.0"/>
+      <point x="289.9555633068085" y="0.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1657.9555633068085" y="1160" type="line"/>
+      <point x="2257.9555633068085" y="4792" type="line"/>
+      <point x="5881.9555633068085" y="4792" type="line"/>
+      <point x="5281.9555633068085" y="1160" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Adieresis.ss07" format="2">
+  <advance width="5572"/>
+  <unicode hex="E1E4"/>
+  <anchor x="2807.788619995117" y="0" name="bottom"/>
+  <anchor x="5427.788619995117" y="0" name="ogonek"/>
+  <anchor x="1955.7886199951172" y="5960" name="tonos"/>
+  <anchor x="2807.788619995117" y="7448" name="top"/>
+  <outline>
+    <component base="A"/>
+    <component base="dieresiscomb.ss07" xOffset="387.7886199951172" yOffset="1488"/>
+  </outline>
+</glyph>

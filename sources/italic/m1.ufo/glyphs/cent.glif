@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cent" format="2">
+  <advance width="4088"/>
+  <unicode hex="00A2"/>
+  <anchor x="1991.746904795239" y="868" name="bottom"/>
+  <anchor x="1991.746904795239" y="868" name="cedilla"/>
+  <anchor x="2339.7100819902075" y="2980" name="center"/>
+  <anchor x="2687.6732591851764" y="5092" name="top"/>
+  <anchor x="4163.508795484558" y="3716" name="topr"/>
+  <outline>
+    <contour>
+      <point x="1933.6269006686484" y="0.0" type="line"/>
+      <point x="1933.6269006686484" y="0.0"/>
+      <point x="1933.6269006686484" y="0.0"/>
+      <point x="1933.6269006686484" y="0.0" type="curve"/>
+      <point x="2921.6567392417" y="5960.0" type="line"/>
+      <point x="2921.6567392417" y="5960.0"/>
+      <point x="2921.6567392417" y="5960.0"/>
+      <point x="2921.6567392417" y="5960.0" type="curve"/>
+      <point x="2733.523718479446" y="5960.0" type="line"/>
+      <point x="2733.523718479446" y="5960.0"/>
+      <point x="2733.523718479446" y="5960.0"/>
+      <point x="2733.523718479446" y="5960.0" type="curve"/>
+      <point x="1745.493879906394" y="0.0" type="line"/>
+      <point x="1745.493879906394" y="0.0"/>
+      <point x="1745.493879906394" y="0.0"/>
+      <point x="1745.493879906394" y="0.0" type="curve"/>
+    </contour>
+    <component base="c" xOffset="144.0" yOffset="868.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>c</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

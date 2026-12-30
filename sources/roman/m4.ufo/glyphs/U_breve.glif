@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ubreve" format="2">
+  <advance width="5872"/>
+  <unicode hex="016C"/>
+  <anchor x="2894.881805419922" y="0" name="bottom"/>
+  <anchor x="5470.881805419922" y="2144" name="ogonek"/>
+  <anchor x="3406.881805419922" y="0" name="right"/>
+  <anchor x="3854.881805419922" y="5960" name="rtophorn"/>
+  <anchor x="2894.881805419922" y="7816" name="top"/>
+  <outline>
+    <component base="U"/>
+    <component base="brevecomb" xOffset="974.8818054199219" yOffset="1488"/>
+  </outline>
+</glyph>

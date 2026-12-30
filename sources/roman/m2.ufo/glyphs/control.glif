@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="control" format="2">
+  <advance width="6400"/>
+  <unicode hex="2303"/>
+  <outline>
+    <contour>
+      <point x="3200.0" y="5096.0" type="line"/>
+      <point x="5136.0" y="3168.0" type="line"/>
+      <point x="5136.0" y="3168.0"/>
+      <point x="5136.0" y="3168.0"/>
+      <point x="5136.0" y="3168.0" type="curve"/>
+      <point x="5592.0" y="3624.0" type="line"/>
+      <point x="5592.0" y="3624.0"/>
+      <point x="5592.0" y="3624.0"/>
+      <point x="5592.0" y="3624.0" type="curve"/>
+      <point x="3200.0" y="6016.0" type="line"/>
+      <point x="3200.0" y="6016.0"/>
+      <point x="3200.0" y="6016.0"/>
+      <point x="3200.0" y="6016.0" type="curve"/>
+      <point x="808.0" y="3624.0" type="line"/>
+      <point x="808.0" y="3624.0"/>
+      <point x="808.0" y="3624.0"/>
+      <point x="808.0" y="3624.0" type="curve"/>
+      <point x="1264.0" y="3168.0" type="line"/>
+      <point x="1264.0" y="3168.0"/>
+      <point x="1264.0" y="3168.0"/>
+      <point x="1264.0" y="3168.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

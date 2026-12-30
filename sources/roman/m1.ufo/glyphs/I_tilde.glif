@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Itilde" format="2">
+  <advance width="1836"/>
+  <unicode hex="0128"/>
+  <anchor x="896.0652618408203" y="0" name="bottom"/>
+  <anchor x="896.0652618408203" y="3072" name="cross"/>
+  <anchor x="988.0652618408203" y="0" name="ogonek"/>
+  <anchor x="1020.0652618408203" y="0" name="right"/>
+  <anchor x="804.0652618408203" y="5960" name="tonos"/>
+  <anchor x="896.0652618408203" y="7696" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="tildecomb" xOffset="-895.9347381591797" yOffset="1736"/>
+  </outline>
+</glyph>

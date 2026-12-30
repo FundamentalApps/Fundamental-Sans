@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FEF.tonos" format="2">
+  <advance width="2484"/>
+  <unicode hex="EE99"/>
+  <anchor x="3084.0" y="5960" name="_tonos"/>
+  <outline>
+    <component base="varia" xOffset="64.0" yOffset="56.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>varia</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb" format="2">
+  <unicode hex="0301"/>
+  <anchor x="1124.0" y="4224" name="_top"/>
+  <anchor x="1424.0" y="6028" name="top"/>
+  <outline>
+    <contour>
+      <point x="1648.0" y="4724.0" type="line"/>
+      <point x="1648.0" y="4724.0"/>
+      <point x="1648.0" y="4724.0"/>
+      <point x="1648.0" y="4724.0" type="curve"/>
+      <point x="3084.0" y="6028.0" type="line"/>
+      <point x="3084.0" y="6028.0"/>
+      <point x="3084.0" y="6028.0"/>
+      <point x="3084.0" y="6028.0" type="curve"/>
+      <point x="1612.0" y="6028.0" type="line"/>
+      <point x="1612.0" y="6028.0"/>
+      <point x="1612.0" y="6028.0"/>
+      <point x="1612.0" y="6028.0" type="curve"/>
+      <point x="592.0" y="4724.0" type="line"/>
+      <point x="592.0" y="4724.0"/>
+      <point x="592.0" y="4724.0"/>
+      <point x="592.0" y="4724.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>649</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni024F" format="2">
+  <advance width="4160"/>
+  <unicode hex="024F"/>
+  <anchor x="3167.267114639282" y="0.0" name="bottom"/>
+  <anchor x="2399.267114639282" y="0.0" name="ogonek"/>
+  <anchor x="2075.267114639282" y="4224.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="387.2671146392822" y="3192.0" type="line"/>
+      <point x="239.25480168462954" y="3192.0"/>
+      <point x="119.26711463928223" y="3072.0123129546528"/>
+      <point x="119.26711463928223" y="2924.0" type="curve"/>
+      <point x="119.26711463928223" y="2924.0" type="line"/>
+      <point x="119.26711463928223" y="2775.9876870453472"/>
+      <point x="239.25480168462954" y="2656.0"/>
+      <point x="387.2671146392822" y="2656.0" type="curve"/>
+      <point x="3763.267114639282" y="2656.0" type="line"/>
+      <point x="3911.279427593935" y="2656.0"/>
+      <point x="4031.267114639282" y="2775.9876870453472"/>
+      <point x="4031.267114639282" y="2924.0" type="curve"/>
+      <point x="4031.267114639282" y="2924.0" type="line"/>
+      <point x="4031.267114639282" y="3072.0123129546528"/>
+      <point x="3911.279427593935" y="3192.0"/>
+      <point x="3763.267114639282" y="3192.0" type="curve"/>
+    </contour>
+    <component base="y" xOffset="-16.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

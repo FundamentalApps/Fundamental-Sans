@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonekcomb" format="2">
+  <unicode hex="0328"/>
+  <anchor x="1916.0" y="0" name="_ogonek"/>
+  <outline>
+    <contour>
+      <point x="873.1902625884716" y="128.0" type="line"/>
+      <point x="873.1902625884716" y="128.0"/>
+      <point x="873.1902625884716" y="128.0"/>
+      <point x="873.1902625884716" y="128.0" type="curve"/>
+      <point x="413.53899752907216" y="-184.0"/>
+      <point x="52.64381835187811" y="-576.0"/>
+      <point x="-12.251360825315942" y="-968.0" type="curve"/>
+      <point x="-97.01241117920208" y="-1480.0"/>
+      <point x="279.41680105538336" y="-1864.0"/>
+      <point x="947.4168010553833" y="-1864.0" type="curve"/>
+      <point x="1187.4168010553833" y="-1864.0"/>
+      <point x="1415.3899752907218" y="-1840.0"/>
+      <point x="1642.0119323496192" y="-1800.0" type="curve"/>
+      <point x="1642.0119323496192" y="-1800.0"/>
+      <point x="1642.0119323496192" y="-1800.0"/>
+      <point x="1642.0119323496192" y="-1800.0" type="curve"/>
+      <point x="1762.531550821551" y="-1072.0" type="line"/>
+      <point x="1762.531550821551" y="-1072.0"/>
+      <point x="1762.531550821551" y="-1072.0"/>
+      <point x="1762.531550821551" y="-1072.0" type="curve"/>
+      <point x="1680.5449637038816" y="-1084.0"/>
+      <point x="1607.882767997992" y="-1088.0"/>
+      <point x="1527.882767997992" y="-1088.0" type="curve"/>
+      <point x="1359.882767997992" y="-1088.0"/>
+      <point x="1279.7218134100224" y="-944.0"/>
+      <point x="1318.1291643516272" y="-712.0" type="curve"/>
+      <point x="1365.8072551756882" y="-424.0"/>
+      <point x="1618.8902147055132" y="-200.0"/>
+      <point x="1916.0" y="0.0" type="curve"/>
+      <point x="1916.0" y="0.0"/>
+      <point x="1916.0" y="0.0"/>
+      <point x="1916.0" y="0.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>567</integer>
+    </dict>
+  </lib>
+</glyph>

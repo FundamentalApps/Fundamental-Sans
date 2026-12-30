@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcircumflexbelow" format="2">
+  <advance width="4796"/>
+  <unicode hex="1E70"/>
+  <anchor x="2044.6739463806152" y="0" name="bottom"/>
+  <anchor x="2140.6739463806152" y="0" name="bottomr"/>
+  <anchor x="2048.6739463806152" y="0" name="cedilla"/>
+  <anchor x="2552.6739463806152" y="3072" name="cross"/>
+  <anchor x="2140.6739463806152" y="0" name="cyrtic"/>
+  <anchor x="2092.6739463806152" y="0" name="right"/>
+  <anchor x="3032.6739463806152" y="5960" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="circumflexsubcomb" xOffset="4488.673946380615"/>
+  </outline>
+</glyph>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonekcomb" format="2">
+  <unicode hex="0328"/>
+  <anchor x="1268.0" y="0" name="_ogonek"/>
+  <outline>
+    <contour>
+      <point x="920.0" y="228.0" type="line"/>
+      <point x="920.0" y="228.0"/>
+      <point x="920.0" y="228.0"/>
+      <point x="920.0" y="228.0" type="curve"/>
+      <point x="451.610491883708" y="-48.9615151816605"/>
+      <point x="-62.583296691419484" y="-343.9303295970874"/>
+      <point x="-156.0" y="-920.0" type="curve"/>
+      <point x="-232.654806035044" y="-1371.63128"/>
+      <point x="55.43830682327604" y="-1672.0"/>
+      <point x="520.0" y="-1672.0" type="curve"/>
+      <point x="677.3333333333356" y="-1672.0"/>
+      <point x="834.666666666666" y="-1672.0"/>
+      <point x="992.0000000000001" y="-1672.0" type="curve"/>
+      <point x="992.0000000000001" y="-1672.0"/>
+      <point x="992.0000000000001" y="-1672.0"/>
+      <point x="992.0000000000001" y="-1672.0" type="curve"/>
+      <point x="1088.0" y="-1088.0" type="line"/>
+      <point x="1088.0" y="-1088.0"/>
+      <point x="1088.0" y="-1088.0"/>
+      <point x="1088.0" y="-1088.0" type="curve"/>
+      <point x="1016.0" y="-1088.0"/>
+      <point x="904.8" y="-1088.0"/>
+      <point x="840.0" y="-1088.0" type="curve"/>
+      <point x="624.9898684980283" y="-1088.0"/>
+      <point x="509.94450458055985" y="-972.2542"/>
+      <point x="540.0" y="-808.0" type="curve"/>
+      <point x="568.8" y="-620.8"/>
+      <point x="748.0" y="-416.0"/>
+      <point x="1268.0" y="0.0" type="curve"/>
+      <point x="1268.0" y="0.0"/>
+      <point x="1268.0" y="0.0"/>
+      <point x="1268.0" y="0.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>483</integer>
+    </dict>
+  </lib>
+</glyph>

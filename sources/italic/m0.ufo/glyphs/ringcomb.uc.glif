@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringcomb.uc" format="2">
+  <unicode hex="EE07"/>
+  <anchor x="1576.0" y="5960" name="_top"/>
+  <outline>
+    <contour>
+      <point x="1680.0" y="6508" type="curve" smooth="yes"/>
+      <point x="2036.0" y="6508"/>
+      <point x="2376.192083108407" y="6797.16028"/>
+      <point x="2436.0" y="7156" type="curve" smooth="yes"/>
+      <point x="2496.0" y="7524.0"/>
+      <point x="2244.0" y="7828"/>
+      <point x="1872.0" y="7828" type="curve" smooth="yes"/>
+      <point x="1516.0" y="7828"/>
+      <point x="1175.8079168915924" y="7538.83972"/>
+      <point x="1120.0" y="7180" type="curve" smooth="yes"/>
+      <point x="1056.0" y="6812.0"/>
+      <point x="1308.6980843952679" y="6508"/>
+    </contour>
+    <contour>
+      <point x="1684.0" y="6692" type="curve" smooth="yes"/>
+      <point x="1428.820622082447" y="6692"/>
+      <point x="1256.339878568005" y="6898.05304"/>
+      <point x="1300.0" y="7156" type="curve" smooth="yes"/>
+      <point x="1344.0" y="7424.0"/>
+      <point x="1597.6020091891505" y="7644"/>
+      <point x="1868.0" y="7644" type="curve" smooth="yes"/>
+      <point x="2124.0" y="7644"/>
+      <point x="2295.6601214319953" y="7437.94696"/>
+      <point x="2256.0" y="7180" type="curve" smooth="yes"/>
+      <point x="2208.0" y="6912.0"/>
+      <point x="1955.6130508108495" y="6692"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>480</integer>
+    </dict>
+  </lib>
+</glyph>

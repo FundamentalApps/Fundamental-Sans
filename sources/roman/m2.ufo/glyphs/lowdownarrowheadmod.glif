@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowdownarrowheadmod" format="2">
+  <advance width="2944"/>
+  <unicode hex="02EF"/>
+  <outline>
+    <contour>
+      <point x="1620.0" y="-2180.0" type="line"/>
+      <point x="1620.0" y="-2180.0"/>
+      <point x="1620.0" y="-2180.0"/>
+      <point x="1620.0" y="-2180.0" type="curve"/>
+      <point x="1420.0" y="-1460.0" type="line"/>
+      <point x="936.0" y="-288.0" type="line"/>
+      <point x="936.0" y="-288.0"/>
+      <point x="936.0" y="-288.0"/>
+      <point x="936.0" y="-288.0" type="curve"/>
+      <point x="440.0" y="-288.0" type="line"/>
+      <point x="440.0" y="-288.0"/>
+      <point x="440.0" y="-288.0"/>
+      <point x="440.0" y="-288.0" type="curve"/>
+      <point x="1276.0" y="-2180.0" type="line"/>
+      <point x="1276.0" y="-2180.0"/>
+      <point x="1276.0" y="-2180.0"/>
+      <point x="1276.0" y="-2180.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1676.0" y="-2180.0" type="line"/>
+      <point x="1676.0" y="-2180.0"/>
+      <point x="1676.0" y="-2180.0"/>
+      <point x="1676.0" y="-2180.0" type="curve"/>
+      <point x="2496.0" y="-288.0" type="line"/>
+      <point x="2496.0" y="-288.0"/>
+      <point x="2496.0" y="-288.0"/>
+      <point x="2496.0" y="-288.0" type="curve"/>
+      <point x="2000.0" y="-288.0" type="line"/>
+      <point x="2000.0" y="-288.0"/>
+      <point x="2000.0" y="-288.0"/>
+      <point x="2000.0" y="-288.0" type="curve"/>
+      <point x="1532.0" y="-1460.0" type="line"/>
+      <point x="1332.0" y="-2180.0" type="line"/>
+      <point x="1332.0" y="-2180.0"/>
+      <point x="1332.0" y="-2180.0"/>
+      <point x="1332.0" y="-2180.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

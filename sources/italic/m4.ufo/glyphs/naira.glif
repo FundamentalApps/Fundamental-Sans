@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="naira" format="2">
+  <advance width="6264"/>
+  <unicode hex="20A6"/>
+  <anchor x="2902.2899589538574" y="0" name="bottom"/>
+  <anchor x="134.28995895385742" y="0" name="lfthook"/>
+  <anchor x="5670.289958953857" y="0" name="lfthook2"/>
+  <anchor x="3890.2899589538574" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="378.2899589538574" y="3784.0" type="line"/>
+      <point x="378.2899589538574" y="3784.0"/>
+      <point x="378.2899589538574" y="3784.0"/>
+      <point x="378.2899589538574" y="3784.0" type="curve"/>
+      <point x="282.2899589538574" y="3200.0" type="line"/>
+      <point x="282.2899589538574" y="3200.0"/>
+      <point x="282.2899589538574" y="3200.0"/>
+      <point x="282.2899589538574" y="3200.0" type="curve"/>
+      <point x="6218.289958953857" y="3200.0" type="line"/>
+      <point x="6218.289958953857" y="3200.0"/>
+      <point x="6218.289958953857" y="3200.0"/>
+      <point x="6218.289958953857" y="3200.0" type="curve"/>
+      <point x="6306.289958953857" y="3784.0" type="line"/>
+      <point x="6306.289958953857" y="3784.0"/>
+      <point x="6306.289958953857" y="3784.0"/>
+      <point x="6306.289958953857" y="3784.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="162.28995895385742" y="2528.0" type="line"/>
+      <point x="162.28995895385742" y="2528.0"/>
+      <point x="162.28995895385742" y="2528.0"/>
+      <point x="162.28995895385742" y="2528.0" type="curve"/>
+      <point x="74.28995895385742" y="1944.0" type="line"/>
+      <point x="74.28995895385742" y="1944.0"/>
+      <point x="74.28995895385742" y="1944.0"/>
+      <point x="74.28995895385742" y="1944.0" type="curve"/>
+      <point x="6010.289958953857" y="1944.0" type="line"/>
+      <point x="6010.289958953857" y="1944.0"/>
+      <point x="6010.289958953857" y="1944.0"/>
+      <point x="6010.289958953857" y="1944.0" type="curve"/>
+      <point x="6098.289958953857" y="2528.0" type="line"/>
+      <point x="6098.289958953857" y="2528.0"/>
+      <point x="6098.289958953857" y="2528.0"/>
+      <point x="6098.289958953857" y="2528.0" type="curve"/>
+    </contour>
+    <component base="N" xOffset="96.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth" format="2">
+  <advance width="6032"/>
+  <unicode hex="00D0"/>
+  <anchor x="2746.89444732666" y="0" name="bottom"/>
+  <anchor x="1786.8944473266602" y="2980" name="cross"/>
+  <anchor x="2722.89444732666" y="5960" name="top"/>
+  <anchor x="978.8944473266602" y="5960" name="topl"/>
+  <outline>
+    <component base="Dbar1"/>
+  </outline>
+</glyph>

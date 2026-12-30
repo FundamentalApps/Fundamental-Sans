@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lmidtilde.ss02" format="2">
+  <advance width="4172"/>
+  <unicode hex="E053"/>
+  <anchor x="1948.0" y="0" name="bottom"/>
+  <anchor x="3024.0" y="2980" name="centerr"/>
+  <anchor x="2244.0" y="3152" name="cross"/>
+  <anchor x="3984.0" y="5960" name="raccent"/>
+  <anchor x="2390.0" y="3848.0" name="top"/>
+  <outline>
+    <component base="l.ss02" xOffset="888.0"/>
+    <component base="_tildecross.cn" xOffset="100.00000000000023" yOffset="80.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>l.ss02</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0248" format="2">
+  <advance width="5196"/>
+  <unicode hex="0248"/>
+  <anchor x="3931.4768562316895" y="3536" name="cross"/>
+  <anchor x="4335.476856231689" y="5960" name="top"/>
+  <outline>
+    <component base="J" xOffset="24.0"/>
+    <component base="_part.crossbar_compact" xOffset="2191.4768562316895" yOffset="556.0"/>
+  </outline>
+</glyph>

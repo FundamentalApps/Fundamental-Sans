@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dollar" format="2">
+  <advance width="5440"/>
+  <unicode hex="0024"/>
+  <anchor x="2747.967180252075" y="0" name="bottom"/>
+  <anchor x="2731.967180252075" y="0" name="cedilla"/>
+  <anchor x="2723.967180252075" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="2787.967180252075" y="-817.7724968439672" type="line"/>
+      <point x="2920.5155202114656" y="-817.7724968439672"/>
+      <point x="3027.967180252075" y="-710.3208368033577"/>
+      <point x="3027.967180252075" y="-577.7724968439671" type="curve"/>
+      <point x="3027.967180252075" y="6537.772496843967" type="line"/>
+      <point x="3027.967180252075" y="6670.320836803357"/>
+      <point x="2920.5155202114656" y="6777.772496843967"/>
+      <point x="2787.967180252075" y="6777.772496843967" type="curve"/>
+      <point x="2787.967180252075" y="6777.772496843967" type="line"/>
+      <point x="2655.4188402926848" y="6777.772496843967"/>
+      <point x="2547.967180252075" y="6670.320836803357"/>
+      <point x="2547.967180252075" y="6537.772496843967" type="curve"/>
+      <point x="2547.967180252075" y="-577.7724968439674" type="line"/>
+      <point x="2547.967180252075" y="-710.3208368033578"/>
+      <point x="2655.4188402926848" y="-817.7724968439672"/>
+      <point x="2787.967180252075" y="-817.7724968439672" type="curve"/>
+    </contour>
+    <component base="S"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

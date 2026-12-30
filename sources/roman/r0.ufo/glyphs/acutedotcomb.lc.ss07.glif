@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutedotcomb.lc.ss07" format="2">
+  <advance width="1424"/>
+  <unicode hex="E2CA"/>
+  <anchor x="408.0" y="4472" name="_top"/>
+  <anchor x="408.0" y="7376" name="mkmktop_acc"/>
+  <outline>
+    <contour>
+      <point x="245.36318104299355" y="4928.469815728723" type="line"/>
+      <point x="268.0484991617169" y="4928.469815728723"/>
+      <point x="289.518991567416" y="4938.7208579912785"/>
+      <point x="303.78175353579644" y="4956.3616425311175" type="curve"/>
+      <point x="1215.0212823439842" y="6083.421059741243" type="line"/>
+      <point x="1263.0990360133362" y="6142.885649805968"/>
+      <point x="1220.7758860837505" y="6231.530184271277"/>
+      <point x="1144.3068866823153" y="6231.530184271277" type="curve"/>
+      <point x="1144.3068866823153" y="6231.530184271277" type="line"/>
+      <point x="1116.150659999723" y="6231.530184271277"/>
+      <point x="1089.5825386538304" y="6218.487504130184"/>
+      <point x="1072.3619881722705" y="6196.2113791953225" type="curve"/>
+      <point x="185.92806560758498" y="5049.539974776784" type="line"/>
+      <point x="147.75674865333585" y="5000.162399634131"/>
+      <point x="182.95168879204638" y="4928.469815728723"/>
+      <point x="245.36318104299355" y="4928.469815728723" type="curve"/>
+    </contour>
+    <component base="dotaccentcomb.ss07" xOffset="-320" yOffset="1188"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

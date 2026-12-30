@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="degreecentigrade" format="2">
+  <advance width="9552"/>
+  <unicode hex="2103"/>
+  <anchor x="6762.239222262226" y="-44" name="cedilla"/>
+  <anchor x="6757.925309266813" y="2980" name="center"/>
+  <anchor x="6766.553135257638" y="5960" name="top"/>
+  <anchor x="9248.290549441486" y="4084" name="topr"/>
+  <outline>
+    <component base="degree"/>
+    <component base="C" xOffset="3532.180567752033"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>degree</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

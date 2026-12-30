@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="peseta" format="2">
+  <advance width="7168"/>
+  <unicode hex="20A7"/>
+  <anchor x="566.8944473266602" y="5960" name="tonos"/>
+  <anchor x="5748.172486305237" y="5376" name="top"/>
+  <anchor x="702.8944473266602" y="5960" name="topl"/>
+  <anchor x="6144.172486305237" y="0" name="bottom"/>
+  <anchor x="6200.172486305237" y="0" name="cedilla"/>
+  <anchor x="6944.172486305237" y="0" name="lfthook"/>
+  <anchor x="6592.172486305237" y="5960" name="raccent"/>
+  <outline>
+    <component base="P"/>
+    <component base="t" xOffset="4546.987809181213"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>t</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

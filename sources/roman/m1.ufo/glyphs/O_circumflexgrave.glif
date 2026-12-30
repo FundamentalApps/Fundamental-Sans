@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ocircumflexgrave" format="2">
+  <advance width="5792"/>
+  <unicode hex="1ED2"/>
+  <anchor x="2901.555516729539" y="0" name="bottom"/>
+  <anchor x="2901.555516729539" y="2980" name="center"/>
+  <anchor x="5476.421015853882" y="2976" name="ogonek"/>
+  <anchor x="821.0830824037943" y="5960" name="tonos"/>
+  <anchor x="2901.555516729539" y="8792" name="top"/>
+  <anchor x="2901.555516729539" y="6024" name="tophorn"/>
+  <outline>
+    <component base="O"/>
+    <component base="circumflexgravecomb.cn" xOffset="1493.5555167295388" yOffset="1736"/>
+  </outline>
+</glyph>

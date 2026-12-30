@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="warningSign" format="2">
+  <advance width="8332"/>
+  <unicode hex="26A0"/>
+  <outline>
+    <contour>
+      <point x="8130.033504486084" y="0.0" type="line"/>
+      <point x="8130.033504486084" y="0.0"/>
+      <point x="8130.033504486084" y="0.0"/>
+      <point x="8130.033504486084" y="0.0" type="curve"/>
+      <point x="4186.033504486084" y="6704.0" type="line"/>
+      <point x="4186.033504486084" y="6704.0"/>
+      <point x="4186.033504486084" y="6704.0"/>
+      <point x="4186.033504486084" y="6704.0" type="curve"/>
+      <point x="242.03350448608398" y="0.0" type="line"/>
+      <point x="242.03350448608398" y="0.0"/>
+      <point x="242.03350448608398" y="0.0"/>
+      <point x="242.03350448608398" y="0.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="4186.033504486084" y="800" type="curve" smooth="yes"/>
+      <point x="3870.033504486084" y="804"/>
+      <point x="3610.033504486084" y="1064.0"/>
+      <point x="3610.033504486084" y="1384" type="curve" smooth="yes"/>
+      <point x="3610.033504486084" y="1704.0"/>
+      <point x="3870.033504486084" y="1968"/>
+      <point x="4186.033504486084" y="1968" type="curve" smooth="yes"/>
+      <point x="4509.232264486084" y="1968"/>
+      <point x="4770.033504486084" y="1704.0"/>
+      <point x="4770.033504486084" y="1384" type="curve" smooth="yes"/>
+      <point x="4770.033504486084" y="1064.0"/>
+      <point x="4509.232264486084" y="804"/>
+    </contour>
+    <contour>
+      <point x="3698.033504486084" y="2536" type="line"/>
+      <point x="3666.033504486084" y="4472" type="line"/>
+      <point x="4714.033504486084" y="4472" type="line"/>
+      <point x="4674.033504486084" y="2536" type="line"/>
+    </contour>
+  </outline>
+</glyph>

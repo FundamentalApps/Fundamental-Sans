@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilontonos" format="2">
+  <advance width="7924"/>
+  <unicode hex="038E"/>
+  <anchor x="4950.769173622131" y="0" name="bottom"/>
+  <anchor x="4958.769173622131" y="1228" name="cross"/>
+  <anchor x="5758.769173622131" y="0" name="ogonek"/>
+  <anchor x="1934.7691736221313" y="5960" name="tonos"/>
+  <anchor x="4926.769173622131" y="5960" name="top"/>
+  <outline>
+    <component base="Y" xOffset="1920"/>
+    <component base="tonos" xOffset="-804" yOffset="-68"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Y</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

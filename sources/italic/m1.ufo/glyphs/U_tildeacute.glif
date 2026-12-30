@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Utildeacute" format="2">
+  <advance width="5392"/>
+  <unicode hex="1E78"/>
+  <anchor x="2348.228558063507" y="0" name="bottom"/>
+  <anchor x="4828.228558063507" y="2032" name="ogonek"/>
+  <anchor x="2596.228558063507" y="0" name="right"/>
+  <anchor x="5284.228558063507" y="5960" name="rtophorn"/>
+  <anchor x="3816.228558063507" y="8912" name="top"/>
+  <outline>
+    <component base="U"/>
+    <component base="tildeacutecomb.uc" xOffset="1188.228558063507" yOffset="1736.0"/>
+  </outline>
+</glyph>

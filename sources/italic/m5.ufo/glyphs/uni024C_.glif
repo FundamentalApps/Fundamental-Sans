@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni024C" format="2">
+  <advance width="5504"/>
+  <unicode hex="024C"/>
+  <anchor x="2546.4084968566895" y="0" name="bottom"/>
+  <anchor x="3470.4084968566895" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="1618.4724968566898" y="3248.0" type="line"/>
+      <point x="138.47249685668942" y="3248.0" type="line"/>
+      <point x="138.47249685668942" y="3248.0"/>
+      <point x="138.47249685668942" y="3248.0"/>
+      <point x="138.47249685668942" y="3248.0" type="curve"/>
+      <point x="-50.91550314331056" y="2104.0" type="line"/>
+      <point x="-50.91550314331056" y="2104.0"/>
+      <point x="-50.91550314331056" y="2104.0"/>
+      <point x="-50.91550314331056" y="2104.0" type="curve"/>
+      <point x="1429.0844968566894" y="2104.0" type="line"/>
+    </contour>
+    <component base="R" xOffset="176.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

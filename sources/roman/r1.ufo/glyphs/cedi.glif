@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedi" format="2">
+  <advance width="5580"/>
+  <unicode hex="20B5"/>
+  <anchor x="2941.4284251649424" y="0" name="cedilla"/>
+  <anchor x="2915.8431726197214" y="2980" name="center"/>
+  <anchor x="2941.4284251649424" y="5960" name="top"/>
+  <anchor x="5284.141015853882" y="4096" name="topr"/>
+  <outline>
+    <contour>
+      <point x="2839.087414984059" y="-808.2472401526239" type="line"/>
+      <point x="2895.608794189239" y="-808.2472401526239"/>
+      <point x="2941.4284251649424" y="-762.4276091769203"/>
+      <point x="2941.4284251649424" y="-705.9062299717403" type="curve"/>
+      <point x="2941.4284251649424" y="6665.906229971741" type="line"/>
+      <point x="2941.4284251649424" y="6722.427609176921"/>
+      <point x="2895.608794189239" y="6768.247240152624"/>
+      <point x="2839.087414984059" y="6768.247240152624" type="curve"/>
+      <point x="2839.087414984059" y="6768.247240152624" type="line"/>
+      <point x="2782.566035778879" y="6768.247240152624"/>
+      <point x="2736.746404803175" y="6722.427609176921"/>
+      <point x="2736.746404803175" y="6665.906229971741" type="curve"/>
+      <point x="2736.746404803175" y="-705.9062299717403" type="line"/>
+      <point x="2736.746404803175" y="-762.4276091769203"/>
+      <point x="2782.566035778879" y="-808.2472401526239"/>
+      <point x="2839.087414984059" y="-808.2472401526239" type="curve"/>
+    </contour>
+    <component base="C"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>C</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

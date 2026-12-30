@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Delta" format="2">
+  <advance width="6148"/>
+  <unicode hex="0394"/>
+  <unicode hex="2206"/>
+  <outline>
+    <contour>
+      <point x="5798.7433184242245" y="0.0" type="line"/>
+      <point x="5798.7433184242245" y="0.0"/>
+      <point x="5798.7433184242245" y="0.0"/>
+      <point x="5798.7433184242245" y="0.0" type="curve"/>
+      <point x="4817.415318424225" y="5960.0" type="line"/>
+      <point x="4817.415318424225" y="5960.0"/>
+      <point x="4817.415318424225" y="5960.0"/>
+      <point x="4817.415318424225" y="5960.0" type="curve"/>
+      <point x="2609.415318424225" y="5960.0" type="line"/>
+      <point x="2609.415318424225" y="5960.0"/>
+      <point x="2609.415318424225" y="5960.0"/>
+      <point x="2609.415318424225" y="5960.0" type="curve"/>
+      <point x="-345.25668157577513" y="0.0" type="line"/>
+      <point x="-345.25668157577513" y="0.0"/>
+      <point x="-345.25668157577513" y="0.0"/>
+      <point x="-345.25668157577513" y="0.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2014.619318424225" y="1304" type="line"/>
+      <point x="3417.915318424225" y="4320" type="line"/>
+      <point x="3465.915318424225" y="4320" type="line"/>
+      <point x="3878.6193184242247" y="1304" type="line"/>
+    </contour>
+  </outline>
+</glyph>

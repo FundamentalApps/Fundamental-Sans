@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="trianglebullet" format="2">
+  <advance width="4500"/>
+  <unicode hex="2023"/>
+  <outline>
+    <contour>
+      <point x="3498.0902838760167" y="2376.0" type="line"/>
+      <point x="3498.0902838760167" y="2376.0"/>
+      <point x="3498.0902838760167" y="2376.0"/>
+      <point x="3498.0902838760167" y="2376.0" type="curve"/>
+      <point x="1346.0902838760164" y="3680.0" type="line"/>
+      <point x="1346.0902838760164" y="3680.0"/>
+      <point x="1346.0902838760164" y="3680.0"/>
+      <point x="1346.0902838760164" y="3680.0" type="curve"/>
+      <point x="1346.0902838760164" y="1072.0" type="line"/>
+      <point x="1346.0902838760164" y="1072.0"/>
+      <point x="1346.0902838760164" y="1072.0"/>
+      <point x="1346.0902838760164" y="1072.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

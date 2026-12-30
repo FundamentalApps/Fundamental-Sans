@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.tcurl_base" format="2">
+  <advance width="1888"/>
+  <anchor x="840" y="1576" name="bottomr"/>
+  <outline>
+    <contour>
+      <point x="840.0" y="1576.0" type="line"/>
+      <point x="840.0" y="1576.0"/>
+      <point x="840.0" y="1576.0"/>
+      <point x="840.0" y="1576.0" type="curve"/>
+      <point x="840.0" y="5376.0" type="line"/>
+      <point x="840.0" y="5376.0"/>
+      <point x="840.0" y="5376.0"/>
+      <point x="840.0" y="5376.0" type="curve"/>
+      <point x="656.0" y="5376.0" type="line"/>
+      <point x="656.0" y="5376.0"/>
+      <point x="656.0" y="5376.0"/>
+      <point x="656.0" y="5376.0" type="curve"/>
+      <point x="656.0" y="1576.0" type="line"/>
+      <point x="656.0" y="1576.0"/>
+      <point x="656.0" y="1576.0"/>
+      <point x="656.0" y="1576.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1768.0" y="4040.0" type="line"/>
+      <point x="1768.0" y="4040.0"/>
+      <point x="1768.0" y="4040.0"/>
+      <point x="1768.0" y="4040.0" type="curve"/>
+      <point x="1768.0" y="4224.0" type="line"/>
+      <point x="1768.0" y="4224.0"/>
+      <point x="1768.0" y="4224.0"/>
+      <point x="1768.0" y="4224.0" type="curve"/>
+      <point x="0.0" y="4224.0" type="line"/>
+      <point x="0.0" y="4224.0"/>
+      <point x="0.0" y="4224.0"/>
+      <point x="0.0" y="4224.0" type="curve"/>
+      <point x="0.0" y="4040.0" type="line"/>
+      <point x="0.0" y="4040.0"/>
+      <point x="0.0" y="4040.0"/>
+      <point x="0.0" y="4040.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

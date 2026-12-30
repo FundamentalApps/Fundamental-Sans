@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Schwadieresis-cy.ss07" format="2">
+  <advance width="6004"/>
+  <unicode hex="E28E"/>
+  <anchor x="2948.52781459817" y="0" name="bottom"/>
+  <anchor x="2948.52781459817" y="7696" name="top"/>
+  <outline>
+    <component base="Schwacyrillic"/>
+    <component base="dieresiscomb.ss07" xOffset="416.52781459817015" yOffset="1736"/>
+  </outline>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="romansix" format="2">
+  <advance width="6928"/>
+  <unicode hex="2165"/>
+  <anchor x="6075.887743473053" y="0" name="bottom"/>
+  <anchor x="6075.887743473053" y="5960" name="top"/>
+  <anchor x="6075.887743473053" y="3072" name="cross"/>
+  <anchor x="6167.887743473053" y="0" name="ogonek"/>
+  <anchor x="6199.887743473053" y="0" name="right"/>
+  <anchor x="5983.887743473053" y="5960" name="tonos"/>
+  <outline>
+    <component base="V"/>
+    <component base="I" xOffset="5200.519167423248"/>
+  </outline>
+</glyph>

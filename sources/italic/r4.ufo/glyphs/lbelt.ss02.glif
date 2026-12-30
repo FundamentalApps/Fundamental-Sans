@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbelt.ss02" format="2">
+  <advance width="4392"/>
+  <unicode hex="E054"/>
+  <anchor x="2664.0" y="0" name="bottom"/>
+  <anchor x="3740.0" y="2980" name="centerr"/>
+  <anchor x="2960.0" y="3152" name="cross"/>
+  <anchor x="4700.0" y="5960" name="raccent"/>
+  <anchor x="3432.0" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="3786.530846176948" y="2144.0" type="line"/>
+      <point x="4083.357494955954" y="2144.0"/>
+      <point x="4363.812178912206" y="2384.6425036471087"/>
+      <point x="4412.919528608957" y="2681.4691507030257" type="curve"/>
+      <point x="4412.919528608957" y="2681.4691507030257" type="line"/>
+      <point x="4462.862623427392" y="2983.3474127166755"/>
+      <point x="4254.423271554086" y="3225.9770321943674"/>
+      <point x="3951.4230500584704" y="3218.664809654503" type="curve"/>
+      <point x="1852.0" y="3168.0" type="line"/>
+      <point x="1656.470840859789" y="3164.0"/>
+      <point x="1533.94450458056" y="3283.7458"/>
+      <point x="1564.0" y="3448.0" type="curve"/>
+      <point x="1590.3816069387194" y="3606.22408"/>
+      <point x="1722.0885877447724" y="3720.0"/>
+      <point x="1880.0" y="3720.0" type="curve"/>
+      <point x="2094.466659131557" y="3720.0"/>
+      <point x="2224.0" y="3524.0"/>
+      <point x="2184.0" y="3296.0" type="curve"/>
+      <point x="2064.0" y="2552.0" type="line"/>
+      <point x="2424.0" y="2552.0" type="line"/>
+      <point x="2472.0" y="2848.0" type="line"/>
+      <point x="2644.0" y="3880.0"/>
+      <point x="2383.339389242204" y="4784.0"/>
+      <point x="1680.0" y="4784.0" type="curve"/>
+      <point x="1052.0" y="4784.0"/>
+      <point x="407.72383811943166" y="4214.1698"/>
+      <point x="284.0" y="3464.0" type="curve"/>
+      <point x="159.55403062472243" y="2697.6302"/>
+      <point x="703.2910400621333" y="2144.0"/>
+      <point x="1540.0" y="2144.0" type="curve"/>
+    </contour>
+    <component base="l.ss02" xOffset="1604.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

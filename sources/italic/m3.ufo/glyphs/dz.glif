@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dz" format="2">
+  <advance width="8366"/>
+  <unicode hex="01F3"/>
+  <anchor x="5975.158482676945" y="0" name="bottom"/>
+  <anchor x="7563.158482676945" y="0" name="bottomr"/>
+  <anchor x="6435.158482676945" y="2232" name="cross"/>
+  <anchor x="5471.158482676945" y="5960" name="raccent"/>
+  <anchor x="6671.158482676945" y="4224" name="top"/>
+  <anchor x="4946.067601329289" y="5960" name="topbar"/>
+  <outline>
+    <component base="d"/>
+    <component base="z" xOffset="4484.611889964543"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>d</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>z</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

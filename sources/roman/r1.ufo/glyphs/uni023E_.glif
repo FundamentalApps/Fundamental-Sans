@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni023E" format="2">
+  <advance width="4776"/>
+  <unicode hex="023E"/>
+  <anchor x="2391.490940093994" y="0" name="bottom"/>
+  <anchor x="2483.490940093994" y="0" name="bottomr"/>
+  <anchor x="2391.490940093994" y="0" name="cedilla"/>
+  <anchor x="2387.490940093994" y="3072" name="cross"/>
+  <anchor x="2483.490940093994" y="0" name="cyrtic"/>
+  <anchor x="2435.490940093994" y="0" name="right"/>
+  <anchor x="2387.490940093994" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="975.6653541411124" y="-817.9905961530294" type="line"/>
+      <point x="1012.706075244021" y="-817.9905961530294"/>
+      <point x="1045.9264050024597" y="-795.1924327097034"/>
+      <point x="1059.2480424028724" y="-760.6301845652993" type="curve"/>
+      <point x="3914.8992143086357" y="6648.198133656876" type="line"/>
+      <point x="3937.5175900435743" y="6706.880252924745"/>
+      <point x="3894.206764102199" y="6769.990596153029"/>
+      <point x="3831.316526046876" y="6769.990596153029" type="curve"/>
+      <point x="3831.316526046876" y="6769.990596153029" type="line"/>
+      <point x="3794.2758049439676" y="6769.990596153029"/>
+      <point x="3761.055475185529" y="6747.192432709703"/>
+      <point x="3747.733837785116" y="6712.630184565299" type="curve"/>
+      <point x="892.0826658793524" y="-696.1981336568762" type="line"/>
+      <point x="869.4642901444137" y="-754.8802529247449"/>
+      <point x="912.775116085789" y="-817.9905961530294"/>
+      <point x="975.6653541411124" y="-817.9905961530294" type="curve"/>
+    </contour>
+    <component base="T"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>T</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acircumflextilde.1" format="2">
+  <advance width="5172"/>
+  <unicode hex="E03A"/>
+  <anchor x="2677.685274762825" y="0" name="bottom"/>
+  <anchor x="4908.380777721405" y="0" name="bottomr"/>
+  <anchor x="4908.380777721405" y="0" name="ogonek"/>
+  <anchor x="2565.859830975843" y="4224" name="top"/>
+  <anchor x="4908.380777721405" y="4224" name="topr"/>
+  <outline>
+    <component base="a.1"/>
+    <component base="circumflextildecomb.cn" xOffset="837.8598309758431"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.1</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>circumflextildecomb.cn</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t.1" format="2">
+  <advance width="2968"/>
+  <unicode hex="EE06"/>
+  <anchor x="1568.0" y="0" name="bottom"/>
+  <anchor x="1740.0" y="0" name="cedilla"/>
+  <anchor x="2904.0" y="60" name="lfthook"/>
+  <anchor x="1212.0" y="5536" name="top"/>
+  <anchor x="2536.0" y="6248" name="raccent"/>
+  <outline>
+    <contour>
+      <point x="1232.0" y="4472.0" type="line"/>
+      <point x="1232.0" y="3304.0" type="line"/>
+      <point x="2371.779151765265" y="3304.0" type="line"/>
+      <point x="2599.442439807623" y="3304.0"/>
+      <point x="2784.0" y="3488.557560192377"/>
+      <point x="2784.0" y="3716.220848234735" type="curve"/>
+      <point x="2784.0" y="4059.779151765265" type="line"/>
+      <point x="2784.0" y="4287.4424398076235"/>
+      <point x="2599.442439807623" y="4472.0"/>
+      <point x="2371.779151765265" y="4472.0" type="curve"/>
+    </contour>
+    <component base="_part.t_base" xOffset="-288"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

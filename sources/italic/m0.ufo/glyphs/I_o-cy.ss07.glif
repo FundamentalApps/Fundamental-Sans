@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Io-cy.ss07" format="2">
+  <advance width="4488"/>
+  <unicode hex="E28C"/>
+  <anchor x="2050.6934814453125" y="0" name="bottom"/>
+  <anchor x="2050.6934814453125" y="0" name="cedilla"/>
+  <anchor x="3682.6934814453125" y="0" name="ogonek"/>
+  <anchor x="1406.6934814453125" y="5960" name="tonos"/>
+  <anchor x="3246.6934814453125" y="7224" name="top"/>
+  <outline>
+    <component base="E"/>
+    <component base="dieresiscomb.ss07" xOffset="278.6934814453125" yOffset="1488.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abrevedotbelow.1.ss07" format="2">
+  <advance width="5196"/>
+  <unicode hex="E275"/>
+  <anchor x="2677.685274762825" y="0" name="bottom"/>
+  <anchor x="4908.380777721405" y="0" name="bottomr"/>
+  <anchor x="4908.380777721405" y="0" name="ogonek"/>
+  <anchor x="2565.859830975843" y="6028" name="top"/>
+  <anchor x="4908.380777721405" y="4224" name="topr"/>
+  <outline>
+    <component base="a.1"/>
+    <component base="brevecomb" xOffset="645.8598309758431"/>
+    <component base="dotbelow.ss07" xOffset="1397.685274762825"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

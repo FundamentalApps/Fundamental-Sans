@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="LJ" format="2">
+  <advance width="9492"/>
+  <unicode hex="01C7"/>
+  <anchor x="1970.4084968566895" y="0" name="bottom"/>
+  <anchor x="8586.724224090576" y="3536" name="cross"/>
+  <anchor x="2570.4084968566895" y="3488" name="dot"/>
+  <anchor x="3374.4084968566895" y="5960" name="raccent"/>
+  <anchor x="8990.724224090576" y="5960" name="top"/>
+  <outline>
+    <component base="L"/>
+    <component base="J" xOffset="4679.247367858887"/>
+  </outline>
+</glyph>

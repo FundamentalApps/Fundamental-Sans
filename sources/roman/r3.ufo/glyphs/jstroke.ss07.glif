@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jstroke.ss07" format="2">
+  <advance width="1820"/>
+  <unicode hex="E245"/>
+  <anchor x="1809.455680847168" y="0" name="_right"/>
+  <anchor x="657.455680847168" y="-1840" name="bottom"/>
+  <anchor x="881.455680847168" y="2592" name="cross"/>
+  <anchor x="885.455680847168" y="5960" name="top"/>
+  <outline>
+    <component base="uni0249.ccmp"/>
+    <component base="dotaccentcomb.ss07" xOffset="37.45568084716797"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>uni0249.ccmp</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

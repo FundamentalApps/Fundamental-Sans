@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Q" format="2">
+  <advance width="6128"/>
+  <unicode hex="0051"/>
+  <anchor x="2709.265097489169" y="0" name="bottom"/>
+  <anchor x="3205.394710473091" y="2980" name="center"/>
+  <anchor x="5840.015210948934" y="3704" name="ogonek"/>
+  <anchor x="1650.365145828147" y="5960" name="tonos"/>
+  <anchor x="3697.3297239117596" y="5960" name="top"/>
+  <anchor x="3709.2692076313456" y="6040" name="tophorn"/>
+  <outline>
+    <contour>
+      <point x="4131.498621886631" y="488.0" type="line"/>
+      <point x="4165.442007198361" y="440.0" type="line"/>
+      <point x="4790.102076802774" y="-560.0" type="line"/>
+      <point x="4790.102076802774" y="-560.0"/>
+      <point x="4790.102076802774" y="-560.0"/>
+      <point x="4790.102076802774" y="-560.0" type="curve"/>
+      <point x="5012.015210948934" y="-560.0" type="line"/>
+      <point x="5012.015210948934" y="-560.0"/>
+      <point x="5012.015210948934" y="-560.0"/>
+      <point x="5012.015210948934" y="-560.0" type="curve"/>
+      <point x="4328.2582115638315" y="536.0" type="line"/>
+      <point x="4294.3148262521" y="584.0" type="line"/>
+      <point x="3499.6156726309455" y="1864.0" type="line"/>
+      <point x="3499.6156726309455" y="1864.0"/>
+      <point x="3499.6156726309455" y="1864.0"/>
+      <point x="3499.6156726309455" y="1864.0" type="curve"/>
+      <point x="3277.30189673252" y="1864.0" type="line"/>
+      <point x="3277.30189673252" y="1864.0"/>
+      <point x="3277.30189673252" y="1864.0"/>
+      <point x="3277.30189673252" y="1864.0" type="curve"/>
+    </contour>
+    <component base="O"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>O</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

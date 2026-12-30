@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FEC" format="2">
+  <advance width="7304"/>
+  <unicode hex="1FEC"/>
+  <anchor x="2826.2899589538574" y="5960" name="tonos"/>
+  <anchor x="5154.289958953857" y="5960" name="top"/>
+  <anchor x="2906.2899589538574" y="5960" name="topl"/>
+  <outline>
+    <component base="P" xOffset="1880.0"/>
+    <component base="uni1FFE.tonos" xOffset="-164.0" yOffset="-420.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>P</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>uni1FFE.tonos</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

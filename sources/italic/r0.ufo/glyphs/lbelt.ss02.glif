@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbelt.ss02" format="2">
+  <advance width="2804"/>
+  <unicode hex="E054"/>
+  <anchor x="1684.0" y="0" name="bottom"/>
+  <anchor x="1976.0" y="2980" name="centerr"/>
+  <anchor x="1904.0" y="3072" name="cross"/>
+  <anchor x="3024.0" y="5960" name="raccent"/>
+  <anchor x="2380.0" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="2544.7662807319657" y="2704.0" type="line"/>
+      <point x="2595.276236368977" y="2704.0"/>
+      <point x="2643.0821459513045" y="2744.7223392200017"/>
+      <point x="2651.8661788087866" y="2795.2305281505232" type="curve"/>
+      <point x="2651.8661788087866" y="2795.2305281505232" type="line"/>
+      <point x="2660.754730311569" y="2846.3396992915204"/>
+      <point x="2626.338242071906" y="2888.0"/>
+      <point x="2575.227283202894" y="2888.0" type="curve"/>
+      <point x="1172.0" y="2888.0" type="line"/>
+      <point x="670.7096780948737" y="2888.0"/>
+      <point x="391.0889906629633" y="3198.65908"/>
+      <point x="460.0" y="3616.0" type="curve"/>
+      <point x="528.872913218077" y="4029.1108"/>
+      <point x="876.3200381479272" y="4336.0"/>
+      <point x="1280.0" y="4336.0" type="curve"/>
+      <point x="1707.9090432343173" y="4336.0"/>
+      <point x="1961.3300666455948" y="3983.87224"/>
+      <point x="1884.0" y="3520.0" type="curve"/>
+      <point x="1820.0" y="3152.0" type="line"/>
+      <point x="1940.0" y="3152.0" type="line"/>
+      <point x="2004.0" y="3520.0" type="line"/>
+      <point x="2096.7494468287136" y="4088.365"/>
+      <point x="1824.4933496498988" y="4520.0"/>
+      <point x="1312.0" y="4520.0" type="curve"/>
+      <point x="802.7296645635085" y="4520.0"/>
+      <point x="353.0207086776744" y="4130.00356"/>
+      <point x="268.0000000000001" y="3616.0" type="curve"/>
+      <point x="178.94119520336562" y="3097.7663199999997"/>
+      <point x="535.8542916792923" y="2704.0"/>
+      <point x="1140.0" y="2704.0" type="curve"/>
+    </contour>
+    <component base="l.ss02" xOffset="880.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>l.ss02</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

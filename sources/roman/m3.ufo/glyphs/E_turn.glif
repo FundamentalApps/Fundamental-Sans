@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eturn" format="2">
+  <advance width="4832"/>
+  <unicode hex="018E"/>
+  <anchor x="2262.614719390869" y="5960" name="top"/>
+  <anchor x="2278.614719390869" y="0" name="cedilla"/>
+  <anchor x="254.61471939086914" y="5960.0" name="ogonek"/>
+  <anchor x="4130.614719390869" y="0.0" name="tonos"/>
+  <anchor x="2262.614719390869" y="0" name="bottom"/>
+  <outline>
+    <component base="E" xScale="-1.0" yScale="-1.0" xOffset="4833.509166717529" yOffset="5960.0"/>
+  </outline>
+</glyph>

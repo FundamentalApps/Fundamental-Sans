@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ezhcaron" format="2">
+  <advance width="5760"/>
+  <unicode hex="01EE"/>
+  <anchor x="3912.709436380936" y="8560" name="top"/>
+  <outline>
+    <component base="Ezh"/>
+    <component base="caroncomb" xOffset="1188.709436380936" yOffset="2232.0"/>
+  </outline>
+</glyph>

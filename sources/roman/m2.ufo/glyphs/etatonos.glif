@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etatonos" format="2">
+  <advance width="4744"/>
+  <unicode hex="03AE"/>
+  <anchor x="944.1029586791992" y="0" name="bottom"/>
+  <anchor x="2432.102958679199" y="4472" name="top"/>
+  <outline>
+    <component base="eta"/>
+    <component base="tonos.top" xOffset="1536.1029586791992"/>
+  </outline>
+</glyph>

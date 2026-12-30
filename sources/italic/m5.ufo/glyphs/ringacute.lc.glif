@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringacute.lc" format="2">
+  <advance width="2664"/>
+  <unicode hex="EECE"/>
+  <anchor x="1784.0" y="4984" name="_top"/>
+  <outline>
+    <contour>
+      <point x="2568.0" y="6608.0" type="line"/>
+      <point x="2568.0" y="6608.0"/>
+      <point x="2568.0" y="6608.0"/>
+      <point x="2568.0" y="6608.0" type="curve"/>
+      <point x="3592.0" y="7528.0" type="line"/>
+      <point x="3592.0" y="7528.0"/>
+      <point x="3592.0" y="7528.0"/>
+      <point x="3592.0" y="7528.0" type="curve"/>
+      <point x="2360.0" y="7528.0" type="line"/>
+      <point x="2360.0" y="7528.0"/>
+      <point x="2360.0" y="7528.0"/>
+      <point x="2360.0" y="7528.0" type="curve"/>
+      <point x="1624.0" y="6608.0" type="line"/>
+      <point x="1624.0" y="6608.0"/>
+      <point x="1624.0" y="6608.0"/>
+      <point x="1624.0" y="6608.0" type="curve"/>
+    </contour>
+    <component base="ringcomb.uc" yScale="0.95" xOffset="-656.0" yOffset="-1344.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

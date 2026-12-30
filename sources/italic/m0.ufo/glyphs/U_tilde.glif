@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Utilde" format="2">
+  <advance width="5588"/>
+  <unicode hex="0168"/>
+  <anchor x="2447.426040649414" y="0" name="bottom"/>
+  <anchor x="4927.426040649414" y="2016" name="ogonek"/>
+  <anchor x="2695.426040649414" y="0" name="right"/>
+  <anchor x="5387.426040649414" y="5960" name="rtophorn"/>
+  <anchor x="3687.426040649414" y="7480" name="top"/>
+  <outline>
+    <component base="U"/>
+    <component base="tildecomb" xOffset="1051.426040649414" yOffset="1488.0"/>
+  </outline>
+</glyph>

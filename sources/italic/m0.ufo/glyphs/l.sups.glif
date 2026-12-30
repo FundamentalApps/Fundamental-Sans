@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l.sups" format="2">
+  <advance width="1172"/>
+  <unicode hex="02E1"/>
+  <anchor x="820.5462213021567" y="3664" name="bottom"/>
+  <anchor x="912.5462213021567" y="3664" name="bottomr"/>
+  <anchor x="1164.5462213021567" y="5200" name="centerr"/>
+  <anchor x="1080.5462213021567" y="5248" name="cross"/>
+  <anchor x="1788.5462213021567" y="6732" name="raccent"/>
+  <anchor x="1328.5462213021567" y="6732" name="top"/>
+  <outline>
+    <contour>
+      <point x="1232.5462213021567" y="6732.0" type="line"/>
+      <point x="1232.5462213021567" y="6732.0"/>
+      <point x="1232.5462213021567" y="6732.0"/>
+      <point x="1232.5462213021567" y="6732.0" type="curve"/>
+      <point x="724.5462213021567" y="3664.0" type="line"/>
+      <point x="724.5462213021567" y="3664.0"/>
+      <point x="724.5462213021567" y="3664.0"/>
+      <point x="724.5462213021567" y="3664.0" type="curve"/>
+      <point x="912.5462213021567" y="3664.0" type="line"/>
+      <point x="912.5462213021567" y="3664.0"/>
+      <point x="912.5462213021567" y="3664.0"/>
+      <point x="912.5462213021567" y="3664.0" type="curve"/>
+      <point x="1420.5462213021567" y="6732.0" type="line"/>
+      <point x="1420.5462213021567" y="6732.0"/>
+      <point x="1420.5462213021567" y="6732.0"/>
+      <point x="1420.5462213021567" y="6732.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexhookcomb.cn" format="2">
+  <advance width="2820"/>
+  <anchor x="2032.0" y="5860" name="top"/>
+  <anchor x="1760.0" y="4224" name="_top"/>
+  <outline>
+    <component base="circumflexcomb" xOffset="-32.0" yOffset="-200.0"/>
+    <component base="hookabove_compact" xOffset="1352.0" yOffset="996.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>circumflexcomb</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>hookabove_compact</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

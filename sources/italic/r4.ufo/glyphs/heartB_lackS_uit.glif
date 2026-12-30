@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="heartBlackSuit" format="2">
+  <advance width="8376"/>
+  <unicode hex="2665"/>
+  <outline>
+    <contour>
+      <point x="7288.0" y="2896.0" type="line"/>
+      <point x="8124.0" y="3620.0"/>
+      <point x="8308.0" y="4796.0"/>
+      <point x="7712.0" y="5496.0" type="curve"/>
+      <point x="7108.0" y="6212.0"/>
+      <point x="5968.0" y="6204.0"/>
+      <point x="5120.0" y="5496.0" type="curve"/>
+      <point x="4664.0" y="5112.0" type="line"/>
+      <point x="4328.0" y="5496.0" type="line"/>
+      <point x="3724.0" y="6204.0"/>
+      <point x="2584.0" y="6212.0"/>
+      <point x="1736.0" y="5496.0" type="curve"/>
+      <point x="908.0" y="4796.0"/>
+      <point x="708.0" y="3620.0"/>
+      <point x="1304.0" y="2896.0" type="curve"/>
+      <point x="3332.399515233127" y="472.28939713357966" type="line"/>
+      <point x="3595.0661795899196" y="158.43210489894614"/>
+      <point x="4104.65551261707" y="159.0555441811128"/>
+      <point x="4470.597915811236" y="473.68188623770664" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

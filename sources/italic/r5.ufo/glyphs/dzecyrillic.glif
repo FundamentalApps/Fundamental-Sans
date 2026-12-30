@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzecyrillic" format="2">
+  <advance width="4520"/>
+  <unicode hex="0455"/>
+  <anchor x="1941.420479774475" y="0" name="bottom"/>
+  <anchor x="1929.420479774475" y="0" name="cedilla"/>
+  <anchor x="9.420479774475098" y="1380" name="rthook"/>
+  <anchor x="2637.420479774475" y="4224" name="top"/>
+  <outline>
+    <component base="s"/>
+  </outline>
+</glyph>

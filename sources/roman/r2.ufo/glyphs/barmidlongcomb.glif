@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="barmidlongcomb" format="2">
+  <unicode hex="EED5"/>
+  <outline>
+    <contour>
+      <point x="-4516.0" y="2484.0" type="line"/>
+      <point x="-4694.940258945177" y="2484.0"/>
+      <point x="-4840.0" y="2338.940258945177"/>
+      <point x="-4840.0" y="2160.0" type="curve"/>
+      <point x="-4840.0" y="2160.0" type="line"/>
+      <point x="-4840.0" y="1981.059741054823"/>
+      <point x="-4694.940258945177" y="1836.0"/>
+      <point x="-4516.0" y="1836.0" type="curve"/>
+      <point x="-176.0" y="1836.0" type="line"/>
+      <point x="2.9402589451771064" y="1836.0"/>
+      <point x="148.0" y="1981.059741054823"/>
+      <point x="148.0" y="2160.0" type="curve"/>
+      <point x="148.0" y="2160.0" type="line"/>
+      <point x="148.0" y="2338.940258945177"/>
+      <point x="2.9402589451771064" y="2484.0"/>
+      <point x="-176.0" y="2484.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

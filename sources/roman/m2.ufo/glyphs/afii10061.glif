@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10061" format="2">
+  <advance width="5352"/>
+  <unicode hex="040C"/>
+  <anchor x="4951.17485833168" y="0" name="cyrtic"/>
+  <anchor x="2651.1748583316803" y="7720" name="top"/>
+  <outline>
+    <component base="Kacyr"/>
+    <component base="acutecomb" xOffset="1663.1748583316803" yOffset="1488"/>
+  </outline>
+</glyph>

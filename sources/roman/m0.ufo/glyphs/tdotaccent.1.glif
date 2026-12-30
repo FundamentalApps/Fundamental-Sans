@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tdotaccent.1" format="2">
+  <advance width="2064"/>
+  <unicode hex="EE21"/>
+  <anchor x="1336.0" y="0" name="bottom"/>
+  <anchor x="1336.0" y="0" name="cedilla"/>
+  <anchor x="1904.0" y="16" name="lfthook"/>
+  <anchor x="884.0" y="6932" name="top"/>
+  <anchor x="1544.0" y="6248" name="raccent"/>
+  <outline>
+    <component base="t.1"/>
+    <component base="dotaccentcomb" xOffset="140.0" yOffset="1064"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>t.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

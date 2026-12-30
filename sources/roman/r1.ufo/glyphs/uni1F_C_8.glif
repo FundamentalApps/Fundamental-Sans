@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FC8" format="2">
+  <advance width="5488"/>
+  <unicode hex="1FC8"/>
+  <anchor x="3408.0652618408203" y="0" name="bottom"/>
+  <anchor x="3396.0652618408203" y="0" name="cedilla"/>
+  <anchor x="5212.06526184082" y="0" name="ogonek"/>
+  <anchor x="1604.0652618408203" y="5960" name="tonos"/>
+  <anchor x="3408.0652618408203" y="5960" name="top"/>
+  <outline>
+    <component base="E" xOffset="800"/>
+    <component base="uni1FEF.tonos" xOffset="144"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>uni1FEF.tonos</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

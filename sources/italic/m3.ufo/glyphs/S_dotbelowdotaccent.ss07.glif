@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sdotbelowdotaccent.ss07" format="2">
+  <advance width="5176"/>
+  <unicode hex="E20F"/>
+  <anchor x="2208.9325733184814" y="0" name="bottom"/>
+  <anchor x="2208.9325733184814" y="0" name="cedilla"/>
+  <anchor x="3448.9325733184814" y="7696" name="top"/>
+  <outline>
+    <component base="S"/>
+    <component base="dotbelow.ss07" xOffset="1708.9325733184814"/>
+    <component base="dotaccentcomb.ss07" xOffset="1964.9325733184814" yOffset="1736.0"/>
+  </outline>
+</glyph>

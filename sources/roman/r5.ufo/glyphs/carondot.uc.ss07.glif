@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="carondot.uc.ss07" format="2">
+  <advance width="3888"/>
+  <unicode hex="E2CC"/>
+  <anchor x="1944.0" y="5960" name="_top"/>
+  <outline>
+    <component base="carondot.lc.ss07" yOffset="1736"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

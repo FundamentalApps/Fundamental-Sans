@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="xdieresis.ss07" format="2">
+  <advance width="4764"/>
+  <unicode hex="E26E"/>
+  <anchor x="2345.025436401367" y="0.0" name="bottom"/>
+  <anchor x="4489.025436401367" y="0.0" name="cyrtic"/>
+  <anchor x="3817.025436401367" y="0.0" name="right"/>
+  <anchor x="2345.025436401367" y="6340.0" name="top"/>
+  <outline>
+    <component base="x"/>
+    <component base="dieresiscomb.ss07" xOffset="-314.9745635986328"/>
+  </outline>
+</glyph>

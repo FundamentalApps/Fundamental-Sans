@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kdotbelow.ss07" format="2">
+  <advance width="3328"/>
+  <unicode hex="E246"/>
+  <anchor x="1961.3107299804688" y="0" name="bottom"/>
+  <anchor x="693.3107299804688" y="5960" name="top"/>
+  <outline>
+    <component base="k"/>
+    <component base="dotbelow.ss07" xOffset="1469.3107299804688"/>
+  </outline>
+</glyph>

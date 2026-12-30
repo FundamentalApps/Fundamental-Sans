@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonebarlowmod.cn" format="2">
+  <advance width="2980"/>
+  <unicode hex="02E8"/>
+  <outline>
+    <contour>
+      <point x="2188.0" y="5832.0" type="line"/>
+      <point x="2188.0" y="5832.0"/>
+      <point x="2188.0" y="5832.0"/>
+      <point x="2188.0" y="5832.0" type="curve"/>
+      <point x="1220.0" y="0.0" type="line"/>
+      <point x="1220.0" y="0.0"/>
+      <point x="1220.0" y="0.0"/>
+      <point x="1220.0" y="0.0" type="curve"/>
+      <point x="2056.0" y="0.0" type="line"/>
+      <point x="2056.0" y="0.0"/>
+      <point x="2056.0" y="0.0"/>
+      <point x="2056.0" y="0.0" type="curve"/>
+      <point x="3020.0" y="5832.0" type="line"/>
+      <point x="3020.0" y="5832.0"/>
+      <point x="3020.0" y="5832.0"/>
+      <point x="3020.0" y="5832.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="484.0" y="1796.0" type="line"/>
+      <point x="484.0" y="1796.0"/>
+      <point x="484.0" y="1796.0"/>
+      <point x="484.0" y="1796.0" type="curve"/>
+      <point x="360.0" y="1132.0" type="line"/>
+      <point x="360.0" y="1132.0"/>
+      <point x="360.0" y="1132.0"/>
+      <point x="360.0" y="1132.0" type="curve"/>
+      <point x="2044.0" y="1132.0" type="line"/>
+      <point x="2168.0" y="1796.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

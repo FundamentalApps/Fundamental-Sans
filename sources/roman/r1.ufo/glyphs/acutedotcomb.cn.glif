@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutedotcomb.cn" format="2">
+  <advance width="1480"/>
+  <anchor x="484" y="5512" name="_top"/>
+  <outline>
+    <contour>
+      <point x="493.5148590110065" y="6546.791112747097" type="line"/>
+      <point x="518.9398888256761" y="6546.791112747097"/>
+      <point x="542.726087563699" y="6559.341375361968"/>
+      <point x="557.0776603002932" y="6580.328621514407" type="curve"/>
+      <point x="1259.0643548532778" y="7606.889809247805" type="line"/>
+      <point x="1302.6722180744614" y="7670.660447936847"/>
+      <point x="1257.0068448768754" y="7757.208887252903"/>
+      <point x="1179.7518120730128" y="7757.208887252903" type="curve"/>
+      <point x="1179.7518120730128" y="7757.208887252903" type="line"/>
+      <point x="1146.9819636662571" y="7757.208887252903"/>
+      <point x="1116.4717415707785" y="7740.507550041677"/>
+      <point x="1098.8127938705459" y="7712.902758234417" type="curve"/>
+      <point x="428.64856485111795" y="6665.289710571862" type="line"/>
+      <point x="395.86061025229867" y="6614.034976946122"/>
+      <point x="432.66999328003556" y="6546.791112747097"/>
+      <point x="493.5148590110065" y="6546.791112747097" type="curve"/>
+    </contour>
+    <contour>
+      <point x="160" y="7720" type="curve" smooth="yes"/>
+      <point x="160" y="7620"/>
+      <point x="244" y="7536"/>
+      <point x="344" y="7536" type="curve" smooth="yes"/>
+      <point x="448" y="7536"/>
+      <point x="536" y="7620"/>
+      <point x="536" y="7720" type="curve" smooth="yes"/>
+      <point x="536" y="7824"/>
+      <point x="448" y="7912"/>
+      <point x="344" y="7912" type="curve" smooth="yes"/>
+      <point x="244" y="7912"/>
+      <point x="160" y="7824"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fiveroman" format="2">
+  <advance width="4208"/>
+  <unicode hex="2174"/>
+  <anchor x="1730.0989875793457" y="0" name="bottom"/>
+  <anchor x="2430.0989875793457" y="4224" name="top"/>
+  <outline>
+    <component base="v" xOffset="-48.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>v</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

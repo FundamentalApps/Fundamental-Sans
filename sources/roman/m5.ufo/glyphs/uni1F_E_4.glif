@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FE4" format="2">
+  <advance width="5212"/>
+  <unicode hex="1FE4"/>
+  <anchor x="1270.0301055908203" y="-744" name="cross"/>
+  <anchor x="2682.4305525181944" y="4224" name="top"/>
+  <outline>
+    <component base="rho"/>
+    <component base="koronis" xOffset="1825.2050776578594"/>
+  </outline>
+</glyph>

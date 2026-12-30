@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Fturn" format="2">
+  <advance width="4524"/>
+  <unicode hex="2132"/>
+  <anchor x="3511.022476196289" y="5960" name="top"/>
+  <anchor x="3527.022476196289" y="4576.0" name="cross"/>
+  <anchor x="3907.022476196289" y="5960.0" name="lfthook"/>
+  <anchor x="2087.022476196289" y="0" name="bottom"/>
+  <outline>
+    <component base="F" xScale="-1.0" yScale="-1.0" xOffset="4523.5598220825195" yOffset="5960.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+    </dict>
+  </lib>
+</glyph>

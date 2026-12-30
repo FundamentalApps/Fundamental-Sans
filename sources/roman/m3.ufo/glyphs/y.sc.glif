@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="y.sc" format="2">
+  <advance width="4400"/>
+  <unicode hex="028F"/>
+  <outline>
+    <contour>
+      <point x="2527.267114639282" y="0.0" type="line"/>
+      <point x="2527.267114639282" y="0.0"/>
+      <point x="2527.267114639282" y="0.0"/>
+      <point x="2527.267114639282" y="0.0" type="curve"/>
+      <point x="2527.267114639282" y="2072.0" type="line"/>
+      <point x="1847.2671146392822" y="2072.0" type="line"/>
+      <point x="1847.2671146392822" y="0.0" type="line"/>
+      <point x="1847.2671146392822" y="0.0"/>
+      <point x="1847.2671146392822" y="0.0"/>
+      <point x="1847.2671146392822" y="0.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2319.267114639282" y="1480.0" type="line"/>
+      <point x="2411.267114639282" y="1780.0" type="line"/>
+      <point x="919.2671146392822" y="4224.0" type="line"/>
+      <point x="919.2671146392822" y="4224.0"/>
+      <point x="919.2671146392822" y="4224.0"/>
+      <point x="919.2671146392822" y="4224.0" type="curve"/>
+      <point x="111.26711463928223" y="4224.0" type="line"/>
+      <point x="111.26711463928223" y="4224.0"/>
+      <point x="111.26711463928223" y="4224.0"/>
+      <point x="111.26711463928223" y="4224.0" type="curve"/>
+      <point x="1847.2671146392822" y="1480.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="2527.267114639282" y="1480.0" type="line"/>
+      <point x="4295.267114639282" y="4224.0" type="line"/>
+      <point x="4295.267114639282" y="4224.0"/>
+      <point x="4295.267114639282" y="4224.0"/>
+      <point x="4295.267114639282" y="4224.0" type="curve"/>
+      <point x="3487.267114639282" y="4224.0" type="line"/>
+      <point x="3487.267114639282" y="4224.0"/>
+      <point x="3487.267114639282" y="4224.0"/>
+      <point x="3487.267114639282" y="4224.0" type="curve"/>
+      <point x="1971.2671146392822" y="1780.0" type="line"/>
+      <point x="2087.267114639282" y="1480.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="L.squared" format="2">
+  <advance width="11312"/>
+  <unicode hex="1F13B"/>
+  <anchor x="5716.0" y="0" name="bottom"/>
+  <anchor x="4756.0" y="2980" name="cross"/>
+  <anchor x="5740.0" y="3488" name="dot"/>
+  <anchor x="6132.0" y="5960" name="raccent"/>
+  <anchor x="4492.0" y="5960" name="top"/>
+  <outline>
+    <component base="whiteLargeSquare"/>
+    <component base="L" xOffset="3276.4759559631348"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>whiteLargeSquare</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>L</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

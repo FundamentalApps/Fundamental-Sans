@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Odotbelow.ss07" format="2">
+  <advance width="6632"/>
+  <unicode hex="E205"/>
+  <anchor x="3322.16569644928" y="0" name="bottom"/>
+  <anchor x="3322.16569644928" y="2980" name="center"/>
+  <anchor x="6348.48569644928" y="2976" name="ogonek"/>
+  <anchor x="847.8456964492798" y="5960" name="tonos"/>
+  <anchor x="3322.16569644928" y="5960" name="top"/>
+  <anchor x="3322.16569644928" y="6040" name="tophorn"/>
+  <outline>
+    <component base="O"/>
+    <component base="dotbelow.ss07" xOffset="1982.16569644928"/>
+  </outline>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aringacute" format="2">
+  <advance width="4400"/>
+  <unicode hex="01FB"/>
+  <anchor x="2076.059036254883" y="0" name="bottom"/>
+  <anchor x="3816.059036254883" y="0" name="ogonek"/>
+  <anchor x="2080.059036254883" y="4472" name="top"/>
+  <outline>
+    <component base="a"/>
+    <component base="ringacute.lc" xOffset="860.0590362548828"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>ringacute.lc</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

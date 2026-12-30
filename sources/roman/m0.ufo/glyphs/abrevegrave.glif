@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abrevegrave" format="2">
+  <advance width="4068"/>
+  <unicode hex="1EB1"/>
+  <anchor x="1946.4909210205078" y="0" name="bottom"/>
+  <anchor x="3338.490921020508" y="0" name="ogonek"/>
+  <anchor x="1930.4909210205078" y="7560" name="top"/>
+  <outline>
+    <component base="a"/>
+    <component base="brevegravecomb.cn" xOffset="522.4909210205078"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>brevegravecomb.cn</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

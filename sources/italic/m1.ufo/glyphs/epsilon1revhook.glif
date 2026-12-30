@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilon1revhook" format="2">
+  <advance width="4716"/>
+  <unicode hex="025D"/>
+  <anchor x="2258.811377581953" y="4224" name="top"/>
+  <outline>
+    <contour>
+      <point x="4610.811377581953" y="2048.0"/>
+      <point x="4610.811377581953" y="2048.0"/>
+      <point x="4610.811377581953" y="2048.0" type="curve"/>
+      <point x="4586.811377581953" y="2224.0" type="line"/>
+      <point x="4586.811377581953" y="2224.0"/>
+      <point x="4586.811377581953" y="2224.0"/>
+      <point x="4586.811377581953" y="2224.0" type="curve"/>
+      <point x="4586.811377581953" y="2224.0"/>
+      <point x="4558.075377581953" y="2215.616"/>
+      <point x="4529.563377581952" y="2209.088" type="curve"/>
+      <point x="4510.555377581952" y="2204.736"/>
+      <point x="4491.579377581953" y="2200.9919999999997"/>
+      <point x="4472.507377581953" y="2197.8239999999996" type="curve"/>
+      <point x="4453.435377581953" y="2194.656"/>
+      <point x="4434.267377581953" y="2192.064"/>
+      <point x="4414.875377581953" y="2190.016" type="curve"/>
+      <point x="4395.4833775819525" y="2187.968"/>
+      <point x="4375.867377581953" y="2186.464"/>
+      <point x="4355.899377581953" y="2185.472" type="curve"/>
+      <point x="4335.931377581953" y="2184.48"/>
+      <point x="4315.611377581953" y="2184.0"/>
+      <point x="4294.811377581953" y="2184.0" type="curve"/>
+      <point x="4224.411377581952" y="2184.0"/>
+      <point x="4163.611377581952" y="2195.84"/>
+      <point x="4111.707377581953" y="2220.768" type="curve"/>
+      <point x="4059.8033775819526" y="2245.696"/>
+      <point x="4016.795377581953" y="2283.712"/>
+      <point x="3981.979377581953" y="2336.064" type="curve"/>
+      <point x="3947.163377581953" y="2388.416"/>
+      <point x="3920.539377581953" y="2455.104"/>
+      <point x="3901.403377581953" y="2537.376" type="curve"/>
+      <point x="3882.267377581953" y="2619.648"/>
+      <point x="3870.619377581953" y="2717.504"/>
+      <point x="3865.755377581953" y="2832.192" type="curve"/>
+      <point x="3860.891377581953" y="2946.88"/>
+      <point x="3862.811377581953" y="3078.4"/>
+      <point x="3870.811377581953" y="3228.0" type="curve"/>
+      <point x="3870.811377581953" y="3228.0"/>
+      <point x="3870.811377581953" y="3228.0"/>
+      <point x="3870.811377581953" y="3228.0" type="curve"/>
+      <point x="3090.811377581953" y="2624.0" type="line"/>
+      <point x="3138.811377581953" y="2460.0" type="line"/>
+      <point x="3138.811377581953" y="2460.0"/>
+      <point x="3138.811377581953" y="2460.0"/>
+      <point x="3138.811377581953" y="2460.0" type="curve"/>
+      <point x="3686.811377581953" y="2880.0" type="line"/>
+      <point x="3678.811377581953" y="2288.0"/>
+      <point x="3858.811377581953" y="2000.0"/>
+      <point x="4294.811377581953" y="2000.0" type="curve"/>
+      <point x="4336.811377581953" y="2000.0"/>
+      <point x="4388.811377581953" y="2004.0"/>
+      <point x="4443.811377581953" y="2012.0" type="curve"/>
+      <point x="4526.311377581954" y="2024.0"/>
+      <point x="4610.811377581953" y="2048.0"/>
+      <point x="4610.811377581953" y="2048.0" type="curve"/>
+    </contour>
+    <component base="epsilon1rev"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>epsilon1rev</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

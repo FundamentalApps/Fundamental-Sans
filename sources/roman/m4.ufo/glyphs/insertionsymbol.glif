@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="insertionsymbol" format="2">
+  <advance width="6592"/>
+  <unicode hex="2380"/>
+  <anchor x="3355.624822637759" y="2800" name="bottom"/>
+  <anchor x="4751.624822637759" y="2800" name="ogonek"/>
+  <anchor x="3415.624822637759" y="5416" name="top"/>
+  <outline>
+    <contour>
+      <point x="6147.624822637758" y="2760.0" type="line"/>
+      <point x="6147.624822637758" y="2760.0"/>
+      <point x="6147.624822637758" y="2760.0"/>
+      <point x="6147.624822637758" y="2760.0" type="curve"/>
+      <point x="5635.624822637758" y="3256.0" type="line"/>
+      <point x="5635.624822637758" y="3256.0"/>
+      <point x="5635.624822637758" y="3256.0"/>
+      <point x="5635.624822637758" y="3256.0" type="curve"/>
+      <point x="3291.624822637759" y="912.0" type="line"/>
+      <point x="947.6248226377587" y="3256.0" type="line"/>
+      <point x="947.6248226377587" y="3256.0"/>
+      <point x="947.6248226377587" y="3256.0"/>
+      <point x="947.6248226377587" y="3256.0" type="curve"/>
+      <point x="443.6248226377588" y="2760.0" type="line"/>
+      <point x="443.6248226377588" y="2760.0"/>
+      <point x="443.6248226377588" y="2760.0"/>
+      <point x="443.6248226377588" y="2760.0" type="curve"/>
+      <point x="3291.624822637759" y="-96.0" type="line"/>
+      <point x="3291.624822637759" y="-96.0"/>
+      <point x="3291.624822637759" y="-96.0"/>
+      <point x="3291.624822637759" y="-96.0" type="curve"/>
+    </contour>
+    <component base="a.sups" xOffset="1536" yOffset="-744"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.sups</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

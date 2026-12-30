@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="H.circled" format="2">
+  <advance width="11388"/>
+  <unicode hex="24BD"/>
+  <anchor x="5324.0" y="0" name="bottom"/>
+  <anchor x="3448.0" y="0" name="cedilla"/>
+  <anchor x="8012.0" y="0" name="cyrtic"/>
+  <anchor x="6396.0" y="0" name="lfthook"/>
+  <anchor x="8012.0" y="0" name="right"/>
+  <anchor x="3624.0" y="5960" name="tonos"/>
+  <anchor x="6312.0" y="5960" name="top"/>
+  <outline>
+    <component base="largeCircle"/>
+    <component base="H" xScale="0.95033" yScale="0.95033" xOffset="2757.57624" yOffset="148.02932"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>H</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

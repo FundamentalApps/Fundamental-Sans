@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rupee" format="2">
+  <advance width="9640"/>
+  <unicode hex="20A8"/>
+  <anchor x="7405.033186912537" y="0" name="bottom"/>
+  <anchor x="7405.033186912537" y="4224" name="top"/>
+  <anchor x="7393.033186912537" y="0" name="cedilla"/>
+  <anchor x="5275.396457672119" y="1380" name="rthook"/>
+  <outline>
+    <component base="R"/>
+    <component base="s" xOffset="5126.915402412415"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>R</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>s</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

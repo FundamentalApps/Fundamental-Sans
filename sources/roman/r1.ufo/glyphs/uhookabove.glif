@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhookabove" format="2">
+  <advance width="4340"/>
+  <unicode hex="1EE7"/>
+  <anchor x="2138.625951766968" y="0" name="bottom"/>
+  <anchor x="3738.625951766968" y="0" name="ogonek"/>
+  <anchor x="3554.625951766968" y="4224" name="rtophorn"/>
+  <anchor x="2138.625951766968" y="4224" name="top"/>
+  <outline>
+    <component base="u"/>
+    <component base="hookabovecomb" xOffset="1242.6259517669678"/>
+  </outline>
+</glyph>

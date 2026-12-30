@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hdotaccent.ss07" format="2">
+  <advance width="4756"/>
+  <unicode hex="E23D"/>
+  <anchor x="1988.6159324645996" y="0" name="bottom"/>
+  <anchor x="568.6159324645996" y="0" name="cedilla"/>
+  <anchor x="1760.6159324645996" y="5216" name="cross"/>
+  <anchor x="3056.6159324645996" y="0" name="lfthook"/>
+  <anchor x="1796.6159324645996" y="7448" name="top"/>
+  <outline>
+    <component base="h"/>
+    <component base="dotaccentcomb.ss07" xOffset="184.6159324645996" yOffset="1488.0"/>
+  </outline>
+</glyph>

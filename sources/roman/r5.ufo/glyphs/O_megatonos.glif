@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omegatonos" format="2">
+  <advance width="7396"/>
+  <unicode hex="038F"/>
+  <anchor x="4280.52781459817" y="0" name="bottom"/>
+  <anchor x="1912.5278145981702" y="5960" name="tonos"/>
+  <anchor x="4284.52781459817" y="5960" name="top"/>
+  <outline>
+    <component base="Omega" xOffset="1184"/>
+    <component base="tonos" xOffset="-811.47218540183" yOffset="-68"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Omega</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

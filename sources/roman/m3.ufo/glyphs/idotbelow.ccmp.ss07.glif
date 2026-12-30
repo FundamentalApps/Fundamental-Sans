@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotbelow.ccmp.ss07" format="2">
+  <advance width="1688"/>
+  <unicode hex="E27B"/>
+  <anchor x="844.0" y="0" name="bottom"/>
+  <anchor x="848.0" y="2376" name="cross"/>
+  <anchor x="1184.0" y="0" name="ogonek"/>
+  <anchor x="844.0" y="4224" name="top"/>
+  <outline>
+    <component base="idotless" xOffset="-51.260799407958984"/>
+    <component base="dotbelow.ss07" xOffset="-4"/>
+  </outline>
+</glyph>

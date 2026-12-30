@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plus.squared" format="2">
+  <advance width="11312"/>
+  <unicode hex="E155"/>
+  <outline>
+    <contour>
+      <point x="5980.0" y="296.0" type="line"/>
+      <point x="5980.0" y="296.0"/>
+      <point x="5980.0" y="296.0"/>
+      <point x="5980.0" y="296.0" type="curve"/>
+      <point x="5980.0" y="5672.0" type="line"/>
+      <point x="5980.0" y="5672.0"/>
+      <point x="5980.0" y="5672.0"/>
+      <point x="5980.0" y="5672.0" type="curve"/>
+      <point x="5332.0" y="5672.0" type="line"/>
+      <point x="5332.0" y="5672.0"/>
+      <point x="5332.0" y="5672.0"/>
+      <point x="5332.0" y="5672.0" type="curve"/>
+      <point x="5332.0" y="296.0" type="line"/>
+      <point x="5332.0" y="296.0"/>
+      <point x="5332.0" y="296.0"/>
+      <point x="5332.0" y="296.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="8344.0" y="2672.0" type="line"/>
+      <point x="8344.0" y="2672.0"/>
+      <point x="8344.0" y="2672.0"/>
+      <point x="8344.0" y="2672.0" type="curve"/>
+      <point x="8344.0" y="3296.0" type="line"/>
+      <point x="8344.0" y="3296.0"/>
+      <point x="8344.0" y="3296.0"/>
+      <point x="8344.0" y="3296.0" type="curve"/>
+      <point x="2968.0" y="3296.0" type="line"/>
+      <point x="2968.0" y="3296.0"/>
+      <point x="2968.0" y="3296.0"/>
+      <point x="2968.0" y="3296.0" type="curve"/>
+      <point x="2968.0" y="2672.0" type="line"/>
+      <point x="2968.0" y="2672.0"/>
+      <point x="2968.0" y="2672.0"/>
+      <point x="2968.0" y="2672.0" type="curve"/>
+    </contour>
+    <component base="whiteLargeSquare"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>whiteLargeSquare</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CPP</string>
+    </dict>
+  </lib>
+</glyph>

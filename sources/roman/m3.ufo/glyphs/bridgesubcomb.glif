@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bridgesubcomb" format="2">
+  <unicode hex="EEAF"/>
+  <anchor x="-2568" y="0" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="-3328.0" y="-1864.0" type="line"/>
+      <point x="-3328.0" y="-1864.0"/>
+      <point x="-3328.0" y="-1864.0"/>
+      <point x="-3328.0" y="-1864.0" type="curve"/>
+      <point x="-3328.0" y="-440.0" type="line"/>
+      <point x="-3936.0" y="-440.0" type="line"/>
+      <point x="-3936.0" y="-440.0"/>
+      <point x="-3936.0" y="-440.0"/>
+      <point x="-3936.0" y="-440.0" type="curve"/>
+      <point x="-3936.0" y="-1864.0" type="line"/>
+      <point x="-3936.0" y="-1864.0"/>
+      <point x="-3936.0" y="-1864.0"/>
+      <point x="-3936.0" y="-1864.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-3408" y="-928" type="line"/>
+      <point x="-1760" y="-928" type="line"/>
+      <point x="-1760" y="-440" type="line"/>
+      <point x="-3408" y="-440" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1208.0" y="-1864.0" type="line"/>
+      <point x="-1208.0" y="-1864.0"/>
+      <point x="-1208.0" y="-1864.0"/>
+      <point x="-1208.0" y="-1864.0" type="curve"/>
+      <point x="-1208.0" y="-440.0" type="line"/>
+      <point x="-1208.0" y="-440.0"/>
+      <point x="-1208.0" y="-440.0"/>
+      <point x="-1208.0" y="-440.0" type="curve"/>
+      <point x="-1816.0" y="-440.0" type="line"/>
+      <point x="-1816.0" y="-1864.0" type="line"/>
+      <point x="-1816.0" y="-1864.0"/>
+      <point x="-1816.0" y="-1864.0"/>
+      <point x="-1816.0" y="-1864.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

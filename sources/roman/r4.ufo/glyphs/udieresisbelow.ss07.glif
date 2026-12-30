@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresisbelow.ss07" format="2">
+  <advance width="5272"/>
+  <unicode hex="E263"/>
+  <anchor x="2684.153175354004" y="0" name="bottom"/>
+  <anchor x="4872.153175354004" y="0" name="ogonek"/>
+  <anchor x="3264.153175354004" y="4472" name="rtophorn"/>
+  <anchor x="2624.153175354004" y="4472" name="top"/>
+  <outline>
+    <component base="u"/>
+    <component base="dotdblsubcomb.ss07" xOffset="24.153175354003906"/>
+  </outline>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idotaccent" format="2">
+  <advance width="1996"/>
+  <unicode hex="0130"/>
+  <anchor x="617.8017425537109" y="0" name="bottom"/>
+  <anchor x="1125.801742553711" y="3076" name="cross"/>
+  <anchor x="997.8017425537109" y="0" name="ogonek"/>
+  <anchor x="1061.801742553711" y="0" name="right"/>
+  <anchor x="1225.801742553711" y="5960" name="tonos"/>
+  <anchor x="1885.801742553711" y="7644" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="dotaccentcomb" xOffset="245.80174255371094" yOffset="1488.0"/>
+  </outline>
+</glyph>

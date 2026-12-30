@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="austral" format="2">
+  <advance width="5224"/>
+  <unicode hex="20B3"/>
+  <anchor x="2241.505129337311" y="0" name="bottom"/>
+  <anchor x="3229.505129337311" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="5009.505129337311" y="3168.0" type="line"/>
+      <point x="5009.505129337311" y="3168.0"/>
+      <point x="5009.505129337311" y="3168.0"/>
+      <point x="5009.505129337311" y="3168.0" type="curve"/>
+      <point x="5041.505129337311" y="3352.0" type="line"/>
+      <point x="5041.505129337311" y="3352.0"/>
+      <point x="5041.505129337311" y="3352.0"/>
+      <point x="5041.505129337311" y="3352.0" type="curve"/>
+      <point x="553.5051293373108" y="3352.0" type="line"/>
+      <point x="553.5051293373108" y="3352.0"/>
+      <point x="553.5051293373108" y="3352.0"/>
+      <point x="553.5051293373108" y="3352.0" type="curve"/>
+      <point x="521.5051293373108" y="3168.0" type="line"/>
+      <point x="521.5051293373108" y="3168.0"/>
+      <point x="521.5051293373108" y="3168.0"/>
+      <point x="521.5051293373108" y="3168.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="4777.505129337311" y="1768.0" type="line"/>
+      <point x="4777.505129337311" y="1768.0"/>
+      <point x="4777.505129337311" y="1768.0"/>
+      <point x="4777.505129337311" y="1768.0" type="curve"/>
+      <point x="4809.505129337311" y="1952.0" type="line"/>
+      <point x="4809.505129337311" y="1952.0"/>
+      <point x="4809.505129337311" y="1952.0"/>
+      <point x="4809.505129337311" y="1952.0" type="curve"/>
+      <point x="321.5051293373108" y="1952.0" type="line"/>
+      <point x="321.5051293373108" y="1952.0"/>
+      <point x="321.5051293373108" y="1952.0"/>
+      <point x="321.5051293373108" y="1952.0" type="curve"/>
+      <point x="289.5051293373108" y="1768.0" type="line"/>
+      <point x="289.5051293373108" y="1768.0"/>
+      <point x="289.5051293373108" y="1768.0"/>
+      <point x="289.5051293373108" y="1768.0" type="curve"/>
+    </contour>
+    <component base="Lambda"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Lambda</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

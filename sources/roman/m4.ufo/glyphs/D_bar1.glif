@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dbar1" format="2">
+  <advance width="6444"/>
+  <unicode hex="0189"/>
+  <anchor x="3215.5240440368652" y="0" name="bottom"/>
+  <anchor x="1959.5240440368652" y="2980" name="cross"/>
+  <anchor x="2895.5240440368652" y="5960" name="top"/>
+  <anchor x="903.5240440368652" y="5960" name="topl"/>
+  <outline>
+    <component base="D" xOffset="480"/>
+    <component base="crossbar_short.uc" xOffset="-80.47595596313477"/>
+  </outline>
+</glyph>

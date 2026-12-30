@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gmacron" format="2">
+  <advance width="4720"/>
+  <unicode hex="1E21"/>
+  <anchor x="2209.5035784690162" y="-1744" name="bottom"/>
+  <anchor x="3893.686851196289" y="2232" name="cross"/>
+  <anchor x="2350.8323057417438" y="5772" name="top"/>
+  <anchor x="3989.686851196289" y="4472" name="topr"/>
+  <outline>
+    <component base="g"/>
+    <component base="macroncomb" xOffset="750.8323057417438"/>
+  </outline>
+</glyph>

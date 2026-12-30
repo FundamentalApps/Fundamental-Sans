@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gheupturncyrillic" format="2">
+  <advance width="3280"/>
+  <unicode hex="0491"/>
+  <anchor x="1280.1029586791992" y="2232" name="cross"/>
+  <anchor x="1304.1029586791992" y="0" name="cyrtic"/>
+  <anchor x="1956.1029586791992" y="4472" name="top"/>
+  <outline>
+    <contour>
+      <point x="3360.102958679199" y="4472.0" type="line"/>
+      <point x="3360.102958679199" y="5316.0" type="line"/>
+      <point x="3360.102958679199" y="5503.77681494247"/>
+      <point x="3207.879773621669" y="5656.0"/>
+      <point x="3020.102958679199" y="5656.0" type="curve"/>
+      <point x="3020.102958679199" y="5656.0" type="line"/>
+      <point x="2832.3261437367296" y="5656.0"/>
+      <point x="2680.102958679199" y="5503.77681494247"/>
+      <point x="2680.102958679199" y="5316.0" type="curve"/>
+      <point x="2680.102958679199" y="4472.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="944.1029586791992" y="4472.0" type="line"/>
+      <point x="745.2804487401136" y="4472.0"/>
+      <point x="584.1029586791992" y="4310.822509939086"/>
+      <point x="584.1029586791992" y="4112.0" type="curve"/>
+      <point x="584.1029586791992" y="264.0" type="line"/>
+      <point x="584.1029586791992" y="65.17749006091432"/>
+      <point x="745.2804487401136" y="-96.0"/>
+      <point x="944.1029586791992" y="-96.0" type="curve"/>
+      <point x="944.1029586791992" y="-96.0" type="line"/>
+      <point x="1142.9254686182849" y="-96.0"/>
+      <point x="1304.1029586791992" y="65.17749006091432"/>
+      <point x="1304.1029586791992" y="264.0" type="curve"/>
+      <point x="1304.1029586791992" y="3808.0" type="line"/>
+      <point x="3000.102958679199" y="3808.0" type="line"/>
+      <point x="3198.925468618285" y="3808.0"/>
+      <point x="3360.102958679199" y="3969.1774900609144"/>
+      <point x="3360.102958679199" y="4168.0" type="curve"/>
+      <point x="3360.102958679199" y="4472.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>ge-cy</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

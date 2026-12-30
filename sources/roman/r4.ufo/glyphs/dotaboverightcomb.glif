@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaboverightcomb" format="2">
+  <unicode hex="0358"/>
+  <anchor x="1336" y="6760" name="_bottom"/>
+  <outline>
+    <component base="dotbelow" yOffset="6760"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>670</integer>
+    </dict>
+  </lib>
+</glyph>

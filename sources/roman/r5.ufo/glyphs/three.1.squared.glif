@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="three.1.squared" format="2">
+  <advance width="11312"/>
+  <unicode hex="E14A"/>
+  <anchor x="5624.0" y="5960" name="top"/>
+  <outline>
+    <component base="whiteLargeSquare"/>
+    <component base="three.1" xOffset="2966.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>whiteLargeSquare</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>three.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

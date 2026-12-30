@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aturn" format="2">
+  <advance width="4732"/>
+  <unicode hex="0250"/>
+  <anchor x="2842.800407721518" y="4224" name="top"/>
+  <anchor x="971.5928802490229" y="4224.0" name="topr"/>
+  <anchor x="971.5928802490229" y="4224.0" name="ogonek"/>
+  <anchor x="2142.772332736721" y="0" name="bottom"/>
+  <anchor x="271.592880249023" y="0.0" name="bottomr"/>
+  <outline>
+    <component base="a" xScale="-1.0" yScale="-1.0" xOffset="4730.426437747247" yOffset="4224.0"/>
+  </outline>
+</glyph>

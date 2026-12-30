@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni021F" format="2">
+  <advance width="4600"/>
+  <unicode hex="021F"/>
+  <anchor x="1939.4835472106934" y="0" name="bottom"/>
+  <anchor x="551.4835472106934" y="0" name="cedilla"/>
+  <anchor x="1719.4835472106934" y="5048" name="cross"/>
+  <anchor x="2995.4835472106934" y="0" name="lfthook"/>
+  <anchor x="1819.4835472106934" y="7696" name="top"/>
+  <outline>
+    <component base="h"/>
+    <component base="caroncomb" xOffset="-416.51645278930664" yOffset="1736.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcaron" format="2">
+  <advance width="2004"/>
+  <unicode hex="0165"/>
+  <anchor x="1350.8586349487305" y="0" name="bottom"/>
+  <anchor x="1322.8586349487305" y="0" name="cedilla"/>
+  <anchor x="1886.8586349487305" y="0" name="lfthook"/>
+  <anchor x="866.8586349487305" y="5376" name="top"/>
+  <anchor x="1526.8586349487305" y="5960" name="raccent"/>
+  <outline>
+    <component base="t"/>
+    <component base="commaaccentright.cn" xOffset="742.8586349487305"/>
+  </outline>
+</glyph>

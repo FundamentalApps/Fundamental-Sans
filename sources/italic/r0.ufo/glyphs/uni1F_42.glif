@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F42" format="2">
+  <advance width="4772"/>
+  <unicode hex="1F42"/>
+  <anchor x="1946.8775031104842" y="0" name="bottom"/>
+  <anchor x="2318.969108401004" y="2236" name="center"/>
+  <anchor x="4249.993453541213" y="2224" name="ogonek"/>
+  <anchor x="2691.060713691524" y="4472" name="top"/>
+  <anchor x="2698.9309921465792" y="4536" name="tophorn"/>
+  <outline>
+    <component base="o"/>
+    <component base="psilivaria" xOffset="1096.2913920622068"/>
+  </outline>
+</glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.topbar" format="2">
+  <advance width="3768"/>
+  <anchor x="512" y="5960" name="_topbar"/>
+  <outline>
+    <contour>
+      <point x="3164.0" y="5776.0" type="line"/>
+      <point x="3214.810196984433" y="5776.0"/>
+      <point x="3256.0" y="5817.189803015567"/>
+      <point x="3256.0" y="5868.0" type="curve"/>
+      <point x="3256.0" y="5868.0" type="line"/>
+      <point x="3256.0" y="5918.810196984433"/>
+      <point x="3214.810196984433" y="5960.0"/>
+      <point x="3164.0" y="5960.0" type="curve"/>
+      <point x="663.7689741685829" y="5960.0" type="line"/>
+      <point x="594.6831317787872" y="5960.0"/>
+      <point x="550.2464060879516" y="5886.694388331426"/>
+      <point x="582.203168321361" y="5825.443927384058" type="curve"/>
+      <point x="582.203168321361" y="5825.443927384058" type="line"/>
+      <point x="598.0582547204452" y="5795.055011785813"/>
+      <point x="629.492598106349" y="5776.0"/>
+      <point x="663.7689741685829" y="5776.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lambdabar" format="2">
+  <advance width="5000"/>
+  <unicode hex="019B"/>
+  <anchor x="1763.9995277840494" y="5068.0" name="bar"/>
+  <outline>
+    <component base="lambda"/>
+    <component base="_part.lambdabar" xOffset="187.9995277840494" yOffset="124.0"/>
+  </outline>
+</glyph>

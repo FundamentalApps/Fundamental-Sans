@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rturn" format="2">
+  <advance width="2084"/>
+  <unicode hex="0279"/>
+  <anchor x="1731.9208374023438" y="4224" name="top"/>
+  <anchor x="1639.9208374023438" y="4224.0" name="topr"/>
+  <anchor x="1371.9208374023438" y="2080.0" name="cross"/>
+  <anchor x="807.9208374023438" y="0" name="bottom"/>
+  <anchor x="1123.9208374023438" y="0" name="bottomr"/>
+  <outline>
+    <component base="r" xScale="-1.0" yScale="-1.0" xOffset="2082.2134323120117" yOffset="4224.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookabove_compact" format="2">
+  <advance width="1772"/>
+  <unicode hex="EEB8"/>
+  <anchor x="872" y="4224" name="_top"/>
+  <outline>
+    <contour>
+      <point x="1220.0" y="5288.0" type="line"/>
+      <point x="1524.0" y="5708.0"/>
+      <point x="1356.0" y="6060.0"/>
+      <point x="820.0" y="6060.0" type="curve"/>
+      <point x="492.0" y="6060.0" type="line"/>
+      <point x="441.189803015567" y="6060.0"/>
+      <point x="400.0" y="6018.810196984433"/>
+      <point x="400.0" y="5968.0" type="curve"/>
+      <point x="400.0" y="5968.0" type="line"/>
+      <point x="400.0" y="5917.189803015567"/>
+      <point x="441.189803015567" y="5876.0"/>
+      <point x="492.0" y="5876.0" type="curve"/>
+      <point x="820.0" y="5876.0" type="line"/>
+      <point x="1204.0" y="5876.0"/>
+      <point x="1288.0" y="5688.0"/>
+      <point x="1052.0" y="5348.0" type="curve"/>
+      <point x="828.9724349095031" y="5028.438115691229" type="line"/>
+      <point x="791.205078450569" y="4974.323694496338"/>
+      <point x="829.9233608566933" y="4900.086084147191"/>
+      <point x="895.9138434670988" y="4900.086084147191" type="curve"/>
+      <point x="895.9138434670988" y="4900.086084147191" type="line"/>
+      <point x="922.0099565516858" y="4900.086084147191"/>
+      <point x="946.5332778425314" y="4912.562635682119"/>
+      <point x="961.8977529723736" y="4933.656237131564" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Itilde.1" format="2">
+  <advance width="3576"/>
+  <unicode hex="E014"/>
+  <anchor x="1788.0" y="0" name="bottom"/>
+  <anchor x="1788.0" y="3152" name="cross"/>
+  <anchor x="3376.0" y="0" name="ogonek"/>
+  <anchor x="3480.0" y="0" name="right"/>
+  <anchor x="200.0" y="5960" name="tonos"/>
+  <anchor x="1796.0" y="7728" name="top"/>
+  <outline>
+    <component base="I.1"/>
+    <component base="tildecomb" xOffset="-260.0" yOffset="1736"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>I.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

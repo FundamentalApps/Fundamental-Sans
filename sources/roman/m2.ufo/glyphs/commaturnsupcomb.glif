@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnsupcomb" format="2">
+  <unicode hex="EEB3"/>
+  <anchor x="-2352" y="4256" name="_marktop"/>
+  <anchor x="-2352" y="6736" name="mkmktop"/>
+  <anchor x="-2160" y="5096" name="parent_top"/>
+  <outline>
+    <contour>
+      <point x="-1952.0" y="3948.0"/>
+      <point x="-1952.0" y="3948.0"/>
+      <point x="-1952.0" y="3948.0" type="curve"/>
+      <point x="-1952.0" y="4696.0" type="line"/>
+      <point x="-1952.0" y="4788.0"/>
+      <point x="-1946.72" y="4877.44"/>
+      <point x="-1936.288" y="4964.799999999999" type="curve"/>
+      <point x="-1925.856" y="5052.16"/>
+      <point x="-1910.272" y="5137.44"/>
+      <point x="-1889.664" y="5221.12" type="curve"/>
+      <point x="-1869.056" y="5304.8"/>
+      <point x="-1843.424" y="5386.88"/>
+      <point x="-1812.896" y="5467.84" type="curve"/>
+      <point x="-1782.368" y="5548.8"/>
+      <point x="-1746.944" y="5628.639999999999"/>
+      <point x="-1706.752" y="5707.84" type="curve"/>
+      <point x="-1646.464" y="5826.639999999999"/>
+      <point x="-1572.0" y="5944.0"/>
+      <point x="-1572.0" y="5944.0" type="curve"/>
+      <point x="-1572.0" y="5944.0"/>
+      <point x="-1572.0" y="5944.0"/>
+      <point x="-1572.0" y="5944.0" type="curve"/>
+      <point x="-2036.0" y="6252.0" type="line"/>
+      <point x="-2036.0" y="6252.0"/>
+      <point x="-2036.0" y="6252.0"/>
+      <point x="-2036.0" y="6252.0" type="curve"/>
+      <point x="-2036.0" y="6252.0"/>
+      <point x="-2174.272" y="6129.279999999999"/>
+      <point x="-2287.9359999999997" y="5983.36" type="curve"/>
+      <point x="-2363.712" y="5886.08"/>
+      <point x="-2431.104" y="5782.08"/>
+      <point x="-2489.5679999999998" y="5674.4" type="curve"/>
+      <point x="-2548.032" y="5566.72"/>
+      <point x="-2597.568" y="5455.36"/>
+      <point x="-2637.632" y="5343.36" type="curve"/>
+      <point x="-2677.696" y="5231.360000000001"/>
+      <point x="-2708.288" y="5118.72"/>
+      <point x="-2728.864" y="5008.48" type="curve"/>
+      <point x="-2749.44" y="4898.24"/>
+      <point x="-2760.0" y="4790.4"/>
+      <point x="-2760.0" y="4688.0" type="curve"/>
+      <point x="-2760.0" y="3948.0" type="line"/>
+      <point x="-2760.0" y="3948.0"/>
+      <point x="-2760.0" y="3948.0"/>
+      <point x="-2760.0" y="3948.0" type="curve"/>
+      <point x="-1952.0" y="3948.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ustraightstrokecyrillic" format="2">
+  <advance width="6332"/>
+  <unicode hex="04B0"/>
+  <anchor x="2828.067358970642" y="0.0" name="bottom"/>
+  <anchor x="3044.067358970642" y="1292.0" name="cross"/>
+  <anchor x="3644.067358970642" y="0.0" name="ogonek"/>
+  <anchor x="804.0673589706421" y="5960.0" name="tonos"/>
+  <anchor x="3796.067358970642" y="5960.0" name="top"/>
+  <outline>
+    <component base="Y"/>
+    <component base="crossbar.uc" xOffset="884.0673589706421" yOffset="-1688.0"/>
+  </outline>
+</glyph>

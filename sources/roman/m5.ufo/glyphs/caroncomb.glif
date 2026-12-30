@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb" format="2">
+  <unicode hex="030C"/>
+  <anchor x="1728.0" y="4224.0" name="_top"/>
+  <anchor x="1728.0" y="6028.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="3355.2246153846154" y="6028.0" type="line"/>
+      <point x="3355.2246153846154" y="6028.0"/>
+      <point x="3355.2246153846154" y="6028.0"/>
+      <point x="3355.2246153846154" y="6028.0" type="curve"/>
+      <point x="2216.0" y="6028.0" type="line"/>
+      <point x="2216.0" y="6028.0"/>
+      <point x="2216.0" y="6028.0"/>
+      <point x="2216.0" y="6028.0" type="curve"/>
+      <point x="1712.0" y="5388.0" type="line"/>
+      <point x="1240.0" y="6028.0" type="line"/>
+      <point x="1240.0" y="6028.0"/>
+      <point x="1240.0" y="6028.0"/>
+      <point x="1240.0" y="6028.0" type="curve"/>
+      <point x="100.87384615384622" y="6028.0" type="line"/>
+      <point x="100.87384615384622" y="6028.0"/>
+      <point x="100.87384615384622" y="6028.0"/>
+      <point x="100.87384615384622" y="6028.0" type="curve"/>
+      <point x="1120.0" y="4724.0" type="line"/>
+      <point x="1120.0" y="4724.0"/>
+      <point x="1120.0" y="4724.0"/>
+      <point x="1120.0" y="4724.0" type="curve"/>
+      <point x="2304.0" y="4724.0" type="line"/>
+      <point x="2304.0" y="4724.0"/>
+      <point x="2304.0" y="4724.0"/>
+      <point x="2304.0" y="4724.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>864</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DC6" format="2">
+  <unicode hex="1DC6"/>
+  <outline>
+    <contour>
+      <point x="-1952.0" y="5408.0" type="line"/>
+      <point x="-1528.0" y="4864.0" type="line"/>
+      <point x="-1528.0" y="4864.0"/>
+      <point x="-1528.0" y="4864.0"/>
+      <point x="-1528.0" y="4864.0" type="curve"/>
+      <point x="-312.0000000000001" y="4864.0" type="line"/>
+      <point x="-312.0000000000001" y="4864.0"/>
+      <point x="-312.0000000000001" y="4864.0"/>
+      <point x="-312.0000000000001" y="4864.0" type="curve"/>
+      <point x="-928.0" y="6144.0" type="line"/>
+      <point x="-928.0" y="6144.0"/>
+      <point x="-928.0" y="6144.0"/>
+      <point x="-928.0" y="6144.0" type="curve"/>
+      <point x="-3552.0" y="6144.0" type="line"/>
+      <point x="-3552.0" y="6144.0"/>
+      <point x="-3552.0" y="6144.0"/>
+      <point x="-3552.0" y="6144.0" type="curve"/>
+      <point x="-3680.0000000000005" y="5408.0" type="line"/>
+      <point x="-3680.0000000000005" y="5408.0"/>
+      <point x="-3680.0000000000005" y="5408.0"/>
+      <point x="-3680.0000000000005" y="5408.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>18</integer>
+    </dict>
+  </lib>
+</glyph>

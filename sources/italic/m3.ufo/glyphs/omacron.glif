@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omacron" format="2">
+  <advance width="4756"/>
+  <unicode hex="014D"/>
+  <anchor x="1989.9440586657431" y="0" name="bottom"/>
+  <anchor x="2337.8303759435594" y="2112" name="center"/>
+  <anchor x="4385.995892470408" y="2104" name="ogonek"/>
+  <anchor x="2925.828310317766" y="5664" name="top"/>
+  <anchor x="2701.724134361135" y="4320" name="tophorn"/>
+  <outline>
+    <component base="o"/>
+    <component base="macroncomb" xOffset="669.5754504960598"/>
+  </outline>
+</glyph>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FCB" format="2">
+  <advance width="7112"/>
+  <unicode hex="1FCB"/>
+  <anchor x="4060.5373458862305" y="0" name="bottom"/>
+  <anchor x="2128.5373458862305" y="4" name="cedilla"/>
+  <anchor x="6388.5373458862305" y="0" name="cyrtic"/>
+  <anchor x="5628.5373458862305" y="0" name="lfthook"/>
+  <anchor x="6388.5373458862305" y="0" name="right"/>
+  <anchor x="1740.5373458862305" y="5960" name="tonos"/>
+  <anchor x="4060.5373458862305" y="5960" name="top"/>
+  <outline>
+    <component base="H" xOffset="1124"/>
+    <component base="tonos" xOffset="-256" yOffset="-272"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>H</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>tonos</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

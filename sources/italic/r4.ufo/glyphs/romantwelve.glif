@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="romantwelve" format="2">
+  <advance width="11432"/>
+  <unicode hex="216B"/>
+  <anchor x="9742.110922813416" y="0.0" name="bottom"/>
+  <anchor x="10262.110922813416" y="3152.0" name="cross"/>
+  <anchor x="5552.067358970642" y="0.0" name="cyrtic"/>
+  <anchor x="10746.110922813416" y="5960.0" name="top"/>
+  <anchor x="10558.110922813416" y="0.0" name="ogonek"/>
+  <anchor x="10662.110922813416" y="0.0" name="right"/>
+  <anchor x="9930.110922813416" y="5960.0" name="tonos"/>
+  <outline>
+    <component base="X" xOffset="-24.0"/>
+    <component base="I" xOffset="6377.205206871033"/>
+    <component base="I" xOffset="8903.820963859558"/>
+  </outline>
+</glyph>

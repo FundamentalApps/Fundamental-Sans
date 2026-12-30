@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bridgesubcomb" format="2">
+  <unicode hex="EEAF"/>
+  <anchor x="-2664" y="0" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="-3516.0" y="-1928.2472401526238" type="line"/>
+      <point x="-3465.189803015567" y="-1928.2472401526238"/>
+      <point x="-3424.0" y="-1887.057437137057"/>
+      <point x="-3424.0" y="-1836.2472401526238" type="curve"/>
+      <point x="-3424.0" y="-440.0" type="line"/>
+      <point x="-3516.0" y="-440.0" type="line"/>
+      <point x="-3566.810196984433" y="-440.0"/>
+      <point x="-3608.0" y="-481.189803015567"/>
+      <point x="-3608.0" y="-532.0" type="curve"/>
+      <point x="-3608.0" y="-1836.2472401526238" type="line"/>
+      <point x="-3608.0" y="-1887.057437137057"/>
+      <point x="-3566.810196984433" y="-1928.2472401526238"/>
+      <point x="-3516.0" y="-1928.2472401526238" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-3504" y="-632" type="line"/>
+      <point x="-1848" y="-632" type="line"/>
+      <point x="-1848" y="-440" type="line"/>
+      <point x="-3504" y="-440" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1816.0" y="-1928.2472401526238" type="line"/>
+      <point x="-1762.9806640162437" y="-1928.2472401526238"/>
+      <point x="-1720.0" y="-1885.26657613638"/>
+      <point x="-1720.0" y="-1832.2472401526238" type="curve"/>
+      <point x="-1720.0" y="-532.0" type="line"/>
+      <point x="-1720.0" y="-481.189803015567"/>
+      <point x="-1761.189803015567" y="-440.0"/>
+      <point x="-1812.0" y="-440.0" type="curve"/>
+      <point x="-1912.0" y="-440.0" type="line"/>
+      <point x="-1912.0" y="-1832.2472401526238" type="line"/>
+      <point x="-1912.0" y="-1885.26657613638"/>
+      <point x="-1869.0193359837563" y="-1928.2472401526238"/>
+      <point x="-1816.0" y="-1928.2472401526238" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

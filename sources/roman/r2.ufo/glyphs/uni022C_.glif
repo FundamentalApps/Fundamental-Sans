@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni022C" format="2">
+  <advance width="6352"/>
+  <unicode hex="022C"/>
+  <anchor x="3208.1799396726465" y="0" name="bottom"/>
+  <anchor x="3208.1799396726465" y="2980" name="center"/>
+  <anchor x="5966.909981689453" y="2976" name="ogonek"/>
+  <anchor x="1000.9499816894531" y="5960" name="tonos"/>
+  <anchor x="3208.1799396726465" y="5960" name="top"/>
+  <anchor x="3208.1799396726465" y="6040" name="tophorn"/>
+  <outline>
+    <component base="O"/>
+    <component base="tildemacroncomb.cn" xOffset="1161.4297295886126" yOffset="1488"/>
+  </outline>
+</glyph>

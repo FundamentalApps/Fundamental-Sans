@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FDA" format="2">
+  <advance width="3984"/>
+  <unicode hex="1FDA"/>
+  <anchor x="2326.2899589538574" y="0" name="bottom"/>
+  <anchor x="2846.2899589538574" y="3152" name="cross"/>
+  <anchor x="3142.2899589538574" y="0" name="ogonek"/>
+  <anchor x="3246.2899589538574" y="0" name="right"/>
+  <anchor x="2514.2899589538574" y="5960" name="tonos"/>
+  <anchor x="3330.2899589538574" y="5960" name="top"/>
+  <outline>
+    <component base="I" xOffset="1488.0"/>
+    <component base="uni1FEF.tonos" xOffset="-864.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>I</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

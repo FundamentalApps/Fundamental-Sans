@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ecircumflexdotbelow" format="2">
+  <advance width="5104"/>
+  <unicode hex="1EC7"/>
+  <anchor x="2571.405110011827" y="0" name="bottom"/>
+  <anchor x="2598.525904713814" y="0" name="cedilla"/>
+  <anchor x="4834.465242462158" y="1228" name="ogonek"/>
+  <anchor x="2571.405110011827" y="6328" name="top"/>
+  <outline>
+    <component base="e"/>
+    <component base="circumflexcomb" xOffset="523.4051100118272"/>
+    <component base="dotbelow" xOffset="1235.4051100118272"/>
+  </outline>
+</glyph>

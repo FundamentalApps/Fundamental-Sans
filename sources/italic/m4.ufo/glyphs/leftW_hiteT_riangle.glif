@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftWhiteTriangle" format="2">
+  <advance width="8056"/>
+  <unicode hex="25C1"/>
+  <unicode hex="25C5"/>
+  <outline>
+    <contour>
+      <point x="7880.0" y="6704.0" type="line"/>
+      <point x="7880.0" y="6704.0"/>
+      <point x="7880.0" y="6704.0"/>
+      <point x="7880.0" y="6704.0" type="curve"/>
+      <point x="616.0" y="2976.0" type="line"/>
+      <point x="616.0" y="2976.0"/>
+      <point x="616.0" y="2976.0"/>
+      <point x="616.0" y="2976.0" type="curve"/>
+      <point x="6648.0" y="-744.0" type="line"/>
+      <point x="6648.0" y="-744.0"/>
+      <point x="6648.0" y="-744.0"/>
+      <point x="6648.0" y="-744.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="5784.0" y="1160" type="line"/>
+      <point x="2984.0" y="2888" type="line"/>
+      <point x="6352.0" y="4616" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iucyrillic" format="2">
+  <advance width="7260"/>
+  <unicode hex="044E"/>
+  <anchor x="4342.842961565928" y="0" name="bottom"/>
+  <anchor x="4690.59644029902" y="2112" name="center"/>
+  <anchor x="7098.259916273089" y="2112" name="ogonek"/>
+  <anchor x="5038.349919032113" y="4224" name="top"/>
+  <anchor x="5054.366055162262" y="4320" name="tophorn"/>
+  <outline>
+    <contour>
+      <point x="726.6417544757244" y="-74.99305437010142" type="line"/>
+      <point x="1168.416196820665" y="-74.99305437010142"/>
+      <point x="1585.8475280482992" y="283.09588166774466"/>
+      <point x="1659.0582536951533" y="724.8703175710477" type="curve"/>
+      <point x="2118.762394899977" y="3498.8564496413" type="line"/>
+      <point x="2191.9908035079957" y="3940.737589584545"/>
+      <point x="1893.1053205606158" y="4298.993054370101"/>
+      <point x="1451.2241741741777" y="4298.993054370101" type="curve"/>
+      <point x="1451.224174174178" y="4298.993054370101" type="line"/>
+      <point x="1009.4497318292377" y="4298.993054370101"/>
+      <point x="592.0184006016033" y="3940.9041183322556"/>
+      <point x="518.8076749547491" y="3499.129682428953" type="curve"/>
+      <point x="59.10353374992517" y="725.1435503587004" type="line"/>
+      <point x="-14.124874858093676" y="283.2624104154552"/>
+      <point x="284.76060808928617" y="-74.99305437010142"/>
+      <point x="726.6417544757243" y="-74.99305437010142" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1314.9329643249512" y="1476" type="line"/>
+      <point x="2658.932964324951" y="1476" type="line"/>
+      <point x="2870.932964324951" y="2756" type="line"/>
+      <point x="1526.9329643249512" y="2756" type="line"/>
+    </contour>
+    <component base="o" xOffset="2140.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>o</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

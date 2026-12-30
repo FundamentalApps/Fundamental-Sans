@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="scommaaccent.ss07" format="2">
+  <advance width="3604"/>
+  <anchor x="1791.2567138671875" y="0" name="bottom"/>
+  <anchor x="1783.2567138671875" y="0" name="cedilla"/>
+  <anchor x="263.2567138671875" y="1024" name="rthook"/>
+  <anchor x="1791.2567138671875" y="4472" name="top"/>
+  <outline>
+    <component base="s"/>
+    <component base="commaaccent.ss07" xOffset="787.2567138671875"/>
+  </outline>
+</glyph>

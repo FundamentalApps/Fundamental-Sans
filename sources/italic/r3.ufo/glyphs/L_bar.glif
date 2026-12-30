@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lbar" format="2">
+  <advance width="4708"/>
+  <unicode hex="023D"/>
+  <anchor x="2361.015556335449" y="0" name="bottom"/>
+  <anchor x="1917.0155563354492" y="2980" name="cross"/>
+  <anchor x="2849.015556335449" y="3176" name="dot"/>
+  <anchor x="3341.015556335449" y="5960" name="raccent"/>
+  <anchor x="1965.0155563354492" y="5960" name="top"/>
+  <outline>
+    <component base="L" xOffset="276.0"/>
+    <component base="crossbar_short.uc" xOffset="-10.984443664550781"/>
+  </outline>
+</glyph>

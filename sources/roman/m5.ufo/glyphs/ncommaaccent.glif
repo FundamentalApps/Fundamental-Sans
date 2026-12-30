@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ncommaaccent" format="2">
+  <advance width="4968"/>
+  <unicode hex="0146"/>
+  <anchor x="2486.0301055908203" y="0" name="bottom"/>
+  <anchor x="4678.03010559082" y="0" name="bottomr"/>
+  <anchor x="302.0301055908203" y="0" name="lfthook"/>
+  <anchor x="2486.0301055908203" y="4224" name="top"/>
+  <anchor x="1902.0301055908203" y="4224" name="topr"/>
+  <outline>
+    <component base="n"/>
+    <component base="commaaccent" xOffset="1430.0301055908203"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>commaaccent</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

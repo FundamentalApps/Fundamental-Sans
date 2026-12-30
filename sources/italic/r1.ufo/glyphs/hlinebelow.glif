@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hlinebelow" format="2">
+  <advance width="4428"/>
+  <unicode hex="1E96"/>
+  <anchor x="1858.292594909668" y="0" name="bottom"/>
+  <anchor x="350.29259490966797" y="0" name="cedilla"/>
+  <anchor x="1278.292594909668" y="5048" name="cross"/>
+  <anchor x="3274.292594909668" y="0" name="lfthook"/>
+  <anchor x="1338.292594909668" y="5960" name="top"/>
+  <outline>
+    <component base="h"/>
+    <component base="macronsub" xOffset="674.292594909668"/>
+  </outline>
+</glyph>

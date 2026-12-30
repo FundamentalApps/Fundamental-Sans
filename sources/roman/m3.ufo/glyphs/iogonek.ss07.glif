@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek.ss07" format="2">
+  <advance width="1808"/>
+  <unicode hex="E243"/>
+  <anchor x="1027.260799407959" y="-1864" name="bottom"/>
+  <anchor x="899.260799407959" y="2376" name="cross"/>
+  <anchor x="1235.260799407959" y="0" name="ogonek"/>
+  <anchor x="895.260799407959" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="1235.260799407959" y="0.0" type="line"/>
+      <point x="1235.260799407959" y="0.0"/>
+      <point x="1235.260799407959" y="0.0"/>
+      <point x="1235.260799407959" y="0.0" type="curve"/>
+      <point x="1235.260799407959" y="4224.0" type="line"/>
+      <point x="1235.260799407959" y="4224.0"/>
+      <point x="1235.260799407959" y="4224.0"/>
+      <point x="1235.260799407959" y="4224.0" type="curve"/>
+      <point x="555.260799407959" y="4224.0" type="line"/>
+      <point x="555.260799407959" y="4224.0"/>
+      <point x="555.260799407959" y="4224.0"/>
+      <point x="555.260799407959" y="4224.0" type="curve"/>
+      <point x="555.260799407959" y="0.0" type="line"/>
+      <point x="555.260799407959" y="0.0"/>
+      <point x="555.260799407959" y="0.0"/>
+      <point x="555.260799407959" y="0.0" type="curve"/>
+      <point x="1235.260799407959" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="851.260799407959" y="228.0" type="line"/>
+      <point x="207.26079940795898" y="-140.0"/>
+      <point x="-36.739200592041016" y="-520.4"/>
+      <point x="-36.739200592041016" y="-920.0" type="curve"/>
+      <point x="-36.739200592041016" y="-1371.63128"/>
+      <point x="298.84879940795895" y="-1672.0"/>
+      <point x="763.260799407959" y="-1672.0" type="curve"/>
+      <point x="920.5941327412922" y="-1672.0"/>
+      <point x="1077.9274660746257" y="-1672.0"/>
+      <point x="1235.260799407959" y="-1672.0" type="curve"/>
+      <point x="1235.260799407959" y="-1672.0"/>
+      <point x="1235.260799407959" y="-1672.0"/>
+      <point x="1235.260799407959" y="-1672.0" type="curve"/>
+      <point x="1235.260799407959" y="-1088.0" type="line"/>
+      <point x="1235.260799407959" y="-1088.0"/>
+      <point x="1235.260799407959" y="-1088.0"/>
+      <point x="1235.260799407959" y="-1088.0" type="curve"/>
+      <point x="1235.260799407959" y="-1088.0"/>
+      <point x="1207.592049407959" y="-1088.0"/>
+      <point x="1175.248299407959" y="-1088.0" type="curve"/>
+      <point x="971.3682057637641" y="-1088.0"/>
+      <point x="639.260799407959" y="-1108.5717926154791"/>
+      <point x="639.260799407959" y="-808.0" type="curve"/>
+      <point x="639.260799407959" y="-620.8"/>
+      <point x="783.260799407959" y="-416.0"/>
+      <point x="1235.260799407959" y="0.0" type="curve"/>
+      <point x="1235.260799407959" y="0.0" type="line"/>
+      <point x="851.260799407959" y="228.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1259.260799407959" y="5192.0" type="line"/>
+      <point x="1259.260799407959" y="5192.0"/>
+      <point x="1259.260799407959" y="5192.0"/>
+      <point x="1259.260799407959" y="5192.0" type="curve"/>
+      <point x="1259.260799407959" y="5960.0" type="line"/>
+      <point x="1259.260799407959" y="5960.0"/>
+      <point x="1259.260799407959" y="5960.0"/>
+      <point x="1259.260799407959" y="5960.0" type="curve"/>
+      <point x="531.260799407959" y="5960.0" type="line"/>
+      <point x="531.260799407959" y="5960.0"/>
+      <point x="531.260799407959" y="5960.0"/>
+      <point x="531.260799407959" y="5960.0" type="curve"/>
+      <point x="531.260799407959" y="5192.0" type="line"/>
+      <point x="531.260799407959" y="5192.0"/>
+      <point x="531.260799407959" y="5192.0"/>
+      <point x="531.260799407959" y="5192.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>uni012F.ccmp</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

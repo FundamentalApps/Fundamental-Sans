@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dcroat" format="2">
+  <advance width="6292"/>
+  <unicode hex="0110"/>
+  <anchor x="3119.396457672119" y="0" name="bottom"/>
+  <anchor x="1963.3964576721191" y="2980" name="cross"/>
+  <anchor x="2799.396457672119" y="5960" name="top"/>
+  <anchor x="775.3964576721191" y="5960" name="topl"/>
+  <outline>
+    <component base="Dbar1"/>
+  </outline>
+</glyph>

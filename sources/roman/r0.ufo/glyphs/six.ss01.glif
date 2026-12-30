@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.ss01" format="2">
+  <advance width="4513"/>
+  <unicode hex="E06F"/>
+  <outline>
+    <contour>
+      <point x="3207.8758" y="-80.0"/>
+      <point x="3977.0" y="753.38204"/>
+      <point x="3977.0" y="1784.0" type="curve"/>
+      <point x="3977.0" y="2808.0"/>
+      <point x="3207.8758" y="3640.0"/>
+      <point x="2257.0" y="3640.0" type="curve"/>
+      <point x="1741.609335294118" y="3640.0"/>
+      <point x="1397.0" y="3408.0"/>
+      <point x="1289.0" y="3232.0" type="curve"/>
+      <point x="1329.0" y="3232.0" type="line"/>
+      <point x="3183.2418061776525" y="5911.222270790591" type="line"/>
+      <point x="3225.539023503614" y="5972.3381653166625"/>
+      <point x="3181.7963408427386" y="6055.80858056859"/>
+      <point x="3107.4713305350265" y="6055.80858056859" type="curve"/>
+      <point x="3107.4713305350265" y="6055.80858056859" type="line"/>
+      <point x="3077.179366984655" y="6055.80858056859"/>
+      <point x="3048.8222079111342" y="6040.920564956451"/>
+      <point x="3031.6213461188745" y="6015.985982358369" type="curve"/>
+      <point x="929.0" y="2968.0" type="line"/>
+      <point x="697.0" y="2632.0"/>
+      <point x="537.0" y="2231.072951148781"/>
+      <point x="537.0" y="1784.0" type="curve"/>
+      <point x="537.0" y="753.38204"/>
+      <point x="1306.1242000000002" y="-80.0"/>
+      <point x="2257.0" y="-80.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2257" y="104" type="curve" smooth="yes"/>
+      <point x="1409.0" y="104"/>
+      <point x="721" y="856.0747999999999"/>
+      <point x="721" y="1784" type="curve" smooth="yes"/>
+      <point x="721" y="2704.0"/>
+      <point x="1409.0" y="3456"/>
+      <point x="2257" y="3456" type="curve" smooth="yes"/>
+      <point x="3101.0" y="3456"/>
+      <point x="3793" y="2704.0"/>
+      <point x="3793" y="1784" type="curve" smooth="yes"/>
+      <point x="3793" y="856.0747999999999"/>
+      <point x="3101.0" y="104"/>
+    </contour>
+  </outline>
+</glyph>

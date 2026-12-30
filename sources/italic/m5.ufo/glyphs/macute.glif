@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macute" format="2">
+  <advance width="7448"/>
+  <unicode hex="1E3F"/>
+  <anchor x="3380.0326042175293" y="0" name="bottom"/>
+  <anchor x="5212.032604217529" y="0" name="lfthook"/>
+  <anchor x="4376.032604217529" y="6028" name="top"/>
+  <outline>
+    <component base="m"/>
+    <component base="acutecomb" xOffset="2952.0326042175293"/>
+  </outline>
+</glyph>

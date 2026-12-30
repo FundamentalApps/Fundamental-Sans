@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sacute" format="2">
+  <advance width="4724"/>
+  <unicode hex="015B"/>
+  <anchor x="2339.176872253418" y="0" name="bottom"/>
+  <anchor x="2367.176872253418" y="0" name="cedilla"/>
+  <anchor x="143.17687225341797" y="1340" name="rthook"/>
+  <anchor x="2323.176872253418" y="6328" name="top"/>
+  <outline>
+    <component base="s"/>
+    <component base="acutecomb" xOffset="1107.176872253418"/>
+  </outline>
+</glyph>

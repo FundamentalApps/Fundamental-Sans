@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="onetenth" format="2">
+  <advance width="9220"/>
+  <unicode hex="2152"/>
+  <anchor x="7652.0" y="1624" name="center"/>
+  <anchor x="7652.0" y="3248" name="top"/>
+  <outline>
+    <component base="one.numr"/>
+    <component base="fraction" xOffset="2356"/>
+    <component base="one.dnom" xOffset="3928.0"/>
+    <component base="zero.dnom" xOffset="6084"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>one.dnom</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>3</integer>
+          <key>name</key>
+          <string>zero.dnom</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

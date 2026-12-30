@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="m.sc" format="2">
+  <advance width="6696"/>
+  <unicode hex="1D0D"/>
+  <anchor x="2998.6521429023614" y="0" name="bottom"/>
+  <anchor x="6006.652142902361" y="0" name="cyrtic"/>
+  <anchor x="3698.6521429023614" y="4224" name="top"/>
+  <outline>
+    <contour>
+      <point x="1550.6521429023614" y="0.0" type="line"/>
+      <point x="1550.6521429023614" y="0.0"/>
+      <point x="1550.6521429023614" y="0.0"/>
+      <point x="1550.6521429023614" y="0.0" type="curve"/>
+      <point x="1730.6521429023614" y="1088.0" type="line"/>
+      <point x="1862.6521429023614" y="1884.0"/>
+      <point x="1990.6521429023614" y="2812.0"/>
+      <point x="2114.6521429023614" y="3608.0" type="curve"/>
+      <point x="1910.6521429023614" y="3608.0" type="line"/>
+      <point x="1998.6521429023614" y="2812.0"/>
+      <point x="2098.6521429023614" y="1884.0"/>
+      <point x="2210.6521429023614" y="1088.0" type="curve"/>
+      <point x="2362.6521429023614" y="0.0" type="line"/>
+      <point x="2362.6521429023614" y="0.0"/>
+      <point x="2362.6521429023614" y="0.0"/>
+      <point x="2362.6521429023614" y="0.0" type="curve"/>
+      <point x="3646.6521429023614" y="0.0" type="line"/>
+      <point x="3646.6521429023614" y="0.0"/>
+      <point x="3646.6521429023614" y="0.0"/>
+      <point x="3646.6521429023614" y="0.0" type="curve"/>
+      <point x="4150.652142902361" y="1088.0" type="line"/>
+      <point x="4518.652142902361" y="1884.0"/>
+      <point x="4922.652142902361" y="2812.0"/>
+      <point x="5270.652142902361" y="3608.0" type="curve"/>
+      <point x="5074.652142902361" y="3608.0" type="line"/>
+      <point x="4934.652142902361" y="2812.0"/>
+      <point x="4758.652142902361" y="1884.0"/>
+      <point x="4626.652142902361" y="1088.0" type="curve"/>
+      <point x="4446.652142902361" y="0.0" type="line"/>
+      <point x="4446.652142902361" y="0.0"/>
+      <point x="4446.652142902361" y="0.0"/>
+      <point x="4446.652142902361" y="0.0" type="curve"/>
+      <point x="6006.652142902361" y="0.0" type="line"/>
+      <point x="6006.652142902361" y="0.0"/>
+      <point x="6006.652142902361" y="0.0"/>
+      <point x="6006.652142902361" y="0.0" type="curve"/>
+      <point x="6706.652142902361" y="4224.0" type="line"/>
+      <point x="6706.652142902361" y="4224.0"/>
+      <point x="6706.652142902361" y="4224.0"/>
+      <point x="6706.652142902361" y="4224.0" type="curve"/>
+      <point x="4278.652142902361" y="4224.0" type="line"/>
+      <point x="4278.652142902361" y="4224.0"/>
+      <point x="4278.652142902361" y="4224.0"/>
+      <point x="4278.652142902361" y="4224.0" type="curve"/>
+      <point x="3738.6521429023614" y="2944.0" type="line"/>
+      <point x="3474.6521429023614" y="2320.0"/>
+      <point x="3206.6521429023614" y="1524.0"/>
+      <point x="2998.6521429023614" y="1020.0" type="curve"/>
+      <point x="3274.6521429023614" y="1020.0" type="line"/>
+      <point x="3234.6521429023614" y="1524.0"/>
+      <point x="3226.6521429023614" y="2320.0"/>
+      <point x="3170.6521429023614" y="2944.0" type="curve"/>
+      <point x="3054.6521429023614" y="4224.0" type="line"/>
+      <point x="3054.6521429023614" y="4224.0"/>
+      <point x="3054.6521429023614" y="4224.0"/>
+      <point x="3054.6521429023614" y="4224.0" type="curve"/>
+      <point x="690.6521429023614" y="4224.0" type="line"/>
+      <point x="690.6521429023614" y="4224.0"/>
+      <point x="690.6521429023614" y="4224.0"/>
+      <point x="690.6521429023614" y="4224.0" type="curve"/>
+      <point x="-9.347857097638569" y="0.0" type="line"/>
+      <point x="-9.347857097638569" y="0.0"/>
+      <point x="-9.347857097638569" y="0.0"/>
+      <point x="-9.347857097638569" y="0.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

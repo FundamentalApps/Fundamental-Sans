@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni023E" format="2">
+  <advance width="5524"/>
+  <unicode hex="023E"/>
+  <anchor x="2408.6353397369385" y="0" name="bottom"/>
+  <anchor x="3216.6353397369385" y="0" name="bottomr"/>
+  <anchor x="2380.6353397369385" y="0" name="cedilla"/>
+  <anchor x="2848.6353397369385" y="2664" name="cross"/>
+  <anchor x="3216.6353397369385" y="0" name="cyrtic"/>
+  <anchor x="3020.6353397369385" y="0" name="right"/>
+  <anchor x="3396.6353397369385" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="1680.6353397369385" y="-760.0" type="line"/>
+      <point x="1680.6353397369385" y="-760.0"/>
+      <point x="1680.6353397369385" y="-760.0"/>
+      <point x="1680.6353397369385" y="-760.0" type="curve"/>
+      <point x="5184.6353397369385" y="6712.0" type="line"/>
+      <point x="5184.6353397369385" y="6712.0"/>
+      <point x="5184.6353397369385" y="6712.0"/>
+      <point x="5184.6353397369385" y="6712.0" type="curve"/>
+      <point x="4352.6353397369385" y="6712.0" type="line"/>
+      <point x="4352.6353397369385" y="6712.0"/>
+      <point x="4352.6353397369385" y="6712.0"/>
+      <point x="4352.6353397369385" y="6712.0" type="curve"/>
+      <point x="856.6353397369385" y="-760.0" type="line"/>
+      <point x="856.6353397369385" y="-760.0"/>
+      <point x="856.6353397369385" y="-760.0"/>
+      <point x="856.6353397369385" y="-760.0" type="curve"/>
+    </contour>
+    <component base="T"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

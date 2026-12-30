@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tdieresis.1" format="2">
+  <advance width="1772"/>
+  <unicode hex="EE25"/>
+  <anchor x="764.0" y="0" name="bottom"/>
+  <anchor x="736.0" y="0" name="cedilla"/>
+  <anchor x="1300.0" y="0" name="lfthook"/>
+  <anchor x="1416.0" y="6852" name="top"/>
+  <anchor x="1924.0" y="5960" name="raccent"/>
+  <outline>
+    <component base="t.1"/>
+    <component base="dieresiscomb" xOffset="-1316.0" yOffset="1152.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>t.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Chedieresiscyrillic" format="2">
+  <advance width="5596"/>
+  <unicode hex="04F4"/>
+  <anchor x="2807.93834460777" y="2552" name="cross"/>
+  <anchor x="4579.93834460777" y="0" name="cyrtic"/>
+  <anchor x="3655.93834460777" y="7640" name="top"/>
+  <outline>
+    <component base="Che-cy"/>
+    <component base="dieresiscomb" xOffset="583.93834460777" yOffset="1488.0"/>
+  </outline>
+</glyph>

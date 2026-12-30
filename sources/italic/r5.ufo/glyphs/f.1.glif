@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f.1" format="2">
+  <advance width="2892"/>
+  <unicode hex="EE0D"/>
+  <anchor x="1304.0" y="3072" name="cross"/>
+  <anchor x="2148.0" y="5960" name="top"/>
+  <anchor x="788.0" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1500.0" y="4224.0" type="line"/>
+      <point x="1300.0" y="3008.0" type="line"/>
+      <point x="2359.3459012365015" y="3008.0" type="line"/>
+      <point x="2695.390361670828" y="3008.0"/>
+      <point x="3012.837085648199" y="3280.6094807410477"/>
+      <point x="3068.1075241640337" y="3616.6537469173263" type="curve"/>
+      <point x="3068.1075241640337" y="3616.6537469173263" type="line"/>
+      <point x="3123.293981113159" y="3952.187405168008"/>
+      <point x="2896.1872480405423" y="4224.0"/>
+      <point x="2560.6533958269815" y="4224.0" type="curve"/>
+    </contour>
+    <component base="_part.f_base" xOffset="-328.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>_part.f_base</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

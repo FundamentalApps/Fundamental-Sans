@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abrevetilde.1" format="2">
+  <advance width="4720"/>
+  <unicode hex="E033"/>
+  <anchor x="2367.459214832653" y="0" name="bottom"/>
+  <anchor x="3989.686851196289" y="0" name="bottomr"/>
+  <anchor x="3989.686851196289" y="0" name="ogonek"/>
+  <anchor x="2292.6381239235616" y="7292" name="top"/>
+  <anchor x="3989.686851196289" y="4472" name="topr"/>
+  <outline>
+    <component base="a.1"/>
+    <component base="brevetildecomb.cn" xOffset="887.1457602871983"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.1</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>brevetildecomb.cn</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ntilde" format="2">
+  <advance width="6472"/>
+  <unicode hex="00D1"/>
+  <anchor x="3191.5240440368652" y="0" name="bottom"/>
+  <anchor x="423.52404403686523" y="0" name="lfthook"/>
+  <anchor x="5959.524044036865" y="0" name="lfthook2"/>
+  <anchor x="3199.5240440368652" y="7768" name="top"/>
+  <outline>
+    <component base="N"/>
+    <component base="tildecomb" xOffset="1143.5240440368652" yOffset="1488"/>
+  </outline>
+</glyph>

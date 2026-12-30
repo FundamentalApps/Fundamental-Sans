@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Nlinebelow" format="2">
+  <advance width="6076"/>
+  <unicode hex="1E48"/>
+  <anchor x="2650.6934814453125" y="0" name="bottom"/>
+  <anchor x="418.6934814453125" y="0" name="lfthook"/>
+  <anchor x="4882.6934814453125" y="0" name="lfthook2"/>
+  <anchor x="3638.6934814453125" y="5960" name="top"/>
+  <outline>
+    <component base="N"/>
+    <component base="macronsub" xOffset="1418.6934814453125"/>
+  </outline>
+</glyph>

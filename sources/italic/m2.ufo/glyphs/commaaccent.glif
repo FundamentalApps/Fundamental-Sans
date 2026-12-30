@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaccent" format="2">
+  <unicode hex="F6C3"/>
+  <anchor x="760.0" y="0" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="296.00000000000006" y="-1972.0" type="line"/>
+      <point x="296.00000000000006" y="-1972.0"/>
+      <point x="296.00000000000006" y="-1972.0"/>
+      <point x="296.00000000000006" y="-1972.0" type="curve"/>
+      <point x="1052.0" y="-472.0" type="line"/>
+      <point x="1052.0" y="-472.0"/>
+      <point x="1052.0" y="-472.0"/>
+      <point x="1052.0" y="-472.0" type="curve"/>
+      <point x="312.0" y="-472.0" type="line"/>
+      <point x="312.0" y="-472.0"/>
+      <point x="312.0" y="-472.0"/>
+      <point x="312.0" y="-472.0" type="curve"/>
+      <point x="-264.0" y="-1972.0" type="line"/>
+      <point x="-264.0" y="-1972.0"/>
+      <point x="-264.0" y="-1972.0"/>
+      <point x="-264.0" y="-1972.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>567</integer>
+    </dict>
+  </lib>
+</glyph>

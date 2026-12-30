@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscoredbl" format="2">
+  <advance width="2976"/>
+  <unicode hex="2017"/>
+  <outline>
+    <contour>
+      <point x="-888.0" y="-992.0" type="line"/>
+      <point x="-888.0" y="-992.0"/>
+      <point x="-888.0" y="-992.0"/>
+      <point x="-888.0" y="-992.0" type="curve"/>
+      <point x="-928.0" y="-1176.0" type="line"/>
+      <point x="-928.0" y="-1176.0"/>
+      <point x="-928.0" y="-1176.0"/>
+      <point x="-928.0" y="-1176.0" type="curve"/>
+      <point x="2760.0" y="-1176.0" type="line"/>
+      <point x="2760.0" y="-1176.0"/>
+      <point x="2760.0" y="-1176.0"/>
+      <point x="2760.0" y="-1176.0" type="curve"/>
+      <point x="2800.0" y="-992.0" type="line"/>
+      <point x="2800.0" y="-992.0"/>
+      <point x="2800.0" y="-992.0"/>
+      <point x="2800.0" y="-992.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-728.0" y="0.0" type="line"/>
+      <point x="-728.0" y="0.0"/>
+      <point x="-728.0" y="0.0"/>
+      <point x="-728.0" y="0.0" type="curve"/>
+      <point x="-760.0" y="-184.0" type="line"/>
+      <point x="-760.0" y="-184.0"/>
+      <point x="-760.0" y="-184.0"/>
+      <point x="-760.0" y="-184.0" type="curve"/>
+      <point x="2928.0" y="-184.0" type="line"/>
+      <point x="2928.0" y="-184.0"/>
+      <point x="2928.0" y="-184.0"/>
+      <point x="2928.0" y="-184.0" type="curve"/>
+      <point x="2960.0" y="0.0" type="line"/>
+      <point x="2960.0" y="0.0"/>
+      <point x="2960.0" y="0.0"/>
+      <point x="2960.0" y="0.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

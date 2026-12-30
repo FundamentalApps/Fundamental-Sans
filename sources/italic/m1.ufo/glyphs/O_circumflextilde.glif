@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ocircumflextilde" format="2">
+  <advance width="5804"/>
+  <unicode hex="1ED6"/>
+  <anchor x="2558.875392916296" y="0" name="bottom"/>
+  <anchor x="3050.8104054614028" y="2980" name="center"/>
+  <anchor x="5685.432426963604" y="3704" name="ogonek"/>
+  <anchor x="1462.2227163967907" y="5960" name="tonos"/>
+  <anchor x="4006.671294933196" y="8772" name="top"/>
+  <anchor x="3558.8795031149866" y="6040" name="tophorn"/>
+  <outline>
+    <component base="O"/>
+    <component base="circumflextildecomb.cn" xOffset="1770.646498254628" yOffset="1736.0"/>
+  </outline>
+</glyph>

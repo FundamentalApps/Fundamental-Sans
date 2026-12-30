@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Obreve" format="2">
+  <advance width="5804"/>
+  <unicode hex="014E"/>
+  <anchor x="2558.875392916296" y="0" name="bottom"/>
+  <anchor x="3050.8104054614028" y="2980" name="center"/>
+  <anchor x="5685.432426963604" y="3704" name="ogonek"/>
+  <anchor x="1462.2227163967907" y="5960" name="tonos"/>
+  <anchor x="3830.710519612306" y="7704" name="top"/>
+  <anchor x="3558.8795031149866" y="6040" name="tophorn"/>
+  <outline>
+    <component base="O"/>
+    <component base="brevecomb" xOffset="1782.710519625743" yOffset="1736.0"/>
+  </outline>
+</glyph>

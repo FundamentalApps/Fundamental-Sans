@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb" format="2">
+  <unicode hex="0301"/>
+  <anchor x="1216.0" y="4472.0" name="_top"/>
+  <anchor x="1216.0" y="6328.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="1461.0785113543022" y="5024.0" type="line"/>
+      <point x="1632.868758359383" y="5024.0"/>
+      <point x="1793.3282351612481" y="5109.7293791860875"/>
+      <point x="1888.8223989281817" y="5252.532578213703" type="curve"/>
+      <point x="2072.624616144628" y="5527.3927746016" type="line"/>
+      <point x="2301.264595899048" y="5869.303936986649"/>
+      <point x="2056.195064943306" y="6328.0"/>
+      <point x="1644.8807285707485" y="6328.0" type="curve"/>
+      <point x="1572.9509384708444" y="6328.0" type="line"/>
+      <point x="1366.2760635622003" y="6328.0"/>
+      <point x="1179.6559292521745" y="6204.346615479775"/>
+      <point x="1099.0890434869782" y="6014.021943309818" type="curve"/>
+      <point x="982.7371812123472" y="5739.161746921922" type="line"/>
+      <point x="839.1128598999738" y="5399.875306720229"/>
+      <point x="1088.1655894212226" y="5024.0"/>
+      <point x="1456.5990761962132" y="5024.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>822</integer>
+    </dict>
+  </lib>
+</glyph>

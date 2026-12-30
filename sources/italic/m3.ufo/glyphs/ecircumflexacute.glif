@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ecircumflexacute" format="2">
+  <advance width="4396"/>
+  <unicode hex="1EBF"/>
+  <anchor x="1992.9811676043719" y="0" name="bottom"/>
+  <anchor x="2030.9690469593666" y="0" name="cedilla"/>
+  <anchor x="4045.4288013094383" y="1260" name="ogonek"/>
+  <anchor x="3114.5087194152297" y="7060" name="top"/>
+  <outline>
+    <component base="e"/>
+    <component base="circumflexacutecomb.cn" xOffset="710.9849960122265"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>circumflexacutecomb.cn</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

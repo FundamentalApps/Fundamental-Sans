@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F91" format="2">
+  <advance width="5380"/>
+  <unicode hex="1F91"/>
+  <anchor x="1235.9732570648193" y="0" name="bottom"/>
+  <anchor x="2687.9732570648193" y="4472" name="top"/>
+  <outline>
+    <component base="eta"/>
+    <component base="uni1FBE" xOffset="-15.65156557293949"/>
+    <component base="dasia" xOffset="1819.9732570648193"/>
+  </outline>
+</glyph>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tbar" format="2">
+  <advance width="4776"/>
+  <unicode hex="0166"/>
+  <anchor x="2391.490940093994" y="0" name="bottom"/>
+  <anchor x="2483.490940093994" y="0" name="bottomr"/>
+  <anchor x="2391.490940093994" y="0" name="cedilla"/>
+  <anchor x="2387.490940093994" y="3072" name="cross"/>
+  <anchor x="2483.490940093994" y="0" name="cyrtic"/>
+  <anchor x="2435.490940093994" y="0" name="right"/>
+  <anchor x="2387.490940093994" y="5960" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="crossbar.uc" xOffset="859.4909400939941" yOffset="92"/>
+  </outline>
+</glyph>

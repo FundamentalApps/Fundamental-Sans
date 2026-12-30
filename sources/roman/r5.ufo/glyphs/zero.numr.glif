@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zero.numr" format="2">
+  <advance width="3276"/>
+  <unicode hex="E0DC"/>
+  <anchor x="1636.0" y="4276" name="center"/>
+  <anchor x="1636.0" y="5960" name="top"/>
+  <outline>
+    <component base="zero.dnom" yOffset="2592"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>zero.dnom</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

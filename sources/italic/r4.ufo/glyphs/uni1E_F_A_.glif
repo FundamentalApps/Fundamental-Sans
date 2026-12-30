@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1EFA" format="2">
+  <advance width="8484"/>
+  <unicode hex="1EFA"/>
+  <anchor x="4590.289958953857" y="0" name="bottom"/>
+  <anchor x="4122.289958953857" y="2980" name="cross"/>
+  <anchor x="5190.289958953857" y="3488" name="dot"/>
+  <anchor x="5994.289958953857" y="5960" name="raccent"/>
+  <anchor x="4354.289958953857" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="4446.289958953857" y="0.0" type="line"/>
+      <point x="4662.289958953858" y="1304.0" type="line"/>
+      <point x="2254.2899589538574" y="1304.0" type="line"/>
+      <point x="2905.5481395800143" y="5231.795452066564" type="line"/>
+      <point x="2979.5514485056183" y="5678.115926623057"/>
+      <point x="2677.677661574929" y="6039.991388929164"/>
+      <point x="2231.3571720909417" y="6039.991388929164" type="curve"/>
+      <point x="2231.3571720909417" y="6039.991388929164" type="line"/>
+      <point x="1785.1886210536586" y="6039.991388929164"/>
+      <point x="1363.6008342333967" y="5678.353053305722"/>
+      <point x="1289.6386668717446" y="5232.184513350818" type="curve"/>
+      <point x="555.7103322107207" y="804.8435471770299" type="line"/>
+      <point x="482.0291055828117" y="360.36975091960284"/>
+      <point x="782.6597188246834" y="0.0"/>
+      <point x="1227.1335261223937" y="0.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="5946.352058893831" y="0.0" type="line"/>
+      <point x="6306.417462854339" y="0.0"/>
+      <point x="6646.64154209674" y="291.9002982329524"/>
+      <point x="6706.289958953857" y="652.0" type="curve"/>
+      <point x="6706.289958953857" y="652.0" type="line"/>
+      <point x="6765.935047915304" y="1012.0796111376158"/>
+      <point x="6522.341766044502" y="1304.0"/>
+      <point x="6162.227859013885" y="1304.0" type="curve"/>
+      <point x="4406.289958953857" y="1304.0" type="line"/>
+      <point x="5057.548139580014" y="5231.795452066564" type="line"/>
+      <point x="5131.551448505618" y="5678.115926623057"/>
+      <point x="4829.677661574929" y="6039.991388929164"/>
+      <point x="4383.357172090941" y="6039.991388929164" type="curve"/>
+      <point x="4383.357172090941" y="6039.991388929164" type="line"/>
+      <point x="3937.1886210536586" y="6039.991388929164"/>
+      <point x="3515.600834233396" y="5678.353053305722"/>
+      <point x="3441.6386668717446" y="5232.184513350818" type="curve"/>
+      <point x="2574.2899589538574" y="0.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>L</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>L</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

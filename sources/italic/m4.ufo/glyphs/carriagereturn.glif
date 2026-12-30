@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="carriagereturn" format="2">
+  <advance width="8452"/>
+  <unicode hex="21B5"/>
+  <outline>
+    <contour>
+      <point x="2708.0" y="472.0" type="line"/>
+      <point x="2708.0" y="472.0"/>
+      <point x="2708.0" y="472.0"/>
+      <point x="2708.0" y="472.0" type="curve"/>
+      <point x="3412.0" y="4744.0" type="line"/>
+      <point x="3412.0" y="4744.0"/>
+      <point x="3412.0" y="4744.0"/>
+      <point x="3412.0" y="4744.0" type="curve"/>
+      <point x="868.0" y="2608.0" type="line"/>
+      <point x="868.0" y="2608.0"/>
+      <point x="868.0" y="2608.0"/>
+      <point x="868.0" y="2608.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="7580.0" y="2000.0" type="line"/>
+      <point x="7788.0" y="3208.0" type="line"/>
+      <point x="2436.0" y="3208.0" type="line"/>
+      <point x="2236.0" y="2000.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="7068.0" y="5960.0" type="line"/>
+      <point x="7068.0" y="5960.0"/>
+      <point x="7068.0" y="5960.0"/>
+      <point x="7068.0" y="5960.0" type="curve"/>
+      <point x="6412.0" y="2000.0" type="line"/>
+      <point x="7604.0" y="2000.0" type="line"/>
+      <point x="7604.0" y="2000.0"/>
+      <point x="7604.0" y="2000.0"/>
+      <point x="7604.0" y="2000.0" type="curve"/>
+      <point x="8260.0" y="5960.0" type="line"/>
+      <point x="8260.0" y="5960.0"/>
+      <point x="8260.0" y="5960.0"/>
+      <point x="8260.0" y="5960.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

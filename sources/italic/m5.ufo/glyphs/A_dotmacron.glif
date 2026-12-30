@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Adotmacron" format="2">
+  <advance width="6264"/>
+  <unicode hex="01E0"/>
+  <anchor x="2788.383318424225" y="0" name="bottom"/>
+  <anchor x="5916.383318424225" y="0" name="ogonek"/>
+  <anchor x="2364.383318424225" y="5960" name="tonos"/>
+  <anchor x="4368.383318424225" y="8969.6" name="top"/>
+  <outline>
+    <component base="A"/>
+    <component base="dotmacroncomb.uc" xOffset="2228.383318424225" yOffset="1736.0"/>
+  </outline>
+</glyph>

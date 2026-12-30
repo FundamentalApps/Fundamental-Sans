@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="twothirds" format="2">
+  <advance width="7168"/>
+  <unicode hex="2154"/>
+  <anchor x="1692.0" y="4236" name="cross"/>
+  <anchor x="5768.0" y="3068" name="top"/>
+  <outline>
+    <component base="two.numr"/>
+    <component base="fraction" xOffset="3176"/>
+    <component base="three.dnom" xOffset="4320.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>three.dnom</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

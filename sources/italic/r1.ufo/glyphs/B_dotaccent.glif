@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Bdotaccent" format="2">
+  <advance width="5272"/>
+  <unicode hex="1E02"/>
+  <anchor x="2196.843475341797" y="0" name="bottom"/>
+  <anchor x="912.8434753417969" y="1560" name="cross"/>
+  <anchor x="3344.843475341797" y="7392" name="top"/>
+  <anchor x="1456.8434753417969" y="5960" name="topl"/>
+  <outline>
+    <component base="B"/>
+    <component base="dotaccentcomb" xOffset="2260.843475341797" yOffset="1692.0"/>
+  </outline>
+</glyph>

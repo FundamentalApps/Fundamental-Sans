@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotadieresistonos" format="2">
+  <advance width="2260"/>
+  <unicode hex="0390"/>
+  <anchor x="1368.0" y="4472" name="top"/>
+  <outline>
+    <component base="iota" xOffset="64.06165539223014"/>
+    <component base="dieresistonos_narrow" xOffset="-1116.0"/>
+  </outline>
+</glyph>

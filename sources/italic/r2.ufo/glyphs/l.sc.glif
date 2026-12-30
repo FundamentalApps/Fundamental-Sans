@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l.sc" format="2">
+  <advance width="3204"/>
+  <unicode hex="029F"/>
+  <anchor x="1559.93834460777" y="0" name="bottom"/>
+  <anchor x="1255.93834460777" y="2236" name="cross"/>
+  <anchor x="1947.93834460777" y="2444" name="dot"/>
+  <anchor x="2383.93834460777" y="4472" name="raccent"/>
+  <anchor x="1299.93834460777" y="4472" name="top"/>
+  <outline>
+    <contour>
+      <point x="2621.279665711788" y="0.0" type="line"/>
+      <point x="2790.5358098699503" y="0.0"/>
+      <point x="2950.3896872708874" y="137.4022170982814"/>
+      <point x="2978.045856042329" y="306.6579699795029" type="curve"/>
+      <point x="2978.045856042329" y="306.6579699795029" type="line"/>
+      <point x="3005.61805327726" y="475.39981705728087"/>
+      <point x="2891.3378458796146" y="612.0"/>
+      <point x="2722.5956087129175" y="612.0" type="curve"/>
+      <point x="1019.9383446077699" y="612.0" type="line"/>
+      <point x="1616.1128147604327" y="4207.6772731082465" type="line"/>
+      <point x="1649.0801470207048" y="4406.511495803012"/>
+      <point x="1514.5960967115725" y="4567.725288998895"/>
+      <point x="1315.7618675936005" y="4567.725288998895" type="curve"/>
+      <point x="1315.7618675936008" y="4567.725288998895" type="line"/>
+      <point x="1116.952846197037" y="4567.725288998895"/>
+      <point x="929.1082063508372" y="4406.550840155402"/>
+      <point x="896.210470344315" y="4207.7418193159865" type="curve"/>
+      <point x="259.44367868691234" y="359.6052081107095" type="line"/>
+      <point x="226.57906953852512" y="160.9963809328882"/>
+      <point x="360.9347259918396" y="0.0"/>
+      <point x="559.5435537262489" y="0.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="heartWhiteSuit" format="2">
+  <advance width="8376"/>
+  <unicode hex="2661"/>
+  <outline>
+    <contour>
+      <point x="7288.0" y="2896.0" type="line"/>
+      <point x="8124.0" y="3612.0"/>
+      <point x="8316.0" y="4796.0"/>
+      <point x="7720.0" y="5496.0" type="curve"/>
+      <point x="7108.0" y="6208.0"/>
+      <point x="5968.0" y="6204.0"/>
+      <point x="5128.0" y="5496.0" type="curve"/>
+      <point x="4664.0" y="5112.0" type="line"/>
+      <point x="4336.0" y="5496.0" type="line"/>
+      <point x="3716.0" y="6204.0"/>
+      <point x="2584.0" y="6208.0"/>
+      <point x="1736.0" y="5496.0" type="curve"/>
+      <point x="912.0" y="4796.0"/>
+      <point x="708.0" y="3612.0"/>
+      <point x="1312.0" y="2896.0" type="curve"/>
+      <point x="3808.0" y="-96.0" type="line"/>
+      <point x="3808.0" y="-96.0"/>
+      <point x="3808.0" y="-96.0"/>
+      <point x="3808.0" y="-96.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2272.0" y="3720.0" type="line"/>
+      <point x="2052.0" y="3980.0"/>
+      <point x="2124.0" y="4416.0"/>
+      <point x="2424.0" y="4664.0" type="curve"/>
+      <point x="2736.0" y="4932.0"/>
+      <point x="3148.0" y="4932.0"/>
+      <point x="3384.0" y="4664.0" type="curve"/>
+      <point x="4400.0" y="3488.0" type="line"/>
+      <point x="4400.0" y="3488.0"/>
+      <point x="4400.0" y="3488.0"/>
+      <point x="4400.0" y="3488.0" type="curve"/>
+      <point x="5792.0" y="4664.0" type="line"/>
+      <point x="6120.0" y="4932.0"/>
+      <point x="6540.0" y="4932.0"/>
+      <point x="6768.0" y="4664.0" type="curve"/>
+      <point x="6976.0" y="4416.0"/>
+      <point x="6900.0" y="3980.0"/>
+      <point x="6600.0" y="3720.0" type="curve"/>
+      <point x="4080.0" y="1552.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

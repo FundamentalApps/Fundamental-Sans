@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.zeroslash" format="2">
+  <advance width="5984"/>
+  <anchor x="2992" y="2980" name="_center"/>
+  <outline>
+    <contour>
+      <point x="4400.0" y="5096.0" type="line"/>
+      <point x="4400.0" y="5096.0"/>
+      <point x="4400.0" y="5096.0"/>
+      <point x="4400.0" y="5096.0" type="curve"/>
+      <point x="3848.0" y="5304.0" type="line"/>
+      <point x="3848.0" y="5304.0"/>
+      <point x="3848.0" y="5304.0"/>
+      <point x="3848.0" y="5304.0" type="curve"/>
+      <point x="1584.0" y="904.0" type="line"/>
+      <point x="1584.0" y="904.0"/>
+      <point x="1584.0" y="904.0"/>
+      <point x="1584.0" y="904.0" type="curve"/>
+      <point x="2104.0" y="672.0" type="line"/>
+      <point x="2104.0" y="672.0"/>
+      <point x="2104.0" y="672.0"/>
+      <point x="2104.0" y="672.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

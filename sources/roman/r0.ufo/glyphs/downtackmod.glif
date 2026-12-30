@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="downtackmod" format="2">
+  <advance width="2664"/>
+  <unicode hex="02D5"/>
+  <outline>
+    <contour>
+      <point x="1872.0" y="1800.0" type="line"/>
+      <point x="1925.0193359837563" y="1800.0"/>
+      <point x="1968.0" y="1842.9806640162437"/>
+      <point x="1968.0" y="1896.0" type="curve"/>
+      <point x="1968.0" y="1896.0" type="line"/>
+      <point x="1968.0" y="1949.0193359837563"/>
+      <point x="1925.0193359837563" y="1992.0"/>
+      <point x="1872.0" y="1992.0" type="curve"/>
+      <point x="792.0" y="1992.0" type="line"/>
+      <point x="738.9806640162438" y="1992.0"/>
+      <point x="696.0" y="1949.0193359837563"/>
+      <point x="696.0" y="1896.0" type="curve"/>
+      <point x="696.0" y="1896.0" type="line"/>
+      <point x="696.0" y="1842.9806640162437"/>
+      <point x="738.9806640162438" y="1800.0"/>
+      <point x="792.0" y="1800.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1332.0" y="672.0" type="line"/>
+      <point x="1382.810196984433" y="672.0"/>
+      <point x="1424.0" y="713.189803015567"/>
+      <point x="1424.0" y="764.0" type="curve"/>
+      <point x="1424.0" y="1992.0" type="line"/>
+      <point x="1240.0" y="1992.0" type="line"/>
+      <point x="1240.0" y="764.0" type="line"/>
+      <point x="1240.0" y="713.189803015567"/>
+      <point x="1281.189803015567" y="672.0"/>
+      <point x="1332.0" y="672.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

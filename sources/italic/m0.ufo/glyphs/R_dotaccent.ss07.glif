@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rdotaccent.ss07" format="2">
+  <advance width="4896"/>
+  <unicode hex="E209"/>
+  <anchor x="2074.6934814453125" y="0" name="bottom"/>
+  <anchor x="3190.6934814453125" y="7224" name="top"/>
+  <outline>
+    <component base="R"/>
+    <component base="dotaccentcomb.ss07" xOffset="1866.6934814453125" yOffset="1488.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.A_frac" format="2">
+  <advance width="2596"/>
+  <anchor x="1300" y="3784" name="bottom"/>
+  <anchor x="2400" y="3784" name="ogonek"/>
+  <anchor x="1036" y="5960" name="tonos"/>
+  <anchor x="1300" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="384.0" y="3784.0" type="line"/>
+      <point x="384.0" y="3784.0"/>
+      <point x="384.0" y="3784.0"/>
+      <point x="384.0" y="3784.0" type="curve"/>
+      <point x="1080.0" y="5260.0" type="line"/>
+      <point x="1156.0" y="5420.0"/>
+      <point x="1236.0" y="5612.0"/>
+      <point x="1328.0" y="5876.0" type="curve"/>
+      <point x="1272.0" y="5876.0" type="line"/>
+      <point x="1376.0" y="5584.0"/>
+      <point x="1452.0" y="5404.0"/>
+      <point x="1520.0" y="5260.0" type="curve"/>
+      <point x="2212.0" y="3784.0" type="line"/>
+      <point x="2212.0" y="3784.0"/>
+      <point x="2212.0" y="3784.0"/>
+      <point x="2212.0" y="3784.0" type="curve"/>
+      <point x="2400.0" y="3784.0" type="line"/>
+      <point x="2400.0" y="3784.0"/>
+      <point x="2400.0" y="3784.0"/>
+      <point x="2400.0" y="3784.0" type="curve"/>
+      <point x="1408.0" y="5960.0" type="line"/>
+      <point x="1408.0" y="5960.0"/>
+      <point x="1408.0" y="5960.0"/>
+      <point x="1408.0" y="5960.0" type="curve"/>
+      <point x="1192.0" y="5960.0" type="line"/>
+      <point x="1192.0" y="5960.0"/>
+      <point x="1192.0" y="5960.0"/>
+      <point x="1192.0" y="5960.0" type="curve"/>
+      <point x="196.0" y="3784.0" type="line"/>
+      <point x="196.0" y="3784.0"/>
+      <point x="196.0" y="3784.0"/>
+      <point x="196.0" y="3784.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="640" y="4440" type="line"/>
+      <point x="1960" y="4440" type="line"/>
+      <point x="1960" y="4600" type="line"/>
+      <point x="640" y="4600" type="line"/>
+    </contour>
+  </outline>
+</glyph>

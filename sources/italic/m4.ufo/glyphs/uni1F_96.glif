@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F96" format="2">
+  <advance width="5368"/>
+  <unicode hex="1F96"/>
+  <anchor x="861.1272964477539" y="0" name="bottom"/>
+  <anchor x="3601.127296447754" y="7876.0" name="top"/>
+  <outline>
+    <component base="eta"/>
+    <component base="uni1FBE" xOffset="-15.582139933182361"/>
+    <component base="psiliperispomeni" xOffset="1053.127296447754"/>
+  </outline>
+</glyph>

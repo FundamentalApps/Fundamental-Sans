@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rcommaaccent.ss03" format="2">
+  <advance width="3296"/>
+  <unicode hex="EE80"/>
+  <anchor x="748.0326042175293" y="0" name="bottom"/>
+  <anchor x="1548.0326042175293" y="0" name="bottomr"/>
+  <anchor x="1100.0326042175293" y="2112" name="cross"/>
+  <anchor x="2168.0326042175293" y="4224" name="top"/>
+  <outline>
+    <component base="r"/>
+    <component base="commaaccent.ss03" xOffset="148.0326042175293"/>
+  </outline>
+</glyph>

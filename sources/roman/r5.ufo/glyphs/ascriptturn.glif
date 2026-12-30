@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ascriptturn" format="2">
+  <advance width="5172"/>
+  <unicode hex="0252"/>
+  <anchor x="2495.2240597823106" y="0" name="bottom"/>
+  <anchor x="264.52855682373047" y="0" name="bottomr"/>
+  <anchor x="264.52855682373047" y="0" name="ogonek"/>
+  <anchor x="2607.0495035692925" y="4224" name="top"/>
+  <anchor x="264.52855682373047" y="4224" name="topr"/>
+  <outline>
+    <component base="a.1" xScale="-1" xOffset="5172.909334545136"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

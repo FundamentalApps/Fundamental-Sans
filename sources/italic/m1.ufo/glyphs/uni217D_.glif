@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni217D" format="2">
+  <advance width="3648"/>
+  <unicode hex="217D"/>
+  <anchor x="1255.746904795239" y="0" name="bottom"/>
+  <anchor x="1255.746904795239" y="0" name="cedilla"/>
+  <anchor x="1603.7100819902078" y="2112" name="center"/>
+  <anchor x="1951.673259185176" y="4224" name="top"/>
+  <anchor x="3427.508795484557" y="2848" name="topr"/>
+  <outline>
+    <component base="c" xOffset="-592.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>c</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

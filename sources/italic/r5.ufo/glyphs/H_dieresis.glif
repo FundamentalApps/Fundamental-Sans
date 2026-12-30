@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hdieresis" format="2">
+  <advance width="5880"/>
+  <unicode hex="1E26"/>
+  <anchor x="2594.4084968566895" y="0" name="bottom"/>
+  <anchor x="770.4084968566895" y="0" name="cedilla"/>
+  <anchor x="5250.408496856689" y="0" name="cyrtic"/>
+  <anchor x="3586.4084968566895" y="0" name="lfthook"/>
+  <anchor x="5250.408496856689" y="0" name="right"/>
+  <anchor x="926.4084968566895" y="5960" name="tonos"/>
+  <anchor x="3870.4084968566895" y="7696" name="top"/>
+  <outline>
+    <component base="H"/>
+    <component base="dieresiscomb" xOffset="702.4084968566895" yOffset="1736.0"/>
+  </outline>
+</glyph>

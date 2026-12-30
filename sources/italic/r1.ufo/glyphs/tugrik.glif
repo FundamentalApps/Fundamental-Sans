@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tugrik" format="2">
+  <advance width="4796"/>
+  <unicode hex="20AE"/>
+  <anchor x="2044.6739463806152" y="0" name="bottom"/>
+  <anchor x="2140.6739463806152" y="0" name="bottomr"/>
+  <anchor x="2048.6739463806152" y="0" name="cedilla"/>
+  <anchor x="2552.6739463806152" y="3072" name="cross"/>
+  <anchor x="2140.6739463806152" y="0" name="cyrtic"/>
+  <anchor x="2092.6739463806152" y="0" name="right"/>
+  <anchor x="3032.6739463806152" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="1041.0272263082607" y="3093.685739904306" type="line"/>
+      <point x="1006.3286696569307" y="3080.5823841079796"/>
+      <point x="979.7989904883648" y="3049.030465986933"/>
+      <point x="973.9927385766659" y="3013.9611923606008" type="curve"/>
+      <point x="973.9927385766659" y="3013.9611923606008" type="line"/>
+      <point x="963.9694245759416" y="2953.4212180915197"/>
+      <point x="1018.0046584203753" y="2911.852377437"/>
+      <point x="1078.0314997475016" y="2933.9250682002985" type="curve"/>
+      <point x="3909.673958313412" y="3975.1587389766155" type="line"/>
+      <point x="3950.4200837087687" y="3990.14164671872"/>
+      <point x="3981.706410311498" y="4027.0390438778163"/>
+      <point x="3988.5098230289786" y="4068.13348311092" type="curve"/>
+      <point x="3988.5098230289786" y="4068.13348311092" type="line"/>
+      <point x="4000.2217234041555" y="4138.876505511319"/>
+      <point x="3936.6817236645807" y="4187.183418305234"/>
+      <point x="3866.6865251232684" y="4160.750849373403" type="curve"/>
+    </contour>
+    <contour>
+      <point x="834.3180465342238" y="1845.6475309784446" type="line"/>
+      <point x="799.6807656023032" y="1832.5673149790027"/>
+      <point x="773.1981662581211" y="1801.0707963710133"/>
+      <point x="767.4029288925874" y="1766.0634531255046" type="curve"/>
+      <point x="767.4029288925874" y="1766.0634531255046" type="line"/>
+      <point x="757.3841738886975" y="1705.5430683350996"/>
+      <point x="811.4876250743237" y="1664.045658559667"/>
+      <point x="871.4637862146226" y="1686.2486549334333" type="curve"/>
+      <point x="3707.044922094711" y="2735.972353157314" type="line"/>
+      <point x="3746.209830405787" y="2750.4710856649776"/>
+      <point x="3776.24958970142" y="2785.973681770662"/>
+      <point x="3782.7917178174835" y="2825.493972434614" type="curve"/>
+      <point x="3782.7917178174835" y="2825.493972434614" type="line"/>
+      <point x="3794.077961968261" y="2893.672956616822"/>
+      <point x="3732.8406135079686" y="2940.228290068387"/>
+      <point x="3665.38234875749" y="2914.7537536687755" type="curve"/>
+    </contour>
+    <component base="T"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>T</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

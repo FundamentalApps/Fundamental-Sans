@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i.ss07" format="2">
+  <advance width="2464"/>
+  <unicode hex="E23F"/>
+  <anchor x="1244.9590492248535" y="0" name="bottom"/>
+  <anchor x="1220.9590492248535" y="2440" name="cross"/>
+  <anchor x="2036.9590492248535" y="0" name="ogonek"/>
+  <anchor x="1228.9590492248535" y="6344" name="top"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="dotaccentcomb.ss07" xOffset="-111.04095077514648"/>
+  </outline>
+</glyph>

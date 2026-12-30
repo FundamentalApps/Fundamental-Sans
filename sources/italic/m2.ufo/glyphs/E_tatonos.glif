@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etatonos" format="2">
+  <advance width="7016"/>
+  <unicode hex="0389"/>
+  <anchor x="3689.801742553711" y="0" name="bottom"/>
+  <anchor x="1757.801742553711" y="0" name="cedilla"/>
+  <anchor x="6017.801742553711" y="0" name="cyrtic"/>
+  <anchor x="5257.801742553711" y="0" name="lfthook"/>
+  <anchor x="6017.801742553711" y="0" name="right"/>
+  <anchor x="2357.801742553711" y="5960" name="tonos"/>
+  <anchor x="4677.801742553711" y="5960" name="top"/>
+  <outline>
+    <component base="H" xOffset="1132.0"/>
+    <component base="tonos" xOffset="-296.0" yOffset="-272.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>H</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

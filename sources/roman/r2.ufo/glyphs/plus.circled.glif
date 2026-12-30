@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plus.circled" format="2">
+  <advance width="11384"/>
+  <unicode hex="2295"/>
+  <outline>
+    <contour>
+      <point x="5692.0" y="200.96190858713916" type="line"/>
+      <point x="5870.940258945177" y="200.96190858713916"/>
+      <point x="6016.0" y="346.02164964196203"/>
+      <point x="6016.0" y="524.9619085871391" type="curve"/>
+      <point x="6016.0" y="5435.038091412861" type="line"/>
+      <point x="6016.0" y="5613.978350358038"/>
+      <point x="5870.940258945177" y="5759.038091412861"/>
+      <point x="5692.0" y="5759.038091412861" type="curve"/>
+      <point x="5692.0" y="5759.038091412861" type="line"/>
+      <point x="5513.059741054823" y="5759.038091412861"/>
+      <point x="5368.0" y="5613.978350358038"/>
+      <point x="5368.0" y="5435.038091412861" type="curve"/>
+      <point x="5368.0" y="524.9619085871392" type="line"/>
+      <point x="5368.0" y="346.0216496419621"/>
+      <point x="5513.059741054823" y="200.96190858713916"/>
+      <point x="5692.0" y="200.96190858713916" type="curve"/>
+    </contour>
+    <contour>
+      <point x="8076.0" y="2676.0" type="line"/>
+      <point x="8243.894563948561" y="2676.0"/>
+      <point x="8380.0" y="2812.1054360514386"/>
+      <point x="8380.0" y="2980.0" type="curve"/>
+      <point x="8380.0" y="2980.0" type="line"/>
+      <point x="8380.0" y="3147.8945639485614"/>
+      <point x="8243.894563948561" y="3284.0"/>
+      <point x="8076.0" y="3284.0" type="curve"/>
+      <point x="3308.0" y="3284.0" type="line"/>
+      <point x="3140.1054360514386" y="3284.0"/>
+      <point x="3004.0" y="3147.8945639485614"/>
+      <point x="3004.0" y="2980.0" type="curve"/>
+      <point x="3004.0" y="2980.0" type="line"/>
+      <point x="3004.0" y="2812.1054360514386"/>
+      <point x="3140.1054360514386" y="2676.0"/>
+      <point x="3308.0" y="2676.0" type="curve"/>
+    </contour>
+    <component base="largeCircle"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CPP</string>
+    </dict>
+  </lib>
+</glyph>

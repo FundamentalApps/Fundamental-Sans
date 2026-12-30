@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t.sc" format="2">
+  <advance width="3008"/>
+  <unicode hex="1D1B"/>
+  <anchor x="1527.4867248535156" y="0" name="cyrtic"/>
+  <anchor x="2175.4867248535156" y="4472" name="top"/>
+  <outline>
+    <contour>
+      <point x="1419.7495951804008" y="-95.31188141005157" type="line"/>
+      <point x="1470.553287654408" y="-95.31188141005157"/>
+      <point x="1518.554568530641" y="-54.097579537409054"/>
+      <point x="1526.9465287363296" y="-3.2716962577602544" type="curve"/>
+      <point x="2235.4867248535156" y="4288.0" type="line"/>
+      <point x="3660.253005585482" y="4288.0" type="line"/>
+      <point x="3710.7629612224932" y="4288.0"/>
+      <point x="3758.56887080482" y="4328.722339220001"/>
+      <point x="3767.352903662302" y="4379.230528150523" type="curve"/>
+      <point x="3767.352903662302" y="4379.230528150523" type="line"/>
+      <point x="3776.2414551650845" y="4430.33969929152"/>
+      <point x="3741.8249669254214" y="4472.0"/>
+      <point x="3690.7140080564095" y="4472.0" type="curve"/>
+      <point x="658.7204441215496" y="4472.0" type="line"/>
+      <point x="608.2104884845382" y="4472.0"/>
+      <point x="560.4045789022111" y="4431.277660779999"/>
+      <point x="551.620546044729" y="4380.769471849477" type="curve"/>
+      <point x="551.620546044729" y="4380.769471849477" type="line"/>
+      <point x="542.731994541947" y="4329.66030070848"/>
+      <point x="577.1484827816097" y="4288.0"/>
+      <point x="628.2594416506219" y="4288.0" type="curve"/>
+      <point x="2051.4867248535156" y="4288.0" type="line"/>
+      <point x="1342.9332528380135" y="-3.3521016984086316" type="line"/>
+      <point x="1334.5464771930187" y="-54.14658470086294"/>
+      <point x="1368.9328962835662" y="-95.31188141005157"/>
+      <point x="1419.7495951804008" y="-95.31188141005157" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

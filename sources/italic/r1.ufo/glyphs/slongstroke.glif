@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slongstroke" format="2">
+  <advance width="2200"/>
+  <unicode hex="EE12"/>
+  <anchor x="1156.0" y="2980" name="cross"/>
+  <anchor x="2088.0" y="5960" name="top"/>
+  <outline>
+    <component base="_part.f_base"/>
+    <component base="slashshort.lc" xOffset="232.0" yOffset="-92.0"/>
+  </outline>
+</glyph>

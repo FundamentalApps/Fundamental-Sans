@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ddotbelow.ss07" format="2">
+  <advance width="5420"/>
+  <unicode hex="E235"/>
+  <anchor x="2416.748700880629" y="0" name="bottom"/>
+  <anchor x="4623.896016236917" y="0" name="bottomr"/>
+  <anchor x="4359.896016236917" y="5216" name="cross"/>
+  <anchor x="6083.896016236916" y="5960" name="raccent"/>
+  <anchor x="2386.731787421359" y="5216" name="top"/>
+  <anchor x="5611.896016236916" y="5960" name="topbar"/>
+  <outline>
+    <component base="d"/>
+    <component base="dotbelow.ss07" xOffset="1444.2810690722677"/>
+  </outline>
+</glyph>

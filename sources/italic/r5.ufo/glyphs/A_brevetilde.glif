@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abrevetilde" format="2">
+  <advance width="6304"/>
+  <unicode hex="1EB4"/>
+  <anchor x="2808.383318424225" y="0.0" name="bottom"/>
+  <anchor x="5936.383318424225" y="0.0" name="ogonek"/>
+  <anchor x="2384.383318424225" y="5960.0" name="tonos"/>
+  <anchor x="4316.383318424225" y="9128.0" name="top"/>
+  <outline>
+    <component base="A"/>
+    <component base="brevetildecomb.cn" xOffset="1504.3833184242246" yOffset="1736.0"/>
+  </outline>
+</glyph>

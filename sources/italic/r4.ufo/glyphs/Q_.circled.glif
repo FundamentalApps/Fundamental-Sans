@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Q.circled" format="2">
+  <advance width="11388"/>
+  <unicode hex="24C6"/>
+  <anchor x="5276.0" y="180" name="bottom"/>
+  <anchor x="5772.0" y="3160" name="center"/>
+  <anchor x="8708.0" y="3748" name="ogonek"/>
+  <anchor x="3856.0" y="6140" name="tonos"/>
+  <anchor x="6264.0" y="6140" name="top"/>
+  <anchor x="6276.0" y="6220" name="tophorn"/>
+  <outline>
+    <component base="largeCircle"/>
+    <component base="Q" xScale="0.95033" yScale="0.95033" xOffset="2503.5832" yOffset="319.08795"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>Q</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

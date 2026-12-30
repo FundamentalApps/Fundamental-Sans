@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F56" format="2">
+  <advance width="4784"/>
+  <unicode hex="1F56"/>
+  <anchor x="2392.0" y="0" name="bottom"/>
+  <anchor x="3992.0" y="1472" name="ogonek"/>
+  <anchor x="2380.0" y="7352" name="top"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="psiliperispomeni" xOffset="1268.0"/>
+  </outline>
+</glyph>

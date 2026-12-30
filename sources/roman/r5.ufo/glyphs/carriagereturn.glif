@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="carriagereturn" format="2">
+  <advance width="8328"/>
+  <unicode hex="21B5"/>
+  <outline>
+    <contour>
+      <point x="2116.0232692441177" y="1271.0284201161335" type="line"/>
+      <point x="2422.0136819653726" y="972.855280712575"/>
+      <point x="2936.0" y="1189.6614434010412"/>
+      <point x="2936.0" y="1616.9053476748152" type="curve"/>
+      <point x="2936.0" y="3599.094652325185" type="line"/>
+      <point x="2936.0" y="4026.3385565989593"/>
+      <point x="2422.0136819653726" y="4243.144719287425"/>
+      <point x="2116.0232692441177" y="3944.9715798838665" type="curve"/>
+      <point x="1182.043767418273" y="3034.852868250653" type="line"/>
+      <point x="941.9742580407759" y="2800.916521521486"/>
+      <point x="941.9742580407759" y="2415.083478478514"/>
+      <point x="1182.043767418273" y="2181.147131749347" type="curve"/>
+    </contour>
+    <contour>
+      <point x="6844.8" y="2000.0" type="line"/>
+      <point x="6844.8" y="3208.0" type="line"/>
+      <point x="2216.0" y="3208.0" type="line"/>
+      <point x="2216.0" y="2000.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="6988.0" y="6031.52" type="line"/>
+      <point x="6658.838289100847" y="6031.52"/>
+      <point x="6392.0" y="5764.681710899154"/>
+      <point x="6392.0" y="5435.52" type="curve"/>
+      <point x="6392.0" y="2000.0" type="line"/>
+      <point x="6988.0" y="2000.0" type="line"/>
+      <point x="7317.161710899153" y="2000.0"/>
+      <point x="7584.0" y="2266.838289100847"/>
+      <point x="7584.0" y="2596.0" type="curve"/>
+      <point x="7584.0" y="5435.52" type="line"/>
+      <point x="7584.0" y="5764.681710899154"/>
+      <point x="7317.161710899153" y="6031.52"/>
+      <point x="6988.0" y="6031.52" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

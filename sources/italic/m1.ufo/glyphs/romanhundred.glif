@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="romanhundred" format="2">
+  <advance width="5596"/>
+  <unicode hex="216D"/>
+  <anchor x="2598.717789470574" y="0" name="cedilla"/>
+  <anchor x="3065.0436863115774" y="2980" name="center"/>
+  <anchor x="3582.5412591531754" y="5960" name="top"/>
+  <anchor x="5617.434549628073" y="4096" name="topr"/>
+  <outline>
+    <component base="C"/>
+  </outline>
+</glyph>

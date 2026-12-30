@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2071.ccmp" format="2">
+  <advance width="768"/>
+  <unicode hex="E0F4"/>
+  <outline>
+    <contour>
+      <point x="384.0" y="5520.0" type="line"/>
+      <point x="330.98066401624385" y="5520.0"/>
+      <point x="288.0" y="5477.019335983756"/>
+      <point x="288.0" y="5424.0" type="curve"/>
+      <point x="288.0" y="2248.0" type="line"/>
+      <point x="288.0" y="2194.9806640162437"/>
+      <point x="330.98066401624385" y="2152.0"/>
+      <point x="384.0" y="2152.0" type="curve"/>
+      <point x="384.0" y="2152.0" type="line"/>
+      <point x="437.01933598375615" y="2152.0"/>
+      <point x="480.0" y="2194.9806640162437"/>
+      <point x="480.0" y="2248.0" type="curve"/>
+      <point x="480.0" y="5424.0" type="line"/>
+      <point x="480.0" y="5477.019335983756"/>
+      <point x="437.01933598375615" y="5520.0"/>
+      <point x="384.0" y="5520.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

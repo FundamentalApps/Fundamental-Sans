@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ercyrillic" format="2">
+  <advance width="5212"/>
+  <unicode hex="0440"/>
+  <anchor x="1102.0301055908203" y="-1672" name="bottom"/>
+  <anchor x="1102.0301055908203" y="-648" name="cross"/>
+  <anchor x="2585.513128846634" y="4224" name="top"/>
+  <anchor x="1902.0301055908203" y="4224" name="topr"/>
+  <outline>
+    <component base="p"/>
+  </outline>
+</glyph>

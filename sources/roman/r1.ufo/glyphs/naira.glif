@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="naira" format="2">
+  <advance width="6220"/>
+  <unicode hex="20A6"/>
+  <anchor x="3084.0652618408203" y="0" name="bottom"/>
+  <anchor x="852.0652618408203" y="0" name="lfthook"/>
+  <anchor x="5316.06526184082" y="0" name="lfthook2"/>
+  <anchor x="3084.0652618408203" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="216.0652618408203" y="3816.0" type="line"/>
+      <point x="165.25506485638732" y="3816.0"/>
+      <point x="124.06526184082031" y="3774.810196984433"/>
+      <point x="124.06526184082031" y="3724.0" type="curve"/>
+      <point x="124.06526184082031" y="3724.0" type="line"/>
+      <point x="124.06526184082031" y="3673.189803015567"/>
+      <point x="165.25506485638732" y="3632.0"/>
+      <point x="216.0652618408203" y="3632.0" type="curve"/>
+      <point x="5960.06526184082" y="3632.0" type="line"/>
+      <point x="6010.875458825253" y="3632.0"/>
+      <point x="6052.06526184082" y="3673.189803015567"/>
+      <point x="6052.06526184082" y="3724.0" type="curve"/>
+      <point x="6052.06526184082" y="3724.0" type="line"/>
+      <point x="6052.06526184082" y="3774.810196984433"/>
+      <point x="6010.875458825253" y="3816.0"/>
+      <point x="5960.06526184082" y="3816.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="216.0652618408203" y="2328.0" type="line"/>
+      <point x="165.25506485638732" y="2328.0"/>
+      <point x="124.06526184082031" y="2286.810196984433"/>
+      <point x="124.06526184082031" y="2236.0" type="curve"/>
+      <point x="124.06526184082031" y="2236.0" type="line"/>
+      <point x="124.06526184082031" y="2185.189803015567"/>
+      <point x="165.25506485638732" y="2144.0"/>
+      <point x="216.0652618408203" y="2144.0" type="curve"/>
+      <point x="5960.06526184082" y="2144.0" type="line"/>
+      <point x="6010.875458825253" y="2144.0"/>
+      <point x="6052.06526184082" y="2185.189803015567"/>
+      <point x="6052.06526184082" y="2236.0" type="curve"/>
+      <point x="6052.06526184082" y="2236.0" type="line"/>
+      <point x="6052.06526184082" y="2286.810196984433"/>
+      <point x="6010.875458825253" y="2328.0"/>
+      <point x="5960.06526184082" y="2328.0" type="curve"/>
+    </contour>
+    <component base="N" xOffset="48"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>N</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

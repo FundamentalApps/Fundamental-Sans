@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.lambdabar" format="2">
+  <advance width="4920"/>
+  <anchor x="1828" y="4996" name="_bar"/>
+  <outline>
+    <contour>
+      <point x="2600.0" y="5256.0" type="line"/>
+      <point x="2600.0" y="5256.0"/>
+      <point x="2600.0" y="5256.0"/>
+      <point x="2600.0" y="5256.0" type="curve"/>
+      <point x="2600.0" y="5456.0" type="line"/>
+      <point x="2600.0" y="5456.0"/>
+      <point x="2600.0" y="5456.0"/>
+      <point x="2600.0" y="5456.0" type="curve"/>
+      <point x="1024.0" y="4712.0" type="line"/>
+      <point x="1024.0" y="4712.0"/>
+      <point x="1024.0" y="4712.0"/>
+      <point x="1024.0" y="4712.0" type="curve"/>
+      <point x="1024.0" y="4512.0" type="line"/>
+      <point x="1024.0" y="4512.0"/>
+      <point x="1024.0" y="4512.0"/>
+      <point x="1024.0" y="4512.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

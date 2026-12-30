@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yacute" format="2">
+  <advance width="5480"/>
+  <unicode hex="00DD"/>
+  <anchor x="2382.699701309204" y="0" name="bottom"/>
+  <anchor x="2638.699701309204" y="1552" name="cross"/>
+  <anchor x="2762.699701309204" y="0" name="ogonek"/>
+  <anchor x="798.6997013092041" y="5960" name="tonos"/>
+  <anchor x="3666.699701309204" y="7720" name="top"/>
+  <outline>
+    <component base="Y"/>
+    <component base="acutecomb" xOffset="2494.699701309204" yOffset="1488.0"/>
+  </outline>
+</glyph>

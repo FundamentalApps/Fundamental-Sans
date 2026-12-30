@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pecyrillicturn" format="2">
+  <advance width="4648"/>
+  <unicode hex="EED3"/>
+  <anchor x="4064.6618041992188" y="0" name="cyrtic"/>
+  <anchor x="2288.6618041992188" y="0" name="cyrtic_center"/>
+  <outline>
+    <contour>
+      <point x="3704.6618041992188" y="0.0" type="line"/>
+      <point x="3903.4843141383044" y="0.0"/>
+      <point x="4064.6618041992188" y="161.1774900609143"/>
+      <point x="4064.6618041992188" y="359.99999999999994" type="curve"/>
+      <point x="4064.6618041992188" y="4206.0" type="line"/>
+      <point x="4064.6618041992188" y="4405.927079438748"/>
+      <point x="3902.588883637966" y="4568.0"/>
+      <point x="3702.6618041992188" y="4568.0" type="curve"/>
+      <point x="3702.6618041992188" y="4568.0" type="line"/>
+      <point x="3502.7347247604716" y="4568.0"/>
+      <point x="3340.6618041992188" y="4405.927079438748"/>
+      <point x="3340.6618041992188" y="4206.0" type="curve"/>
+      <point x="3340.6618041992188" y="664.0" type="line"/>
+      <point x="1232.6618041992188" y="664.0" type="line"/>
+      <point x="1232.6618041992188" y="4208.0" type="line"/>
+      <point x="1232.6618041992188" y="4406.822509939086"/>
+      <point x="1071.4843141383044" y="4568.0"/>
+      <point x="872.6618041992188" y="4568.0" type="curve"/>
+      <point x="872.6618041992188" y="4568.0" type="line"/>
+      <point x="673.8392942601331" y="4568.0"/>
+      <point x="512.6618041992188" y="4406.822509939086"/>
+      <point x="512.6618041992188" y="4208.0" type="curve"/>
+      <point x="512.6618041992188" y="359.99999999999994" type="line"/>
+      <point x="512.6618041992188" y="161.1774900609143"/>
+      <point x="673.8392942601331" y="0.0"/>
+      <point x="872.6618041992188" y="0.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>cyrillic</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="franc" format="2">
+  <advance width="4480"/>
+  <unicode hex="20A3"/>
+  <anchor x="896.0652618408203" y="0" name="bottom"/>
+  <anchor x="896.0652618408203" y="1640" name="cross"/>
+  <anchor x="804.0652618408203" y="0" name="lfthook"/>
+  <anchor x="2532.0652618408203" y="5960" name="top"/>
+  <outline>
+    <component base="F"/>
+    <component base="_part.crossbar_compact" xOffset="-83.93473815917969" yOffset="-1340"/>
+  </outline>
+</glyph>

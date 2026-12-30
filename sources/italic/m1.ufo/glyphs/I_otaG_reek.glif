@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="IotaGreek" format="2">
+  <advance width="1868"/>
+  <unicode hex="0399"/>
+  <anchor x="564.8434753417969" y="0" name="bottom"/>
+  <anchor x="1072.8434753417969" y="3072" name="cross"/>
+  <anchor x="656.8434753417969" y="0" name="ogonek"/>
+  <anchor x="688.8434753417969" y="0" name="right"/>
+  <anchor x="1460.8434753417969" y="5960" name="tonos"/>
+  <anchor x="1552.8434753417969" y="5960" name="top"/>
+  <outline>
+    <component base="I"/>
+  </outline>
+</glyph>

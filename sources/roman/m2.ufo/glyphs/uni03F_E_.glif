@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni03FE" format="2">
+  <advance width="6020"/>
+  <unicode hex="03FE"/>
+  <anchor x="3230.058654510193" y="-44" name="cedilla"/>
+  <anchor x="3225.744741514781" y="2980" name="center"/>
+  <anchor x="3234.372567505605" y="5960" name="top"/>
+  <anchor x="5716.109981689453" y="4084" name="topr"/>
+  <outline>
+    <component base="C"/>
+    <component base="period" xOffset="2069.4570666708796" yOffset="2492"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

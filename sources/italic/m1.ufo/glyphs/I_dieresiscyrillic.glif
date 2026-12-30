@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idieresiscyrillic" format="2">
+  <advance width="6060"/>
+  <unicode hex="04E4"/>
+  <anchor x="2684.716136932373" y="0" name="bottom"/>
+  <anchor x="4916.716136932373" y="0" name="cyrtic"/>
+  <anchor x="4916.716136932373" y="0" name="lfthook"/>
+  <anchor x="452.71613693237305" y="0" name="lfthook2"/>
+  <anchor x="3916.716136932373" y="7436" name="top"/>
+  <outline>
+    <component base="Ii-cy"/>
+    <component base="dieresiscomb" xOffset="1184.716136932373" yOffset="1736.0"/>
+  </outline>
+</glyph>

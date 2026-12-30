@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eta" format="2">
+  <advance width="6288"/>
+  <unicode hex="0397"/>
+  <anchor x="2726.2899589538574" y="0" name="bottom"/>
+  <anchor x="850.2899589538574" y="0" name="cedilla"/>
+  <anchor x="5414.289958953857" y="0" name="cyrtic"/>
+  <anchor x="3798.2899589538574" y="0" name="lfthook"/>
+  <anchor x="5414.289958953857" y="0" name="right"/>
+  <anchor x="1026.2899589538574" y="5960" name="tonos"/>
+  <anchor x="3714.2899589538574" y="5960" name="top"/>
+  <outline>
+    <component base="H"/>
+  </outline>
+</glyph>

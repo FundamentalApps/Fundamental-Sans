@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adblgrave" format="2">
+  <advance width="4624"/>
+  <unicode hex="0201"/>
+  <anchor x="2263.909019470215" y="0" name="bottom"/>
+  <anchor x="4335.909019470215" y="0" name="ogonek"/>
+  <anchor x="2271.909019470215" y="6028" name="top"/>
+  <outline>
+    <component base="a"/>
+    <component base="dblgravecmb" xOffset="-380.09098052978516"/>
+  </outline>
+</glyph>

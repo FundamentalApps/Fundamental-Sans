@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringacute.uc" format="2">
+  <advance width="3320"/>
+  <unicode hex="EECF"/>
+  <anchor x="2228.0" y="5662.0" name="_top"/>
+  <outline>
+    <contour>
+      <point x="3048.0" y="8036.0" type="line"/>
+      <point x="3048.0" y="8036.0"/>
+      <point x="3048.0" y="8036.0"/>
+      <point x="3048.0" y="8036.0" type="curve"/>
+      <point x="4072.0" y="8956.0" type="line"/>
+      <point x="4072.0" y="8956.0"/>
+      <point x="4072.0" y="8956.0"/>
+      <point x="4072.0" y="8956.0" type="curve"/>
+      <point x="2840.0" y="8956.0" type="line"/>
+      <point x="2840.0" y="8956.0"/>
+      <point x="2840.0" y="8956.0"/>
+      <point x="2840.0" y="8956.0" type="curve"/>
+      <point x="2104.0" y="8036.0" type="line"/>
+      <point x="2104.0" y="8036.0"/>
+      <point x="2104.0" y="8036.0"/>
+      <point x="2104.0" y="8036.0" type="curve"/>
+    </contour>
+    <component base="ringcomb.uc" yScale="0.95" xOffset="-136.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>ringcomb.uc</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

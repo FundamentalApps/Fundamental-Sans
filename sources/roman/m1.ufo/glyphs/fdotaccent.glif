@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fdotaccent" format="2">
+  <advance width="2120"/>
+  <unicode hex="1E1F"/>
+  <anchor x="962.8586349487305" y="0" name="bottom"/>
+  <anchor x="962.8586349487305" y="2980" name="cross"/>
+  <anchor x="1278.8586349487305" y="7436" name="top"/>
+  <outline>
+    <component base="f"/>
+    <component base="dotaccentcomb" xOffset="790.8586349487305" yOffset="1736"/>
+  </outline>
+</glyph>

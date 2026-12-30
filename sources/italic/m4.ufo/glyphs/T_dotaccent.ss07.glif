@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tdotaccent.ss07" format="2">
+  <advance width="5524"/>
+  <unicode hex="E210"/>
+  <anchor x="2408.6353397369385" y="0" name="bottom"/>
+  <anchor x="3216.6353397369385" y="0" name="bottomr"/>
+  <anchor x="2380.6353397369385" y="0" name="cedilla"/>
+  <anchor x="2848.6353397369385" y="2664" name="cross"/>
+  <anchor x="3216.6353397369385" y="0" name="cyrtic"/>
+  <anchor x="3020.6353397369385" y="0" name="right"/>
+  <anchor x="3708.6353397369385" y="7832" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="dotaccentcomb.ss07" xOffset="1688.6353397369385" yOffset="1488.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravesubcomb" format="2">
+  <advance width="8"/>
+  <unicode hex="EEB7"/>
+  <anchor x="-1704.0" y="-1952" name="_top"/>
+  <anchor x="-1396.0" y="-96" name="top"/>
+  <outline>
+    <component base="gravecomb" xOffset="-4144.0" yOffset="-6424.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>gravecomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

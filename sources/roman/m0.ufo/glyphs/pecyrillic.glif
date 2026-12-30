@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pecyrillic" format="2">
+  <advance width="4484"/>
+  <unicode hex="043F"/>
+  <anchor x="730.3834609985352" y="4472.0" name="cyrtic"/>
+  <anchor x="2290.383460998535" y="4472.0" name="cyrtic_center"/>
+  <outline>
+    <component base="pecyrillicturn" xScale="-1.0" yScale="-1.0" xOffset="4485.149559020996" yOffset="4472.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>pecyrillicturn</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

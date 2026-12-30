@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lacute" format="2">
+  <advance width="4280"/>
+  <unicode hex="0139"/>
+  <anchor x="2388.0652618408203" y="0" name="bottom"/>
+  <anchor x="1484.0652618408203" y="2980" name="cross"/>
+  <anchor x="2300.0652618408203" y="2992" name="dot"/>
+  <anchor x="2380.0652618408203" y="5960" name="raccent"/>
+  <anchor x="900.0652618408203" y="7696" name="top"/>
+  <outline>
+    <component base="L"/>
+    <component base="acutecomb" xOffset="380.0652618408203" yOffset="1736"/>
+  </outline>
+</glyph>

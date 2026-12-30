@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brokenbar" format="2">
+  <advance width="3128"/>
+  <unicode hex="00A6"/>
+  <outline>
+    <contour>
+      <point x="856.0" y="-496.96000000000004" type="line"/>
+      <point x="856.0" y="-887.9776028802019"/>
+      <point x="1172.9823971197982" y="-1204.96"/>
+      <point x="1564.0" y="-1204.96" type="curve"/>
+      <point x="1564.0" y="-1204.96" type="line"/>
+      <point x="1955.0176028802018" y="-1204.96"/>
+      <point x="2272.0" y="-887.9776028802019"/>
+      <point x="2272.0" y="-496.96000000000004" type="curve"/>
+      <point x="2272.0" y="1072.96" type="line"/>
+      <point x="2272.0" y="1463.9776028802019"/>
+      <point x="1955.0176028802018" y="1780.96"/>
+      <point x="1564.0" y="1780.96" type="curve"/>
+      <point x="1564.0" y="1780.96" type="line"/>
+      <point x="1172.9823971197982" y="1780.96"/>
+      <point x="856.0" y="1463.9776028802019"/>
+      <point x="856.0" y="1072.96" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1564.0" y="6044.96" type="line"/>
+      <point x="1172.9823971197982" y="6044.96"/>
+      <point x="856.0" y="5727.9776028802025"/>
+      <point x="856.0" y="5336.960000000001" type="curve"/>
+      <point x="856.0" y="3775.04" type="line"/>
+      <point x="856.0" y="3384.0223971197984"/>
+      <point x="1172.9823971197982" y="3067.04"/>
+      <point x="1564.0" y="3067.04" type="curve"/>
+      <point x="1564.0" y="3067.04" type="line"/>
+      <point x="1955.0176028802018" y="3067.04"/>
+      <point x="2272.0" y="3384.0223971197984"/>
+      <point x="2272.0" y="3775.04" type="curve"/>
+      <point x="2272.0" y="5336.960000000001" type="line"/>
+      <point x="2272.0" y="5727.9776028802025"/>
+      <point x="1955.0176028802018" y="6044.96"/>
+      <point x="1564.0" y="6044.96" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

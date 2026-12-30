@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="V.circled" format="2">
+  <advance width="11384"/>
+  <unicode hex="24CB"/>
+  <anchor x="5372.0" y="0.0" name="bottom"/>
+  <anchor x="6360.0" y="5960.0" name="top"/>
+  <outline>
+    <component base="largeCircle"/>
+    <component base="V" xOffset="2941.300298690796"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>V</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

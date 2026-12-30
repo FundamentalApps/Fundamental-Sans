@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tenroman" format="2">
+  <advance width="4156"/>
+  <unicode hex="2179"/>
+  <anchor x="1734.7370147705078" y="0.0" name="bottom"/>
+  <anchor x="3502.737014770508" y="0.0" name="cyrtic"/>
+  <anchor x="3030.737014770508" y="0.0" name="right"/>
+  <anchor x="2434.737014770508" y="4224.0" name="top"/>
+  <outline>
+    <component base="x" xOffset="-48.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>x</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

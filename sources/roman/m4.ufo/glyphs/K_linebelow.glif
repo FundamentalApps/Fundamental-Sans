@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Klinebelow" format="2">
+  <advance width="6208"/>
+  <unicode hex="1E34"/>
+  <anchor x="3039.5240440368652" y="0" name="bottom"/>
+  <anchor x="3039.5240440368652" y="5960" name="top"/>
+  <outline>
+    <component base="K"/>
+    <component base="macronsub" xOffset="1375.5240440368652"/>
+  </outline>
+</glyph>

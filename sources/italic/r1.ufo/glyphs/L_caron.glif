@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lcaron" format="2">
+  <advance width="4188"/>
+  <unicode hex="013D"/>
+  <anchor x="2056.843475341797" y="0" name="bottom"/>
+  <anchor x="1644.8434753417969" y="2980" name="cross"/>
+  <anchor x="2464.843475341797" y="2992" name="dot"/>
+  <anchor x="3036.843475341797" y="5960" name="raccent"/>
+  <anchor x="1556.8434753417969" y="5960" name="top"/>
+  <outline>
+    <component base="L"/>
+    <component base="commaaccentright.cn" xOffset="1628.8434753417969"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>L</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

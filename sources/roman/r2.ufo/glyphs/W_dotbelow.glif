@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Wdotbelow" format="2">
+  <advance width="8008"/>
+  <unicode hex="1E88"/>
+  <anchor x="4031.788619995117" y="0.0" name="bottom"/>
+  <anchor x="4031.788619995117" y="5960.0" name="top"/>
+  <outline>
+    <component base="W"/>
+    <component base="dotbelow" xOffset="3055.788619995117"/>
+  </outline>
+</glyph>

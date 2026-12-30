@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ghestrokecyrillic" format="2">
+  <advance width="3792"/>
+  <unicode hex="0493"/>
+  <anchor x="1477.127296447754" y="2236" name="cross"/>
+  <anchor x="1641.127296447754" y="0" name="cyrtic"/>
+  <anchor x="2445.127296447754" y="4472" name="top"/>
+  <outline>
+    <component base="ge-cy"/>
+    <component base="crossbar" xOffset="-726.8727035522461" yOffset="-744.0"/>
+  </outline>
+</glyph>

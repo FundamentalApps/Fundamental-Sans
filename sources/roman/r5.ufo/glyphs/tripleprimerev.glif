@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tripleprimerev" format="2">
+  <advance width="7396"/>
+  <unicode hex="2037"/>
+  <outline>
+    <component base="primerev"/>
+    <component base="primerev" xOffset="2465.0556291963403"/>
+    <component base="primerev" xOffset="4930.111258392681"/>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcircumflex" format="2">
+  <advance width="2428"/>
+  <unicode hex="0135"/>
+  <anchor x="1392.6826820373535" y="0" name="_right"/>
+  <anchor x="312.6826820373535" y="-1592" name="bottom"/>
+  <anchor x="1264.6826820373535" y="2744" name="cross"/>
+  <anchor x="1860.6826820373535" y="6328" name="top"/>
+  <outline>
+    <component base="jdotless"/>
+    <component base="circumflexcomb" xOffset="-863.3173179626465"/>
+  </outline>
+</glyph>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nine.dnom.ss01" format="2">
+  <advance width="3100"/>
+  <outline>
+    <contour>
+      <point x="809.09044" y="3412.0"/>
+      <point x="236.0" y="2904.25354"/>
+      <point x="236.0" y="2176.0" type="curve"/>
+      <point x="236.0" y="1564.34464"/>
+      <point x="680.2349999999999" y="1152.0"/>
+      <point x="1236.0" y="1152.0" type="curve"/>
+      <point x="1667.5626401628397" y="1152.0"/>
+      <point x="2132.0" y="1308.0"/>
+      <point x="2240.0" y="1460.0" type="curve"/>
+      <point x="1840.0" y="1460.0" type="line"/>
+      <point x="1208.8161557547414" y="511.92550144230694" type="line"/>
+      <point x="1052.9190229225817" y="277.75902620058554"/>
+      <point x="1220.7930510973133" y="-35.678154570593904"/>
+      <point x="1502.1075621919595" y="-35.678154570593904" type="curve"/>
+      <point x="1502.1075621919595" y="-35.678154570593904" type="line"/>
+      <point x="1621.0069886757979" y="-35.678154570593904"/>
+      <point x="1731.8871176113375" y="24.288158861311757"/>
+      <point x="1796.973114338895" y="123.79135804689673" type="curve"/>
+      <point x="2480.0" y="1168.0" type="line"/>
+      <point x="2708.0" y="1516.0"/>
+      <point x="2864.0" y="1914.8"/>
+      <point x="2864.0" y="2264.0" type="curve"/>
+      <point x="2864.0" y="2994.32222"/>
+      <point x="2160.0" y="3412.0"/>
+      <point x="1540.0" y="3412.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1532" y="2700" type="curve" smooth="yes"/>
+      <point x="1766.99636" y="2700"/>
+      <point x="1956" y="2497.54696"/>
+      <point x="1956" y="2236" type="curve" smooth="yes"/>
+      <point x="1956" y="1976.25304"/>
+      <point x="1766.99636" y="1772"/>
+      <point x="1532" y="1772" type="curve" smooth="yes"/>
+      <point x="1287.37352" y="1772"/>
+      <point x="1100" y="1976.25304"/>
+      <point x="1100" y="2236" type="curve" smooth="yes"/>
+      <point x="1100" y="2497.54696"/>
+      <point x="1287.37352" y="2700"/>
+    </contour>
+  </outline>
+</glyph>

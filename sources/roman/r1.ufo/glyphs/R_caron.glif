@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rcaron" format="2">
+  <advance width="5048"/>
+  <unicode hex="0158"/>
+  <anchor x="2516.0652618408203" y="0" name="bottom"/>
+  <anchor x="2516.0652618408203" y="7796" name="top"/>
+  <outline>
+    <component base="R"/>
+    <component base="caroncomb" xOffset="1108.0652618408203" yOffset="1736"/>
+  </outline>
+</glyph>

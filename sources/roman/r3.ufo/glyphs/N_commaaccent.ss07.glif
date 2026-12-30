@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ncommaaccent.ss07" format="2">
+  <advance width="6088"/>
+  <anchor x="3018.89444732666" y="0" name="bottom"/>
+  <anchor x="702.8944473266602" y="0" name="lfthook"/>
+  <anchor x="5334.89444732666" y="0" name="lfthook2"/>
+  <anchor x="3018.89444732666" y="5960" name="top"/>
+  <outline>
+    <component base="N"/>
+    <component base="commaaccent.ss07" xOffset="2210.89444732666"/>
+  </outline>
+</glyph>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F3D" format="2">
+  <advance width="4388"/>
+  <unicode hex="1F3D"/>
+  <anchor x="3274.89444732666" y="0" name="bottom"/>
+  <anchor x="3274.89444732666" y="3072" name="cross"/>
+  <anchor x="3634.89444732666" y="0" name="ogonek"/>
+  <anchor x="3698.89444732666" y="0" name="right"/>
+  <anchor x="2914.89444732666" y="5960" name="tonos"/>
+  <anchor x="3274.89444732666" y="5960" name="top"/>
+  <outline>
+    <component base="I" xOffset="2212.0"/>
+    <component base="uni1FDE.tonos" xOffset="-120" yOffset="-20"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>I</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>uni1FDE.tonos</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

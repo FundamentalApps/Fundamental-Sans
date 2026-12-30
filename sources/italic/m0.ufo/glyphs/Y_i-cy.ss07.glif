@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yi-cy.ss07" format="2">
+  <advance width="1796"/>
+  <unicode hex="E28D"/>
+  <anchor x="510.6934814453125" y="0" name="bottom"/>
+  <anchor x="1018.6934814453125" y="3072" name="cross"/>
+  <anchor x="602.6934814453125" y="0" name="ogonek"/>
+  <anchor x="634.6934814453125" y="0" name="right"/>
+  <anchor x="1406.6934814453125" y="5960" name="tonos"/>
+  <anchor x="1706.6934814453125" y="7224" name="top"/>
+  <outline>
+    <component base="Idieresis.ss07"/>
+  </outline>
+</glyph>

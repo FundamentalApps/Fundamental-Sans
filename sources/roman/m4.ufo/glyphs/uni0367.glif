@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0367" format="2">
+  <unicode hex="0367"/>
+  <anchor x="-2784" y="4680" name="_marktop"/>
+  <anchor x="-2784" y="7272" name="_mkmktop"/>
+  <outline>
+    <contour>
+      <point x="-2400.0" y="4808.0" type="line"/>
+      <point x="-2400.0" y="4808.0"/>
+      <point x="-2400.0" y="4808.0"/>
+      <point x="-2400.0" y="4808.0" type="curve"/>
+      <point x="-1736.0" y="4808.0" type="line"/>
+      <point x="-1736.0" y="4808.0"/>
+      <point x="-1736.0" y="4808.0"/>
+      <point x="-1736.0" y="4808.0" type="curve"/>
+      <point x="-1736.0" y="7016.0" type="line"/>
+      <point x="-1736.0" y="7016.0"/>
+      <point x="-1736.0" y="7016.0"/>
+      <point x="-1736.0" y="7016.0" type="curve"/>
+      <point x="-2480.0" y="7016.0" type="line"/>
+      <point x="-2480.0" y="7016.0"/>
+      <point x="-2480.0" y="7016.0"/>
+      <point x="-2480.0" y="7016.0" type="curve"/>
+      <point x="-2480.0" y="5352.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="-2408.0" y="5572.0"/>
+      <point x="-2548.23376" y="5344.0"/>
+      <point x="-2824.0" y="5344.0" type="curve"/>
+      <point x="-2979.2542" y="5344.0"/>
+      <point x="-3108.0" y="5458.28556"/>
+      <point x="-3104.0" y="5640.0" type="curve"/>
+      <point x="-3104.0" y="7016.0" type="line"/>
+      <point x="-3104.0" y="7016.0"/>
+      <point x="-3104.0" y="7016.0"/>
+      <point x="-3104.0" y="7016.0" type="curve"/>
+      <point x="-3832.0" y="7016.0" type="line"/>
+      <point x="-3832.0" y="7016.0"/>
+      <point x="-3832.0" y="7016.0"/>
+      <point x="-3832.0" y="7016.0" type="curve"/>
+      <point x="-3832.0" y="5640.0" type="line"/>
+      <point x="-3832.0" y="5099.71692"/>
+      <point x="-3500.69152" y="4768.0"/>
+      <point x="-3064.0" y="4768.0" type="curve"/>
+      <point x="-2534.42656" y="4768.0"/>
+      <point x="-2164.0" y="5237.16392"/>
+      <point x="-2168.0" y="5840.0" type="curve"/>
+      <point x="-2408.0" y="5832.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>44</integer>
+    </dict>
+  </lib>
+</glyph>

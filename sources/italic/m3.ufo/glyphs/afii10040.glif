@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10040" format="2">
+  <advance width="5696"/>
+  <unicode hex="0426"/>
+  <anchor x="4684.0" y="0" name="cyrtic"/>
+  <anchor x="2464.0" y="0" name="cyrtic_center"/>
+  <outline>
+    <contour>
+      <point x="5672.0" y="5960.0" type="line"/>
+      <point x="5672.0" y="5960.0"/>
+      <point x="5672.0" y="5960.0"/>
+      <point x="5672.0" y="5960.0" type="curve"/>
+      <point x="4952.0" y="5960.0" type="line"/>
+      <point x="4952.0" y="5960.0"/>
+      <point x="4952.0" y="5960.0"/>
+      <point x="4952.0" y="5960.0" type="curve"/>
+      <point x="4068.0" y="640.0" type="line"/>
+      <point x="1068.0" y="640.0" type="line"/>
+      <point x="1952.0" y="5960.0" type="line"/>
+      <point x="1952.0" y="5960.0"/>
+      <point x="1952.0" y="5960.0"/>
+      <point x="1952.0" y="5960.0" type="curve"/>
+      <point x="1232.0" y="5960.0" type="line"/>
+      <point x="1232.0" y="5960.0"/>
+      <point x="1232.0" y="5960.0"/>
+      <point x="1232.0" y="5960.0" type="curve"/>
+      <point x="244.0" y="0.0" type="line"/>
+      <point x="244.0" y="0.0"/>
+      <point x="244.0" y="0.0"/>
+      <point x="244.0" y="0.0" type="curve"/>
+      <point x="4684.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="5056.0" y="-1280.0" type="line"/>
+      <point x="5056.0" y="-1280.0"/>
+      <point x="5056.0" y="-1280.0"/>
+      <point x="5056.0" y="-1280.0" type="curve"/>
+      <point x="5372.0" y="640.0" type="line"/>
+      <point x="5372.0" y="640.0"/>
+      <point x="5372.0" y="640.0"/>
+      <point x="5372.0" y="640.0" type="curve"/>
+      <point x="4396.0" y="640.0" type="line"/>
+      <point x="4292.0" y="0.0" type="line"/>
+      <point x="4588.0" y="0.0" type="line"/>
+      <point x="4376.0" y="-1280.0" type="line"/>
+      <point x="4376.0" y="-1280.0"/>
+      <point x="4376.0" y="-1280.0"/>
+      <point x="4376.0" y="-1280.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>right</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>_part.cyrtic</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

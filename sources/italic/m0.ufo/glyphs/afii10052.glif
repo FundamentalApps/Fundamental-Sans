@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10052" format="2">
+  <advance width="4420"/>
+  <unicode hex="0403"/>
+  <anchor x="1535.384714603424" y="2980" name="cross"/>
+  <anchor x="619.3847146034241" y="0" name="cyrtic"/>
+  <anchor x="3331.384714603424" y="7716" name="top"/>
+  <outline>
+    <component base="Ge-cy"/>
+    <component base="acutecomb" xOffset="2363.384714603424" yOffset="1488.0"/>
+  </outline>
+</glyph>

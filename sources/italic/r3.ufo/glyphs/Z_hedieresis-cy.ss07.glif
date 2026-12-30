@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zhedieresis-cy.ss07" format="2">
+  <advance width="7620"/>
+  <unicode hex="E28F"/>
+  <anchor x="6831.436007499695" y="0.0" name="cyrtic"/>
+  <anchor x="4711.436007499695" y="7696.0" name="top"/>
+  <outline>
+    <component base="Zhe-cy"/>
+    <component base="dieresiscomb.ss07" xOffset="1835.4360074996948" yOffset="1736.0"/>
+  </outline>
+</glyph>

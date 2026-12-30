@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zdotaccent.ss07" format="2">
+  <advance width="4084"/>
+  <unicode hex="E273"/>
+  <anchor x="2004.620620727539" y="0" name="bottom"/>
+  <anchor x="3908.620620727539" y="0" name="bottomr"/>
+  <anchor x="2008.620620727539" y="2112" name="cross"/>
+  <anchor x="1996.620620727539" y="5960" name="top"/>
+  <outline>
+    <component base="z"/>
+    <component base="dotaccentcomb.ss07" xOffset="716.6206207275391"/>
+  </outline>
+</glyph>

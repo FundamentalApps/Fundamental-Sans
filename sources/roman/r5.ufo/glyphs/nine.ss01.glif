@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nine.ss01" format="2">
+  <advance width="5106"/>
+  <unicode hex="E070"/>
+  <outline>
+    <contour>
+      <point x="1182.4652" y="6040.0"/>
+      <point x="181.0" y="5144.60108"/>
+      <point x="181.0" y="3968.0" type="curve"/>
+      <point x="181.0" y="2858.00132"/>
+      <point x="1013.3302400000002" y="2056.0"/>
+      <point x="2165.0" y="2056.0" type="curve"/>
+      <point x="2725.674995111544" y="2056.0"/>
+      <point x="3073.0" y="2380.0"/>
+      <point x="3229.0" y="2600.0" type="curve"/>
+      <point x="2817.0" y="2600.0" type="line"/>
+      <point x="1830.7281286254752" y="1133.0052256442996" type="line"/>
+      <point x="1505.9347443067509" y="649.9029377560371"/>
+      <point x="1852.125659959073" y="0.0"/>
+      <point x="2434.2584309487193" y="0.0" type="curve"/>
+      <point x="2434.2584309487193" y="0.0" type="line"/>
+      <point x="2676.054223773399" y="0.0"/>
+      <point x="2902.037862745441" y="120.1754669122736"/>
+      <point x="3037.2236872755625" y="320.6498998802376" type="curve"/>
+      <point x="4229.0" y="2088.0" type="line"/>
+      <point x="4653.0" y="2716.0"/>
+      <point x="4925.0" y="3332.4967022335495"/>
+      <point x="4925.0" y="3968.0" type="curve"/>
+      <point x="4925.0" y="5144.60108"/>
+      <point x="3878.12636" y="6040.0"/>
+      <point x="2501.0" y="6040.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2557.0" y="4808.0" type="curve" smooth="yes"/>
+      <point x="3021.50236" y="4808.0"/>
+      <point x="3381.0" y="4442.7626"/>
+      <point x="3381.0" y="3968.0" type="curve" smooth="yes"/>
+      <point x="3381.0" y="3493.2374"/>
+      <point x="3021.50236" y="3128.0"/>
+      <point x="2557.0" y="3128.0" type="curve" smooth="yes"/>
+      <point x="2086.46752" y="3128.0"/>
+      <point x="1725.0" y="3493.2374"/>
+      <point x="1725.0" y="3968.0" type="curve" smooth="yes"/>
+      <point x="1725.0" y="4442.7626"/>
+      <point x="2086.46752" y="4808.0"/>
+    </contour>
+  </outline>
+</glyph>

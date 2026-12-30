@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i.subs" format="2">
+  <advance width="2068"/>
+  <unicode hex="1D62"/>
+  <anchor x="460.70943638093627" y="-1256" name="bottom"/>
+  <anchor x="668.7094363809363" y="160" name="cross"/>
+  <anchor x="1012.7094363809363" y="-1256" name="ogonek"/>
+  <anchor x="1068.7094363809363" y="2532" name="top"/>
+  <outline>
+    <component base="i.sups" xOffset="-796.0" yOffset="-4800.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0231" format="2">
+  <advance width="4592"/>
+  <unicode hex="0231"/>
+  <anchor x="1897.7704718661162" y="0" name="bottom"/>
+  <anchor x="2245.6884889069343" y="2112" name="center"/>
+  <anchor x="4176.738826967785" y="2112" name="ogonek"/>
+  <anchor x="2961.7630454191903" y="6428" name="top"/>
+  <anchor x="2605.676763372053" y="4288" name="tophorn"/>
+  <outline>
+    <component base="o"/>
+    <component base="dotmacron.lc" xOffset="1757.724562818662"/>
+  </outline>
+</glyph>

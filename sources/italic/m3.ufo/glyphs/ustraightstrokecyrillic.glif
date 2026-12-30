@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ustraightstrokecyrillic" format="2">
+  <advance width="4320"/>
+  <unicode hex="04B1"/>
+  <anchor x="1759.081788064204" y="-292" name="cross"/>
+  <outline>
+    <component base="gamma"/>
+    <component base="crossbar" xOffset="-176.91821193579608" yOffset="-3272.0"/>
+  </outline>
+</glyph>

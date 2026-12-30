@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lacute.ss02" format="2">
+  <advance width="1844"/>
+  <unicode hex="E056"/>
+  <anchor x="1104.0" y="0" name="bottom"/>
+  <anchor x="1184.0" y="2980" name="centerr"/>
+  <anchor x="856.0" y="3072" name="cross"/>
+  <anchor x="1768.0" y="5960" name="raccent"/>
+  <anchor x="844.0" y="7696" name="top"/>
+  <outline>
+    <component base="l.ss02"/>
+    <component base="acutecomb" xOffset="188.0" yOffset="1736"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>l.ss02</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numeralgreeksub" format="2">
+  <advance width="1960"/>
+  <unicode hex="0375"/>
+  <outline>
+    <contour>
+      <point x="800.0" y="-136.0" type="line"/>
+      <point x="800.0" y="-136.0"/>
+      <point x="800.0" y="-136.0"/>
+      <point x="800.0" y="-136.0" type="curve"/>
+      <point x="-64.0" y="-1568.0" type="line"/>
+      <point x="-64.0" y="-1568.0"/>
+      <point x="-64.0" y="-1568.0"/>
+      <point x="-64.0" y="-1568.0" type="curve"/>
+      <point x="160.0" y="-1568.0" type="line"/>
+      <point x="160.0" y="-1568.0"/>
+      <point x="160.0" y="-1568.0"/>
+      <point x="160.0" y="-1568.0" type="curve"/>
+      <point x="984.0" y="-136.0" type="line"/>
+      <point x="984.0" y="-136.0"/>
+      <point x="984.0" y="-136.0"/>
+      <point x="984.0" y="-136.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

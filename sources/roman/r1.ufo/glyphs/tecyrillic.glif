@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tecyrillic" format="2">
+  <advance width="3152"/>
+  <unicode hex="0442"/>
+  <anchor x="1802.8586349487305" y="0" name="cyrtic"/>
+  <anchor x="1710.8586349487305" y="4224" name="top"/>
+  <outline>
+    <component base="t.sc"/>
+  </outline>
+</glyph>

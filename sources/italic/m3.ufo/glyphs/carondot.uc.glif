@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="carondot.uc" format="2">
+  <advance width="3312"/>
+  <unicode hex="EECD"/>
+  <anchor x="2704.0" y="8792" name="top"/>
+  <anchor x="2236.0" y="5960" name="_top"/>
+  <outline>
+    <component base="carondot.lc" xOffset="288.0" yOffset="1736.0"/>
+  </outline>
+</glyph>

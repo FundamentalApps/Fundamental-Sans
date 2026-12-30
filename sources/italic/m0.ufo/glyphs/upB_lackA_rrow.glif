@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upBlackArrow" format="2">
+  <advance width="7072"/>
+  <unicode hex="2B06"/>
+  <outline>
+    <contour>
+      <point x="2560.0" y="3632.0" type="line"/>
+      <point x="1952.0" y="0.0" type="line"/>
+      <point x="1952.0" y="0.0"/>
+      <point x="1952.0" y="0.0"/>
+      <point x="1952.0" y="0.0" type="curve"/>
+      <point x="4376.0" y="0.0" type="line"/>
+      <point x="4376.0" y="0.0"/>
+      <point x="4376.0" y="0.0"/>
+      <point x="4376.0" y="0.0" type="curve"/>
+      <point x="4984.0" y="3632.0" type="line"/>
+      <point x="6560.0" y="3632.0" type="line"/>
+      <point x="6560.0" y="3632.0"/>
+      <point x="6560.0" y="3632.0"/>
+      <point x="6560.0" y="3632.0" type="curve"/>
+      <point x="4232.0" y="6424.0" type="line"/>
+      <point x="4232.0" y="6424.0"/>
+      <point x="4232.0" y="6424.0"/>
+      <point x="4232.0" y="6424.0" type="curve"/>
+      <point x="976.0" y="3632.0" type="line"/>
+      <point x="976.0" y="3632.0"/>
+      <point x="976.0" y="3632.0"/>
+      <point x="976.0" y="3632.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

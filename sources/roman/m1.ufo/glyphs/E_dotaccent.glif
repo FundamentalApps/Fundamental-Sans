@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Edotaccent" format="2">
+  <advance width="4688"/>
+  <unicode hex="0116"/>
+  <anchor x="2608.0652618408203" y="0" name="bottom"/>
+  <anchor x="2596.0652618408203" y="0" name="cedilla"/>
+  <anchor x="4412.06526184082" y="0" name="ogonek"/>
+  <anchor x="804.0652618408203" y="5960" name="tonos"/>
+  <anchor x="2608.0652618408203" y="7436" name="top"/>
+  <outline>
+    <component base="E"/>
+    <component base="dotaccentcomb" xOffset="2120.0652618408203" yOffset="1736"/>
+  </outline>
+</glyph>

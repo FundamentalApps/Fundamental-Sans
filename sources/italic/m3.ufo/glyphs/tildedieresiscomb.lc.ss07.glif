@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildedieresiscomb.lc.ss07" format="2">
+  <advance width="3840"/>
+  <unicode hex="E2D7"/>
+  <anchor x="2696.0" y="6976" name="top"/>
+  <anchor x="2276.0" y="4224" name="_top"/>
+  <outline>
+    <component base="tildecomb" xOffset="-32.0" yOffset="-196.0"/>
+    <component base="dieresiscomb.ss07" xOffset="-180.00000000000003" yOffset="1016.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>tildecomb</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dieresiscomb.ss07</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

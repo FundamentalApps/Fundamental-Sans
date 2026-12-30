@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oneroman" format="2">
+  <advance width="2004"/>
+  <unicode hex="2170"/>
+  <anchor x="483.5814895629883" y="0" name="bottom"/>
+  <anchor x="879.5814895629883" y="2376" name="cross"/>
+  <anchor x="823.5814895629883" y="0" name="ogonek"/>
+  <anchor x="1471.5814895629883" y="5976" name="top"/>
+  <outline>
+    <component base="i" xOffset="-48.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>i</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

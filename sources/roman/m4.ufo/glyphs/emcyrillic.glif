@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emcyrillic" format="2">
+  <advance width="7016"/>
+  <unicode hex="043C"/>
+  <anchor x="3507.624822637759" y="0" name="bottom"/>
+  <anchor x="6571.624822637758" y="0" name="cyrtic"/>
+  <anchor x="3507.624822637759" y="4472" name="top"/>
+  <outline>
+    <component base="m.sc"/>
+  </outline>
+</glyph>

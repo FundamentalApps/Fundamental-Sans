@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tlinebelow" format="2">
+  <advance width="1968"/>
+  <unicode hex="1E6F"/>
+  <anchor x="1240.0" y="0" name="bottom"/>
+  <anchor x="1240.0" y="0" name="cedilla"/>
+  <anchor x="1808.0" y="16" name="lfthook"/>
+  <anchor x="788.0" y="5536" name="top"/>
+  <anchor x="464.0" y="6104" name="raccent"/>
+  <outline>
+    <component base="t" xOffset="-145.09901428222656"/>
+    <component base="macronsub" xOffset="-360"/>
+  </outline>
+</glyph>

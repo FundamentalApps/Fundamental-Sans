@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.obar" format="2">
+  <advance width="4876"/>
+  <anchor x="2436.0" y="2232" name="_center"/>
+  <outline>
+    <contour>
+      <point x="1227.0041630447336" y="2528.0" type="line"/>
+      <point x="1063.9172947344439" y="2528.0"/>
+      <point x="909.7167997198616" y="2396.08345434158"/>
+      <point x="882.16849866552" y="2232.9975120998783" type="curve"/>
+      <point x="882.16849866552" y="2232.9975120998783" type="line"/>
+      <point x="854.4885924181923" y="2069.132467115698"/>
+      <point x="965.133223096221" y="1936.0"/>
+      <point x="1128.9991985730526" y="1936.0" type="curve"/>
+      <point x="3648.995836955266" y="1936.0" type="line"/>
+      <point x="3812.082705265556" y="1936.0"/>
+      <point x="3966.2832002801383" y="2067.91654565842"/>
+      <point x="3993.83150133448" y="2231.0024879001217" type="curve"/>
+      <point x="3993.83150133448" y="2231.0024879001217" type="line"/>
+      <point x="4021.5114075818074" y="2394.867532884302"/>
+      <point x="3910.8667769037793" y="2528.0"/>
+      <point x="3747.000801426948" y="2528.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

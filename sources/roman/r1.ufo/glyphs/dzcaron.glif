@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzcaron" format="2">
+  <advance width="8484"/>
+  <unicode hex="01C6"/>
+  <anchor x="6572.560084838868" y="0" name="bottom"/>
+  <anchor x="6564.560084838868" y="2112" name="cross"/>
+  <anchor x="6580.560084838868" y="6060" name="top"/>
+  <anchor x="4396.477839965821" y="5960" name="topbar"/>
+  <anchor x="8084.560084838868" y="0" name="bottomr"/>
+  <anchor x="4640.560084838868" y="5960" name="raccent"/>
+  <outline>
+    <component base="d"/>
+    <component base="zcaron" xOffset="4997.7885699462895"/>
+  </outline>
+</glyph>

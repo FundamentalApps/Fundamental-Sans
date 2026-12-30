@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Imacroncyrillic" format="2">
+  <advance width="6108"/>
+  <unicode hex="04E2"/>
+  <anchor x="2667.384714603424" y="0" name="bottom"/>
+  <anchor x="4899.384714603424" y="0" name="cyrtic"/>
+  <anchor x="4899.384714603424" y="0" name="lfthook"/>
+  <anchor x="435.3847146034241" y="0" name="lfthook2"/>
+  <anchor x="3871.384714603424" y="7260" name="top"/>
+  <outline>
+    <component base="Ii-cy"/>
+    <component base="macroncomb" xOffset="1683.384714603424" yOffset="1488.0"/>
+  </outline>
+</glyph>

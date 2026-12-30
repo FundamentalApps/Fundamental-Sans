@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ncaron" format="2">
+  <advance width="4596"/>
+  <unicode hex="0148"/>
+  <anchor x="1939.4835472106934" y="0" name="bottom"/>
+  <anchor x="3675.4835472106934" y="0" name="bottomr"/>
+  <anchor x="203.48354721069336" y="0" name="lfthook"/>
+  <anchor x="2923.4835472106934" y="5960" name="top"/>
+  <anchor x="1579.4835472106934" y="4224" name="topr"/>
+  <outline>
+    <component base="n"/>
+    <component base="caroncomb" xOffset="687.4835472106934"/>
+  </outline>
+</glyph>

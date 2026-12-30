@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slashshort.uc" format="2">
+  <advance width="2836"/>
+  <unicode hex="EEE1"/>
+  <anchor x="1424" y="3072" name="_cross"/>
+  <outline>
+    <contour>
+      <point x="2836.0" y="4324.0" type="line"/>
+      <point x="2836.0" y="4324.0"/>
+      <point x="2836.0" y="4324.0"/>
+      <point x="2836.0" y="4324.0" type="curve"/>
+      <point x="2836.0" y="4536.0" type="line"/>
+      <point x="2836.0" y="4536.0"/>
+      <point x="2836.0" y="4536.0"/>
+      <point x="2836.0" y="4536.0" type="curve"/>
+      <point x="0.0" y="2896.0" type="line"/>
+      <point x="0.0" y="2896.0"/>
+      <point x="0.0" y="2896.0"/>
+      <point x="0.0" y="2896.0" type="curve"/>
+      <point x="0.0" y="2684.0" type="line"/>
+      <point x="0.0" y="2684.0"/>
+      <point x="0.0" y="2684.0"/>
+      <point x="0.0" y="2684.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

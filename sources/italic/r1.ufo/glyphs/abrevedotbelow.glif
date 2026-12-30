@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abrevedotbelow" format="2">
+  <advance width="4732"/>
+  <unicode hex="1EB7"/>
+  <anchor x="1879.314662895323" y="0" name="bottom"/>
+  <anchor x="3758.8335574982243" y="0" name="bottomr"/>
+  <anchor x="3758.8335574982243" y="0" name="ogonek"/>
+  <anchor x="2863.159135278834" y="5968" name="top"/>
+  <anchor x="4458.833557498224" y="4224" name="topr"/>
+  <outline>
+    <component base="a"/>
+    <component base="brevecomb" xOffset="815.1591352895841"/>
+    <component base="dotbelow" xOffset="1743.5181030673473"/>
+  </outline>
+</glyph>

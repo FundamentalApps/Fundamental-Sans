@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caronbelowcmb" format="2">
+  <unicode hex="032C"/>
+  <anchor x="924.0" y="-2416" name="_top"/>
+  <anchor x="1216.0" y="-656" name="top"/>
+  <outline>
+    <component base="caronsubcomb"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>847</integer>
+    </dict>
+  </lib>
+</glyph>

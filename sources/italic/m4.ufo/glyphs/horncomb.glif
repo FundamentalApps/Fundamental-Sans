@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="horncomb" format="2">
+  <unicode hex="031B"/>
+  <outline>
+    <contour>
+      <point x="-1199.9999999999998" y="6472.0"/>
+      <point x="-1199.9999999999998" y="6472.0"/>
+      <point x="-1199.9999999999998" y="6472.0" type="curve"/>
+      <point x="-1199.9999999999998" y="6472.0"/>
+      <point x="-1257.6960000000001" y="6103.312"/>
+      <point x="-1310.208" y="5835.136" type="curve"/>
+      <point x="-1345.216" y="5656.352000000001"/>
+      <point x="-1379.232" y="5507.264"/>
+      <point x="-1414.464" y="5376.448" type="curve"/>
+      <point x="-1449.6960000000004" y="5245.6320000000005"/>
+      <point x="-1486.1440000000002" y="5133.088"/>
+      <point x="-1526.016" y="5027.392" type="curve"/>
+      <point x="-1565.8880000000004" y="4921.696"/>
+      <point x="-1609.1839999999997" y="4822.848"/>
+      <point x="-1658.1119999999996" y="4719.424" type="curve"/>
+      <point x="-1707.04" y="4616.0"/>
+      <point x="-1761.6" y="4508.0"/>
+      <point x="-1824.0" y="4384.0" type="curve"/>
+      <point x="-1824.0" y="4384.0"/>
+      <point x="-1824.0" y="4384.0"/>
+      <point x="-1824.0" y="4384.0" type="curve"/>
+      <point x="-1184.0" y="4048.0" type="line"/>
+      <point x="-1184.0" y="4048.0"/>
+      <point x="-1184.0" y="4048.0"/>
+      <point x="-1184.0" y="4048.0" type="curve"/>
+      <point x="-360.0000000000001" y="4724.0"/>
+      <point x="-243.9999999999999" y="5132.0"/>
+      <point x="-24.0" y="6472.0" type="curve"/>
+      <point x="-24.0" y="6472.0"/>
+      <point x="-24.0" y="6472.0"/>
+      <point x="-24.0" y="6472.0" type="curve"/>
+      <point x="-1199.9999999999998" y="6472.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>18</integer>
+    </dict>
+  </lib>
+</glyph>

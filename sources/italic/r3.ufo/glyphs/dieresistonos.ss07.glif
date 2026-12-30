@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresistonos.ss07" format="2">
+  <advance width="5248"/>
+  <unicode hex="E2BB"/>
+  <anchor x="2940.0" y="4224" name="_top"/>
+  <anchor x="2108.0" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="1964.301852743788" y="5095.369973403436" type="line"/>
+      <point x="2165.1745069433046" y="5095.369973403436"/>
+      <point x="2355.015060063434" y="5258.090360380604"/>
+      <point x="2388.4938148501333" y="5458.9628891008015" type="curve"/>
+      <point x="2427.370566175734" y="5692.223397054405" type="line"/>
+      <point x="2460.9022834462867" y="5893.413700677721"/>
+      <point x="2324.8885765573514" y="6056.630026596564"/>
+      <point x="2123.698147256212" y="6056.630026596564" type="curve"/>
+      <point x="2123.698147256212" y="6056.630026596564" type="line"/>
+      <point x="1922.8254930566952" y="6056.630026596564"/>
+      <point x="1732.984939936566" y="5893.909639619396"/>
+      <point x="1699.5061851498663" y="5693.0371108991985" type="curve"/>
+      <point x="1660.6294338242658" y="5459.776602945595" type="line"/>
+      <point x="1627.097716553713" y="5258.586299322279"/>
+      <point x="1763.1114234426486" y="5095.369973403436"/>
+      <point x="1964.301852743788" y="5095.369973403436" type="curve"/>
+    </contour>
+    <contour>
+      <point x="4268.301852743788" y="5095.369973403436" type="line"/>
+      <point x="4469.174506943305" y="5095.369973403436"/>
+      <point x="4659.015060063433" y="5258.090360380603"/>
+      <point x="4692.493814850133" y="5458.962889100801" type="curve"/>
+      <point x="4731.370566175734" y="5692.223397054406" type="line"/>
+      <point x="4764.902283446287" y="5893.413700677721"/>
+      <point x="4628.888576557351" y="6056.630026596564"/>
+      <point x="4427.698147256212" y="6056.630026596564" type="curve"/>
+      <point x="4427.698147256212" y="6056.630026596564" type="line"/>
+      <point x="4226.825493056695" y="6056.630026596564"/>
+      <point x="4036.9849399365667" y="5893.909639619397"/>
+      <point x="4003.5061851498667" y="5693.037110899199" type="curve"/>
+      <point x="3964.6294338242656" y="5459.776602945594" type="line"/>
+      <point x="3931.097716553713" y="5258.586299322279"/>
+      <point x="4067.111423442648" y="5095.369973403436"/>
+      <point x="4268.301852743788" y="5095.369973403436" type="curve"/>
+    </contour>
+    <component base="tonos.top" xOffset="1852.0" yOffset="544.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>tonos.top</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CPP</string>
+    </dict>
+  </lib>
+</glyph>

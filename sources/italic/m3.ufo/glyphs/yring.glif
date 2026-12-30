@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yring" format="2">
+  <advance width="4232"/>
+  <unicode hex="1E99"/>
+  <anchor x="2870.0989875793457" y="0" name="bottom"/>
+  <anchor x="2102.0989875793457" y="0" name="ogonek"/>
+  <anchor x="2446.0989875793457" y="4224" name="top"/>
+  <outline>
+    <component base="y"/>
+    <component base="ringcomb" xOffset="942.0989875793457"/>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ndotaccent.ss07" format="2">
+  <advance width="6072"/>
+  <unicode hex="E1FF"/>
+  <anchor x="2657.015556335449" y="0" name="bottom"/>
+  <anchor x="341.0155563354492" y="0" name="lfthook"/>
+  <anchor x="4973.015556335449" y="0" name="lfthook2"/>
+  <anchor x="3933.015556335449" y="7696" name="top"/>
+  <outline>
+    <component base="N"/>
+    <component base="dotaccentcomb.ss07" xOffset="2449.015556335449" yOffset="1736.0"/>
+  </outline>
+</glyph>

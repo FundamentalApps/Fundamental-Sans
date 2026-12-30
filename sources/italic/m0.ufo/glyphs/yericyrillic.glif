@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yericyrillic" format="2">
+  <advance width="4800"/>
+  <unicode hex="044B"/>
+  <anchor x="3615.471590564852" y="0" name="bottom"/>
+  <anchor x="3999.471590564852" y="2328" name="cross"/>
+  <anchor x="3711.471590564852" y="0" name="ogonek"/>
+  <anchor x="2853.7232513427734" y="4472" name="top"/>
+  <outline>
+    <component base="softsigncyrillic"/>
+    <component base="idotless" xOffset="3190.26947264493"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>idotless</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

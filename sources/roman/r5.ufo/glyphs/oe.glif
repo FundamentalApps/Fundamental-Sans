@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oe" format="2">
+  <advance width="8074"/>
+  <unicode hex="0153"/>
+  <anchor x="5721.860777721405" y="0" name="bottom"/>
+  <anchor x="2588.180777721405" y="2112" name="center"/>
+  <anchor x="7917.860777721405" y="1380" name="ogonek"/>
+  <anchor x="5721.860777721405" y="4224" name="top"/>
+  <anchor x="2588.180777721405" y="4320" name="tophorn"/>
+  <anchor x="5757.860777721405" y="0" name="cedilla"/>
+  <outline>
+    <component base="o"/>
+    <component base="e" xOffset="3251.9399999999996"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>o</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>e</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

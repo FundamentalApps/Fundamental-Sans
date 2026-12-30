@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gbreve" format="2">
+  <advance width="6336"/>
+  <unicode hex="011E"/>
+  <anchor x="3168.029677930868" y="0" name="bottom"/>
+  <anchor x="4829.056093025208" y="1568" name="cross"/>
+  <anchor x="3168.029677930868" y="7696" name="top"/>
+  <anchor x="5785.056093025208" y="4032" name="topr"/>
+  <outline>
+    <component base="G"/>
+    <component base="brevecomb" xOffset="1568.0296779308678" yOffset="1736"/>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ddotbelow.ss07" format="2">
+  <advance width="5468"/>
+  <unicode hex="E1EC"/>
+  <anchor x="1904.8434753417969" y="0" name="bottom"/>
+  <anchor x="1588.8434753417969" y="2980" name="cross"/>
+  <anchor x="3060.843475341797" y="5960" name="top"/>
+  <anchor x="1460.8434753417969" y="5960" name="topl"/>
+  <outline>
+    <component base="D"/>
+    <component base="dotbelow.ss07" xOffset="1760.8434753417969"/>
+  </outline>
+</glyph>

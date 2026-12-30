@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.crossbar_vert" format="2">
+  <advance width="1888"/>
+  <anchor x="944" y="2980" name="_cross"/>
+  <outline>
+    <contour>
+      <point x="944.0" y="1436.0" type="line"/>
+      <point x="1164.9138999323175" y="1436.0"/>
+      <point x="1344.0" y="1615.0861000676825"/>
+      <point x="1344.0" y="1836.0" type="curve"/>
+      <point x="1344.0" y="4132.0" type="line"/>
+      <point x="1344.0" y="4352.913899932318"/>
+      <point x="1164.9138999323175" y="4532.0"/>
+      <point x="944.0" y="4532.0" type="curve"/>
+      <point x="944.0" y="4532.0" type="line"/>
+      <point x="723.0861000676825" y="4532.0"/>
+      <point x="544.0" y="4352.913899932318"/>
+      <point x="544.0" y="4132.0" type="curve"/>
+      <point x="544.0" y="1836.0" type="line"/>
+      <point x="544.0" y="1615.0861000676825"/>
+      <point x="723.0861000676825" y="1436.0"/>
+      <point x="944.0" y="1436.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

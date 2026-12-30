@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acircumflexgrave.1" format="2">
+  <advance width="5172"/>
+  <unicode hex="E038"/>
+  <anchor x="2677.685274762825" y="0" name="bottom"/>
+  <anchor x="4908.380777721405" y="0" name="bottomr"/>
+  <anchor x="4908.380777721405" y="0" name="ogonek"/>
+  <anchor x="2565.859830975843" y="7316" name="top"/>
+  <anchor x="4908.380777721405" y="4224" name="topr"/>
+  <outline>
+    <component base="a.1"/>
+    <component base="circumflexgravecomb.cn" xOffset="843.5833457687422"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.1</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>circumflexgravecomb.cn</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

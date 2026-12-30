@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caronsubcomb" format="2">
+  <advance width="3456"/>
+  <unicode hex="E109"/>
+  <anchor x="1004.0" y="-2272" name="_top"/>
+  <anchor x="1304.0" y="-468" name="top"/>
+  <outline>
+    <component base="caroncomb" xOffset="-1076.0" yOffset="-6496.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>caroncomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idotbelow" format="2">
+  <advance width="2220"/>
+  <unicode hex="1ECA"/>
+  <anchor x="1115.3964576721191" y="0" name="bottom"/>
+  <anchor x="1115.3964576721191" y="3152" name="cross"/>
+  <anchor x="1947.3964576721191" y="0" name="ogonek"/>
+  <anchor x="2051.396457672119" y="0" name="right"/>
+  <anchor x="283.39645767211914" y="5960" name="tonos"/>
+  <anchor x="1115.3964576721191" y="5960" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="dotbelow" xOffset="-164.60354232788086"/>
+  </outline>
+</glyph>

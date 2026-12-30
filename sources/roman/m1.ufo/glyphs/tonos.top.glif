@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonos.top" format="2">
+  <advance width="792"/>
+  <unicode hex="EE9A"/>
+  <anchor x="284" y="4224" name="_top"/>
+  <outline>
+    <contour>
+      <point x="380.0" y="4768.0" type="line"/>
+      <point x="380.0" y="4768.0"/>
+      <point x="380.0" y="4768.0"/>
+      <point x="380.0" y="4768.0" type="curve"/>
+      <point x="568.0" y="5960.0" type="line"/>
+      <point x="568.0" y="5960.0"/>
+      <point x="568.0" y="5960.0"/>
+      <point x="568.0" y="5960.0" type="curve"/>
+      <point x="368.0" y="5960.0" type="line"/>
+      <point x="368.0" y="5960.0"/>
+      <point x="368.0" y="5960.0"/>
+      <point x="368.0" y="5960.0" type="curve"/>
+      <point x="212.0" y="4768.0" type="line"/>
+      <point x="212.0" y="4768.0"/>
+      <point x="212.0" y="4768.0"/>
+      <point x="212.0" y="4768.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

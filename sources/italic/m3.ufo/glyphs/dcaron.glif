@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcaron" format="2">
+  <advance width="5564"/>
+  <unicode hex="010F"/>
+  <anchor x="1848.7048559146726" y="0" name="bottom"/>
+  <anchor x="3912.0676013292887" y="0" name="bottomr"/>
+  <anchor x="4068.0676013292887" y="5048" name="cross"/>
+  <anchor x="5538.611889964543" y="5960" name="raccent"/>
+  <anchor x="2600.3678928213276" y="5048" name="top"/>
+  <anchor x="4896.067601329289" y="5960" name="topbar"/>
+  <outline>
+    <component base="d"/>
+    <component base="commaaccentright.cn" xOffset="4258.611889964543"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>d</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

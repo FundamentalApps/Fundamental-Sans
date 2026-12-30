@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilon" format="2">
+  <advance width="6040"/>
+  <unicode hex="03A5"/>
+  <anchor x="3050.7691736221313" y="0.0" name="bottom"/>
+  <anchor x="3058.7691736221313" y="1228.0" name="cross"/>
+  <anchor x="3858.7691736221313" y="0.0" name="ogonek"/>
+  <anchor x="34.76917362213135" y="5960.0" name="tonos"/>
+  <anchor x="3026.7691736221313" y="5960.0" name="top"/>
+  <outline>
+    <component base="Y"/>
+  </outline>
+</glyph>

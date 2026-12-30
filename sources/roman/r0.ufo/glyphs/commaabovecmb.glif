@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaabovecmb" format="2">
+  <unicode hex="0313"/>
+  <anchor x="-2104.0" y="5736.0" name="_markbottom"/>
+  <anchor x="-2104.0" y="3248.0" name="mkmkbottom"/>
+  <anchor x="-2352.0" y="5000.0" name="parent_bottom"/>
+  <outline>
+    <component base="commaturnsupcomb" xScale="-1.0" yScale="-1.0" xOffset="-4272.0" yOffset="9984.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>commaturnsupcomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

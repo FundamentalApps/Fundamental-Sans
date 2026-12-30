@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.bottom_rthook_d" format="2">
+  <advance width="3504"/>
+  <anchor x="2120" y="0" name="_bottomr"/>
+  <outline>
+    <contour>
+      <point x="2992.0" y="-1668.0"/>
+      <point x="2992.0" y="-1668.0"/>
+      <point x="2992.0" y="-1668.0" type="curve"/>
+      <point x="2992.0" y="-576.0" type="line"/>
+      <point x="2992.0" y="-576.0"/>
+      <point x="2992.0" y="-576.0"/>
+      <point x="2992.0" y="-576.0" type="curve"/>
+      <point x="2832.0" y="-596.0"/>
+      <point x="2672.4" y="-612.0"/>
+      <point x="2532.0" y="-612.0" type="curve"/>
+      <point x="2266.44882" y="-612.0"/>
+      <point x="2120.0" y="-497.2048"/>
+      <point x="2120.0" y="-292.0" type="curve"/>
+      <point x="2120.0" y="896.0" type="line"/>
+      <point x="2120.0" y="896.0"/>
+      <point x="2120.0" y="896.0"/>
+      <point x="2120.0" y="896.0" type="curve"/>
+      <point x="528.0" y="896.0" type="line"/>
+      <point x="528.0" y="896.0"/>
+      <point x="528.0" y="896.0"/>
+      <point x="528.0" y="896.0" type="curve"/>
+      <point x="528.0" y="-292.0" type="line"/>
+      <point x="528.0" y="-1180.14208"/>
+      <point x="1186.30492" y="-1764.0"/>
+      <point x="2200.0" y="-1764.0" type="curve"/>
+      <point x="2331.4" y="-1764.0"/>
+      <point x="2470.4" y="-1756.0"/>
+      <point x="2606.05" y="-1740.0" type="curve"/>
+      <point x="2809.5249999999996" y="-1716.0"/>
+      <point x="2992.0" y="-1668.0"/>
+      <point x="2992.0" y="-1668.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ncommaaccent.ss07" format="2">
+  <advance width="4636"/>
+  <anchor x="2304.4171142578125" y="0" name="bottom"/>
+  <anchor x="3904.4171142578125" y="0" name="bottomr"/>
+  <anchor x="704.4171142578125" y="0" name="lfthook"/>
+  <anchor x="2312.4171142578125" y="4472" name="top"/>
+  <anchor x="888.4171142578125" y="4472" name="topr"/>
+  <outline>
+    <component base="n"/>
+    <component base="commaaccent.ss07" xOffset="1300.4171142578125"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>commaaccent.ss07</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

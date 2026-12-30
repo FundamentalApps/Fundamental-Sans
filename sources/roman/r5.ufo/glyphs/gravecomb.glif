@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb" format="2">
+  <unicode hex="0300"/>
+  <anchor x="1920.0" y="4224.0" name="_top"/>
+  <anchor x="1920.0" y="6028.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="1691.7101402915243" y="4724.0" type="line"/>
+      <point x="2060.1139622496275" y="4724.0"/>
+      <point x="2285.3443364842296" y="5128.523496565055"/>
+      <point x="2091.301021258637" y="5441.6825102459625" type="curve"/>
+      <point x="1865.8581810639562" y="5805.516004817576" type="line"/>
+      <point x="1780.1476200455422" y="5943.840969629471"/>
+      <point x="1628.9943604165812" y="6028.0"/>
+      <point x="1466.2673000968439" y="6028.0" type="curve"/>
+      <point x="1159.0215266524358" y="6028.0" type="line"/>
+      <point x="816.7069502261937" y="6028.0"/>
+      <point x="639.7407622419454" y="5619.178142186685"/>
+      <point x="874.0165393325328" y="5369.590222802595" type="curve"/>
+      <point x="1340.7378928639637" y="4872.364205641659" type="line"/>
+      <point x="1429.595477756953" y="4777.698935461546"/>
+      <point x="1553.6491108721152" y="4724.0"/>
+      <point x="1683.4843286340488" y="4724.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>698</integer>
+    </dict>
+  </lib>
+</glyph>

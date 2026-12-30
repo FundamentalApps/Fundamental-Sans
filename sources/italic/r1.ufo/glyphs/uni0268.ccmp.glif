@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0268.ccmp" format="2">
+  <advance width="1396"/>
+  <unicode hex="E0F3"/>
+  <anchor x="345.6488265991211" y="0" name="bottom"/>
+  <anchor x="729.6488265991211" y="2328" name="cross"/>
+  <anchor x="437.6488265991211" y="0" name="ogonek"/>
+  <anchor x="1045.648826599121" y="4224" name="top"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="crossbar" xOffset="-854.3511734008789" yOffset="-652.0"/>
+  </outline>
+</glyph>

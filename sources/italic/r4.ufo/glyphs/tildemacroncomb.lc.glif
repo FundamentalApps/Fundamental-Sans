@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildemacroncomb.lc" format="2">
+  <advance width="4100"/>
+  <unicode hex="EED2"/>
+  <anchor x="3120.0" y="7430.4" name="top"/>
+  <anchor x="2416.0" y="4472" name="_top"/>
+  <outline>
+    <component base="tildecomb" xOffset="-16.0" yOffset="-96.0"/>
+    <component base="macroncomb" yScale="0.8" xOffset="808.0" yOffset="2528.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>tildecomb</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>macroncomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zero.subs" format="2">
+  <advance width="3764"/>
+  <unicode hex="2080"/>
+  <anchor x="1580.0" y="416" name="center"/>
+  <anchor x="1848.0" y="2040" name="top"/>
+  <outline>
+    <component base="zero.sups" xOffset="-796.0" yOffset="-4800.0"/>
+  </outline>
+</glyph>

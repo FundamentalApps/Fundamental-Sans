@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.sups.ss01" format="2">
+  <advance width="3464"/>
+  <outline>
+    <contour>
+      <point x="2496.29028" y="3548.0"/>
+      <point x="3092.0" y="4023.5832"/>
+      <point x="3092.0" y="4668.0" type="curve"/>
+      <point x="3092.0" y="5252.5650000000005"/>
+      <point x="2577.25776" y="5668.0"/>
+      <point x="1908.0" y="5668.0" type="curve"/>
+      <point x="1548.930031160749" y="5668.0"/>
+      <point x="1176.0" y="5524.0"/>
+      <point x="1072.0" y="5380.0" type="curve"/>
+      <point x="1256.0" y="5380.0" type="line"/>
+      <point x="2198.076906599616" y="6482.109201630961" type="line"/>
+      <point x="2342.238205202962" y="6650.759438779107"/>
+      <point x="2222.396459839348" y="6910.85739933052"/>
+      <point x="2000.5285205035152" y="6910.85739933052" type="curve"/>
+      <point x="2000.5285205035152" y="6910.85739933052" type="line"/>
+      <point x="1923.9887472431617" y="6910.85739933052"/>
+      <point x="1851.34094639579" y="6877.117512986387"/>
+      <point x="1801.961464903635" y="6818.636715297638" type="curve"/>
+      <point x="800.0" y="5632.0" type="line"/>
+      <point x="516.0" y="5296.0"/>
+      <point x="372.0" y="4955.065048764045"/>
+      <point x="372.0" y="4640.0" type="curve"/>
+      <point x="372.0" y="3987.8886199999997"/>
+      <point x="1012.0" y="3548.0"/>
+      <point x="1740.0" y="3548.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1740" y="4080" type="curve" smooth="yes"/>
+      <point x="1343.13438" y="4080"/>
+      <point x="1032" y="4326.87654"/>
+      <point x="1032" y="4644" type="curve" smooth="yes"/>
+      <point x="1032" y="4961.12346"/>
+      <point x="1343.13438" y="5208"/>
+      <point x="1740" y="5208" type="curve" smooth="yes"/>
+      <point x="2138.6656199999998" y="5208"/>
+      <point x="2448" y="4961.12346"/>
+      <point x="2448" y="4644" type="curve" smooth="yes"/>
+      <point x="2448" y="4326.87654"/>
+      <point x="2138.6656199999998" y="4080"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ubar.1" format="2">
+  <advance width="4664"/>
+  <unicode hex="EE28"/>
+  <anchor x="1972.0" y="0" name="bottom"/>
+  <anchor x="3808.0" y="1472" name="ogonek"/>
+  <anchor x="2704.0" y="4472" name="top"/>
+  <outline>
+    <contour>
+      <point x="158.88805861408298" y="2416.0" type="line"/>
+      <point x="108.82457852959766" y="2416.0"/>
+      <point x="61.620123963055505" y="2375.1455346592534"/>
+      <point x="53.841774013263944" y="2325.0846439640845" type="curve"/>
+      <point x="53.841774013263944" y="2325.0846439640845" type="line"/>
+      <point x="46.174506001122666" y="2275.7386684854864"/>
+      <point x="79.74072395997382" y="2236.0"/>
+      <point x="129.08925184904518" y="2236.0" type="curve"/>
+      <point x="4533.079941385917" y="2236.0" type="line"/>
+      <point x="4583.143421470402" y="2236.0"/>
+      <point x="4630.347876036944" y="2276.854465340747"/>
+      <point x="4638.126225986736" y="2326.915356035916" type="curve"/>
+      <point x="4638.126225986736" y="2326.915356035916" type="line"/>
+      <point x="4645.793493998877" y="2376.2613315145136"/>
+      <point x="4612.2272760400265" y="2416.0"/>
+      <point x="4562.878748150955" y="2416.0" type="curve"/>
+    </contour>
+    <component base="u.1" xOffset="-60.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>u.1</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j.ss07" format="2">
+  <advance width="1808"/>
+  <unicode hex="E244"/>
+  <anchor x="1429.765643119812" y="0" name="_right"/>
+  <anchor x="-26.23435688018799" y="-1840" name="bottom"/>
+  <anchor x="929.765643119812" y="2592" name="cross"/>
+  <anchor x="1493.765643119812" y="5960" name="top"/>
+  <outline>
+    <component base="jdotless"/>
+    <component base="dotaccentcomb.ss07" xOffset="9.765643119812012"/>
+  </outline>
+</glyph>

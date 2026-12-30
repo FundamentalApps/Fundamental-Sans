@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="linevertdblcomb" format="2">
+  <unicode hex="EEBD"/>
+  <outline>
+    <component base="linevert" xOffset="-3306.0902838760167"/>
+    <component base="linevert" xOffset="-2314.0902838760167"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

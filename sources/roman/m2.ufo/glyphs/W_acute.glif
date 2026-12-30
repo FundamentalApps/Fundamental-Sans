@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Wacute" format="2">
+  <advance width="7992"/>
+  <unicode hex="1E82"/>
+  <anchor x="4019.788619995117" y="0" name="bottom"/>
+  <anchor x="4019.788619995117" y="7720" name="top"/>
+  <outline>
+    <component base="W"/>
+    <component base="acutecomb" xOffset="3031.788619995117" yOffset="1488"/>
+  </outline>
+</glyph>

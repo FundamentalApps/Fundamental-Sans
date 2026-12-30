@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aemacron" format="2">
+  <advance width="7232"/>
+  <unicode hex="01E3"/>
+  <anchor x="4108.546221302157" y="5772" name="top"/>
+  <outline>
+    <component base="ae"/>
+    <component base="macroncomb" xOffset="1920.546221302157"/>
+  </outline>
+</glyph>

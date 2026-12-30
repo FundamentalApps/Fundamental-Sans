@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upWhiteTriangle" format="2">
+  <advance width="8008"/>
+  <unicode hex="25B3"/>
+  <outline>
+    <contour>
+      <point x="7352.0" y="0.0" type="line"/>
+      <point x="7352.0" y="0.0"/>
+      <point x="7352.0" y="0.0"/>
+      <point x="7352.0" y="0.0" type="curve"/>
+      <point x="4680.0" y="6328.0" type="line"/>
+      <point x="4680.0" y="6328.0"/>
+      <point x="4680.0" y="6328.0"/>
+      <point x="4680.0" y="6328.0" type="curve"/>
+      <point x="-96.0" y="0.0" type="line"/>
+      <point x="-96.0" y="0.0"/>
+      <point x="-96.0" y="0.0"/>
+      <point x="-96.0" y="0.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1192.0" y="640" type="line"/>
+      <point x="4528.0" y="5056" type="line"/>
+      <point x="6392.0" y="640" type="line"/>
+    </contour>
+  </outline>
+</glyph>

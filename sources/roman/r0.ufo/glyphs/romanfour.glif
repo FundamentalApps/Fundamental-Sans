@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="romanfour" format="2">
+  <advance width="6928"/>
+  <unicode hex="2163"/>
+  <anchor x="4315.927822113037" y="0.0" name="bottom"/>
+  <anchor x="875.3685760498047" y="3072.0" name="cross"/>
+  <anchor x="967.3685760498047" y="0.0" name="ogonek"/>
+  <anchor x="999.3685760498047" y="0.0" name="right"/>
+  <anchor x="783.3685760498047" y="5960.0" name="tonos"/>
+  <anchor x="4315.927822113037" y="5960.0" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="V" xOffset="1728.3204498291016"/>
+  </outline>
+</glyph>

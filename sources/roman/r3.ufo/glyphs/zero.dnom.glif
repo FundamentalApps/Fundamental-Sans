@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zero.dnom" format="2">
+  <advance width="3140"/>
+  <unicode hex="E0B4"/>
+  <anchor x="1572" y="1624" name="center"/>
+  <anchor x="1572" y="3248" name="top"/>
+  <outline>
+    <contour>
+      <point x="1572" y="-52" type="curve" smooth="yes"/>
+      <point x="2327.47944" y="-52"/>
+      <point x="2868" y="649.50492"/>
+      <point x="2868" y="1620" type="curve" smooth="yes"/>
+      <point x="2868" y="2594.7252"/>
+      <point x="2327.47944" y="3300"/>
+      <point x="1572" y="3300" type="curve" smooth="yes"/>
+      <point x="813.5055000000001" y="3300"/>
+      <point x="272" y="2594.7252"/>
+      <point x="272" y="1620" type="curve" smooth="yes"/>
+      <point x="272" y="649.50492"/>
+      <point x="815.3054999999999" y="-52"/>
+    </contour>
+    <contour>
+      <point x="1572" y="452" type="curve" smooth="yes"/>
+      <point x="1157.71932" y="452"/>
+      <point x="860" y="937.6024799999999"/>
+      <point x="860" y="1620" type="curve" smooth="yes"/>
+      <point x="860" y="2306.62764"/>
+      <point x="1157.71932" y="2796"/>
+      <point x="1572" y="2796" type="curve" smooth="yes"/>
+      <point x="1986.28068" y="2796"/>
+      <point x="2284" y="2306.62764"/>
+      <point x="2284" y="1620" type="curve" smooth="yes"/>
+      <point x="2284" y="939.40248"/>
+      <point x="1986.28068" y="452"/>
+    </contour>
+  </outline>
+</glyph>

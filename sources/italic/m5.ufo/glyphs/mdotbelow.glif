@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mdotbelow" format="2">
+  <advance width="7448"/>
+  <unicode hex="1E43"/>
+  <anchor x="3380.0326042175293" y="0" name="bottom"/>
+  <anchor x="5212.032604217529" y="0" name="lfthook"/>
+  <anchor x="4076.0326042175293" y="4224" name="top"/>
+  <outline>
+    <component base="m"/>
+    <component base="dotbelow" xOffset="2452.0326042175293"/>
+  </outline>
+</glyph>

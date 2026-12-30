@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilondieresis" format="2">
+  <advance width="5480"/>
+  <unicode hex="03AB"/>
+  <anchor x="2763.788619995117" y="0" name="bottom"/>
+  <anchor x="2763.788619995117" y="1552" name="cross"/>
+  <anchor x="3143.788619995117" y="0" name="ogonek"/>
+  <anchor x="191.7886199951172" y="5960" name="tonos"/>
+  <anchor x="2763.788619995117" y="7640" name="top"/>
+  <outline>
+    <component base="Ydieresis"/>
+  </outline>
+</glyph>

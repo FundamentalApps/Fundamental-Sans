@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowerHalfWhiteSquare" format="2">
+  <advance width="7276"/>
+  <unicode hex="2B12"/>
+  <outline>
+    <contour>
+      <point x="1063.384714603424" y="4096" type="line"/>
+      <point x="1023.3847146034241" y="3912" type="line"/>
+      <point x="6799.384714603424" y="3912" type="line"/>
+      <point x="6831.384714603424" y="4096" type="line"/>
+    </contour>
+    <component base="whiteRoundedCornersSquare"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0367" format="2">
+  <unicode hex="0367"/>
+  <anchor x="-2440.0" y="4680" name="_marktop"/>
+  <anchor x="-2007.9999999999998" y="7272" name="_mkmktop"/>
+  <outline>
+    <contour>
+      <point x="-2032.0" y="4808.0" type="line"/>
+      <point x="-2032.0" y="4808.0"/>
+      <point x="-2032.0" y="4808.0"/>
+      <point x="-2032.0" y="4808.0" type="curve"/>
+      <point x="-1368.0" y="4808.0" type="line"/>
+      <point x="-1368.0" y="4808.0"/>
+      <point x="-1368.0" y="4808.0"/>
+      <point x="-1368.0" y="4808.0" type="curve"/>
+      <point x="-1008.0000000000002" y="7016.0" type="line"/>
+      <point x="-1008.0000000000002" y="7016.0"/>
+      <point x="-1008.0000000000002" y="7016.0"/>
+      <point x="-1008.0000000000002" y="7016.0" type="curve"/>
+      <point x="-1752.0000000000002" y="7016.0" type="line"/>
+      <point x="-1752.0000000000002" y="7016.0"/>
+      <point x="-1752.0000000000002" y="7016.0"/>
+      <point x="-1752.0000000000002" y="7016.0" type="curve"/>
+      <point x="-2032.0" y="5352.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1916.0" y="5572.0"/>
+      <point x="-2077.2000000000003" y="5340.4"/>
+      <point x="-2376.0" y="5344.0" type="curve"/>
+      <point x="-2529.49280665461" y="5340.0"/>
+      <point x="-2632.310649466163" y="5458.28556"/>
+      <point x="-2600.0" y="5640.0" type="curve"/>
+      <point x="-2376.0" y="7016.0" type="line"/>
+      <point x="-2376.0" y="7016.0"/>
+      <point x="-2376.0" y="7016.0"/>
+      <point x="-2376.0" y="7016.0" type="curve"/>
+      <point x="-3104.0" y="7016.0" type="line"/>
+      <point x="-3104.0" y="7016.0"/>
+      <point x="-3104.0" y="7016.0"/>
+      <point x="-3104.0" y="7016.0" type="curve"/>
+      <point x="-3320.0" y="5640.0" type="line"/>
+      <point x="-3428.0" y="5028.0"/>
+      <point x="-3121.7558893582504" y="4771.664525345248"/>
+      <point x="-2704.0" y="4768.0" type="curve"/>
+      <point x="-2176.3084158264523" y="4772.0"/>
+      <point x="-1725.820727175831" y="5237.16392"/>
+      <point x="-1632.0" y="5840.0" type="curve"/>
+      <point x="-1880.0" y="5832.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>12</integer>
+    </dict>
+  </lib>
+</glyph>

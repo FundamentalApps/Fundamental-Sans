@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldot" format="2">
+  <advance width="4412"/>
+  <unicode hex="0140"/>
+  <anchor x="1224.3637256622314" y="0" name="bottom"/>
+  <anchor x="2032.3637256622314" y="0" name="bottomr"/>
+  <anchor x="2032.3637256622314" y="2980" name="centerr"/>
+  <anchor x="1224.3637256622314" y="3072" name="cross"/>
+  <anchor x="2552.1994419309717" y="5960" name="raccent"/>
+  <anchor x="1228.3637256622314" y="5960" name="top"/>
+  <outline>
+    <component base="l"/>
+    <component base="periodcentered" xOffset="1860.574619293213" yOffset="160"/>
+  </outline>
+</glyph>

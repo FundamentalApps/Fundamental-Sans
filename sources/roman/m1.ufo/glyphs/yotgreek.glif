@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yotgreek" format="2">
+  <advance width="1400"/>
+  <unicode hex="03F3"/>
+  <anchor x="1800.1616802215576" y="0" name="_right"/>
+  <anchor x="552.1616802215576" y="-1768" name="bottom"/>
+  <anchor x="668.1616802215576" y="2512" name="cross"/>
+  <anchor x="668.1616802215576" y="5700" name="top"/>
+  <outline>
+    <component base="j"/>
+  </outline>
+</glyph>

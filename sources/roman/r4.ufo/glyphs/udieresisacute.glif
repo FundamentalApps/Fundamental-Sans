@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresisacute" format="2">
+  <advance width="5272"/>
+  <unicode hex="01D8"/>
+  <anchor x="2684.153175354004" y="0" name="bottom"/>
+  <anchor x="4872.153175354004" y="0" name="ogonek"/>
+  <anchor x="3264.153175354004" y="4472" name="rtophorn"/>
+  <anchor x="2624.153175354004" y="4472" name="top"/>
+  <outline>
+    <component base="u"/>
+    <component base="dieresisacutecomb.lc" xOffset="-35.846824645996094"/>
+  </outline>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="overscorecomb" format="2">
+  <advance width="72"/>
+  <unicode hex="EEC0"/>
+  <anchor x="-2684" y="8076" name="_bottom"/>
+  <outline>
+    <component base="underscore" xOffset="-4704" yOffset="7456"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

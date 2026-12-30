@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="response" format="2">
+  <advance width="4876"/>
+  <unicode hex="211F"/>
+  <anchor x="2160.843475341797" y="0" name="bottom"/>
+  <anchor x="3148.843475341797" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="3217.1998630285416" y="7153.4514349508045" type="line"/>
+      <point x="3174.2698927119473" y="7170.551554406378"/>
+      <point x="3119.5273134086538" y="7148.686939398388"/>
+      <point x="3092.8503809143735" y="7103.7852776839745" type="curve"/>
+      <point x="3092.8503809143735" y="7103.7852776839745" type="line"/>
+      <point x="3064.414961805232" y="7055.923793991275"/>
+      <point x="3078.769431435816" y="7000.617068968673"/>
+      <point x="3124.413290561748" y="6982.175687799773" type="curve"/>
+      <point x="4307.9354753417965" y="6504.0" type="line"/>
+      <point x="336.2798836368927" y="-1172.1694309998975" type="line"/>
+      <point x="308.85199948700165" y="-1225.1803432018846"/>
+      <point x="331.38239023030286" y="-1282.543684577058"/>
+      <point x="384.3199992959409" y="-1294.4816263652679" type="curve"/>
+      <point x="384.3199992959409" y="-1294.4816263652679" type="line"/>
+      <point x="428.7017784773961" y="-1304.4901459353237"/>
+      <point x="479.26653430360085" y="-1278.6555085650036"/>
+      <point x="502.27332804023627" y="-1234.2166962782965" type="curve"/>
+      <point x="4522.575349323383" y="6531.2046355599505" type="line"/>
+      <point x="4546.954549791915" y="6578.29432244648"/>
+      <point x="4531.345580808307" y="6629.993147177933"/>
+      <point x="4487.472725544249" y="6647.468842137416" type="curve"/>
+    </contour>
+    <component base="R" xOffset="-24.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>R</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

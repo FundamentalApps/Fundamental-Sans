@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcaron" format="2">
+  <advance width="5352"/>
+  <unicode hex="0164"/>
+  <anchor x="2672.856903076172" y="0" name="bottom"/>
+  <anchor x="3508.856903076172" y="0" name="bottomr"/>
+  <anchor x="2680.856903076172" y="0" name="cedilla"/>
+  <anchor x="2672.856903076172" y="2664" name="cross"/>
+  <anchor x="3508.856903076172" y="0" name="cyrtic"/>
+  <anchor x="3288.856903076172" y="0" name="right"/>
+  <anchor x="2680.856903076172" y="7764" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="caroncomb" xOffset="952.8569030761719" yOffset="1736"/>
+  </outline>
+</glyph>

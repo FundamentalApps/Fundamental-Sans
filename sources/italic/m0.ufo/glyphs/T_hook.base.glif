@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thook.base" format="2">
+  <advance width="5052"/>
+  <unicode hex="EE0C"/>
+  <anchor x="2340.0" y="5960" name="topl"/>
+  <outline>
+    <contour>
+      <point x="3020.0" y="5776.0" type="line"/>
+      <point x="2064.0" y="0.0" type="line"/>
+      <point x="2064.0" y="0.0"/>
+      <point x="2064.0" y="0.0"/>
+      <point x="2064.0" y="0.0" type="curve"/>
+      <point x="2248.0" y="0.0" type="line"/>
+      <point x="2248.0" y="0.0"/>
+      <point x="2248.0" y="0.0"/>
+      <point x="2248.0" y="0.0" type="curve"/>
+      <point x="3204.0" y="5776.0" type="line"/>
+      <point x="5124.0" y="5776.0" type="line"/>
+      <point x="5124.0" y="5776.0"/>
+      <point x="5124.0" y="5776.0"/>
+      <point x="5124.0" y="5776.0" type="curve"/>
+      <point x="5156.0" y="5960.0" type="line"/>
+      <point x="5156.0" y="5960.0"/>
+      <point x="5156.0" y="5960.0"/>
+      <point x="5156.0" y="5960.0" type="curve"/>
+      <point x="2340.0" y="5960.0" type="line"/>
+      <point x="2340.0" y="5960.0"/>
+      <point x="2340.0" y="5960.0"/>
+      <point x="2340.0" y="5960.0" type="curve"/>
+      <point x="2308.0" y="5776.0" type="line"/>
+      <point x="2308.0" y="5776.0"/>
+      <point x="2308.0" y="5776.0"/>
+      <point x="2308.0" y="5776.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcaron" format="2">
+  <advance width="2428"/>
+  <unicode hex="013E"/>
+  <anchor x="570.3447341918945" y="0" name="bottom"/>
+  <anchor x="934.3447341918945" y="0" name="bottomr"/>
+  <anchor x="1426.3447341918945" y="2980" name="centerr"/>
+  <anchor x="1078.3447341918945" y="3072" name="cross"/>
+  <anchor x="2472.914144515991" y="5960" name="raccent"/>
+  <anchor x="1562.3447341918945" y="5960" name="top"/>
+  <outline>
+    <component base="l"/>
+    <component base="commaaccentright.cn" xOffset="1064.9141445159912"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>l</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

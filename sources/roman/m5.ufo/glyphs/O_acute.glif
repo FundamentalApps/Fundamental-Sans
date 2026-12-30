@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oacute" format="2">
+  <advance width="6388"/>
+  <unicode hex="00D3"/>
+  <anchor x="3186.0764342170955" y="0" name="bottom"/>
+  <anchor x="3186.0764342170955" y="2980" name="center"/>
+  <anchor x="6212.396434217096" y="2976" name="ogonek"/>
+  <anchor x="775.7564342170954" y="5960" name="tonos"/>
+  <anchor x="3186.0764342170955" y="7764" name="top"/>
+  <anchor x="3186.0764342170955" y="6056" name="tophorn"/>
+  <outline>
+    <component base="O"/>
+    <component base="acutecomb" xOffset="2370.2340657960426" yOffset="1736"/>
+  </outline>
+</glyph>

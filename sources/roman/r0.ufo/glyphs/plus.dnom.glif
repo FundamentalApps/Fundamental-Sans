@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plus.dnom" format="2">
+  <advance width="3048"/>
+  <unicode hex="E0C8"/>
+  <outline>
+    <contour>
+      <point x="1522.0" y="504.0" type="line"/>
+      <point x="1576.1239054834177" y="504.0"/>
+      <point x="1620.0" y="547.8760945165823"/>
+      <point x="1620.0" y="602.0" type="curve"/>
+      <point x="1620.0" y="2458.0" type="line"/>
+      <point x="1620.0" y="2512.1239054834177"/>
+      <point x="1576.1239054834177" y="2556.0"/>
+      <point x="1522.0" y="2556.0" type="curve"/>
+      <point x="1522.0" y="2556.0" type="line"/>
+      <point x="1467.8760945165823" y="2556.0"/>
+      <point x="1424.0" y="2512.1239054834177"/>
+      <point x="1424.0" y="2458.0" type="curve"/>
+      <point x="1424.0" y="602.0" type="line"/>
+      <point x="1424.0" y="547.8760945165823"/>
+      <point x="1467.8760945165823" y="504.0"/>
+      <point x="1522.0" y="504.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="2414.0" y="1440.0" type="line"/>
+      <point x="2463.7056274847714" y="1440.0"/>
+      <point x="2504.0" y="1480.2943725152286"/>
+      <point x="2504.0" y="1530.0" type="curve"/>
+      <point x="2504.0" y="1530.0" type="line"/>
+      <point x="2504.0" y="1579.7056274847714"/>
+      <point x="2463.7056274847714" y="1620.0"/>
+      <point x="2414.0" y="1620.0" type="curve"/>
+      <point x="634.0" y="1620.0" type="line"/>
+      <point x="584.2943725152286" y="1620.0"/>
+      <point x="544.0" y="1579.7056274847714"/>
+      <point x="544.0" y="1530.0" type="curve"/>
+      <point x="544.0" y="1530.0" type="line"/>
+      <point x="544.0" y="1480.2943725152286"/>
+      <point x="584.2943725152286" y="1440.0"/>
+      <point x="634.0" y="1440.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

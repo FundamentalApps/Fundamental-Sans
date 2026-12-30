@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni03FF" format="2">
+  <advance width="5884"/>
+  <unicode hex="03FF"/>
+  <anchor x="2770.65121983933" y="0" name="cedilla"/>
+  <anchor x="2796.2364723845512" y="2980" name="center"/>
+  <anchor x="2770.65121983933" y="5960" name="top"/>
+  <anchor x="427.9386291503906" y="4096" name="topr"/>
+  <outline>
+    <component base="uni03FD"/>
+    <component base="period" xOffset="1741.4540672680077" yOffset="2804"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>uni03FD</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Z.squared" format="2">
+  <advance width="11312"/>
+  <unicode hex="1F149"/>
+  <anchor x="5308.0" y="0" name="bottom"/>
+  <anchor x="7380.0" y="0" name="bottomr"/>
+  <anchor x="5800.0" y="2980" name="cross"/>
+  <anchor x="6296.0" y="5960" name="top"/>
+  <outline>
+    <component base="whiteLargeSquare"/>
+    <component base="Z" xOffset="3246.496819496155"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>whiteLargeSquare</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>Z</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

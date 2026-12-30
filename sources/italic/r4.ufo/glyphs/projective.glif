@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="projective" format="2">
+  <advance width="6776"/>
+  <unicode hex="2305"/>
+  <outline>
+    <contour>
+      <point x="5749.344762249067" y="4744.0" type="line"/>
+      <point x="6084.608267088193" y="4744.0"/>
+      <point x="6401.529422528646" y="5015.391067621737"/>
+      <point x="6457.774148948578" y="5350.653750595446" type="curve"/>
+      <point x="6457.774148948578" y="5350.653750595446" type="line"/>
+      <point x="6514.195275751311" y="5686.967918203893"/>
+      <point x="6286.967248891028" y="5960.0"/>
+      <point x="5950.652256839546" y="5960.0" type="curve"/>
+      <point x="2046.6552377509333" y="5960.0" type="line"/>
+      <point x="1711.3917329118067" y="5960.0"/>
+      <point x="1394.4705774713532" y="5688.608932378263"/>
+      <point x="1338.2258510514218" y="5353.346249404554" type="curve"/>
+      <point x="1338.2258510514218" y="5353.346249404554" type="line"/>
+      <point x="1281.8047242486891" y="5017.032081796107"/>
+      <point x="1509.032751108971" y="4744.0"/>
+      <point x="1845.3477431604542" y="4744.0" type="curve"/>
+    </contour>
+    <component base="control" xOffset="-244.0" yOffset="-1488.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

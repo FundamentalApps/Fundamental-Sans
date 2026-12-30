@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="H.squared" format="2">
+  <advance width="11312"/>
+  <unicode hex="1F137"/>
+  <anchor x="5652.0" y="0" name="bottom"/>
+  <anchor x="3720.0" y="4" name="cedilla"/>
+  <anchor x="7980.0" y="0" name="cyrtic"/>
+  <anchor x="7220.0" y="0" name="lfthook"/>
+  <anchor x="7980.0" y="0" name="right"/>
+  <anchor x="3332.0" y="5960" name="tonos"/>
+  <anchor x="5652.0" y="5960" name="top"/>
+  <outline>
+    <component base="whiteLargeSquare"/>
+    <component base="H" xOffset="2715.4626541137695"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>whiteLargeSquare</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>H</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

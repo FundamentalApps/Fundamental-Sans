@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FEA" format="2">
+  <advance width="6884"/>
+  <unicode hex="1FEA"/>
+  <anchor x="3782.033504486084" y="0.0" name="bottom"/>
+  <anchor x="3786.033504486084" y="1292.0" name="cross"/>
+  <anchor x="4598.033504486084" y="0.0" name="ogonek"/>
+  <anchor x="770.033504486084" y="5960.0" name="tonos"/>
+  <anchor x="3762.033504486084" y="5960.0" name="top"/>
+  <outline>
+    <component base="Y" xOffset="576.0"/>
+    <component base="uni1FEF.tonos" xOffset="-1952.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>uni1FEF.tonos</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

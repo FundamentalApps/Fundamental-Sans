@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zdotbelow" format="2">
+  <advance width="4752"/>
+  <unicode hex="1E92"/>
+  <anchor x="2395.7391052246094" y="0" name="bottom"/>
+  <anchor x="4275.739105224609" y="0" name="bottomr"/>
+  <anchor x="2395.7391052246094" y="2976" name="cross"/>
+  <anchor x="2395.7391052246094" y="5960" name="top"/>
+  <outline>
+    <component base="Z"/>
+    <component base="dotbelow" xOffset="1651.7391052246094"/>
+  </outline>
+</glyph>

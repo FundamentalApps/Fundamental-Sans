@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="O.circled" format="2">
+  <advance width="11388"/>
+  <unicode hex="24C4"/>
+  <anchor x="5244.0" y="0" name="bottom"/>
+  <anchor x="5740.0" y="2980" name="center"/>
+  <anchor x="8676.0" y="3568" name="ogonek"/>
+  <anchor x="3824.0" y="5960" name="tonos"/>
+  <anchor x="6232.0" y="5960" name="top"/>
+  <anchor x="6244.0" y="6040" name="tophorn"/>
+  <outline>
+    <component base="largeCircle"/>
+    <component base="O" xScale="0.95033" yScale="0.95033" xOffset="2473.17278" yOffset="148.02932"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>O</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

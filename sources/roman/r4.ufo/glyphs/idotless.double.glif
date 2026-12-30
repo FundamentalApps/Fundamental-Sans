@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotless.double" format="2">
+  <advance width="4988"/>
+  <unicode hex="EE14"/>
+  <anchor x="3750.6685829162598" y="0" name="bottom"/>
+  <anchor x="3726.6685829162598" y="2440" name="cross"/>
+  <anchor x="4542.66858291626" y="0" name="ogonek"/>
+  <anchor x="2456.9590492248535" y="4472" name="top"/>
+  <outline>
+    <component base="idotless" xOffset="12"/>
+    <component base="idotless" xOffset="2505.7095336914062"/>
+  </outline>
+</glyph>

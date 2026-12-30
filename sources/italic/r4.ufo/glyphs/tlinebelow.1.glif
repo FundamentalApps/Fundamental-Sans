@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tlinebelow.1" format="2">
+  <advance width="2972"/>
+  <unicode hex="EE23"/>
+  <anchor x="1200.0" y="0" name="bottom"/>
+  <anchor x="1372.0" y="0" name="cedilla"/>
+  <anchor x="2544.0" y="60" name="lfthook"/>
+  <anchor x="1760.0" y="5536" name="top"/>
+  <anchor x="3200.0" y="6248" name="raccent"/>
+  <outline>
+    <component base="t.1"/>
+    <component base="macronsub" xOffset="-96.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>t.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

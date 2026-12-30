@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaccent" format="2">
+  <unicode hex="F6C3"/>
+  <anchor x="744.0" y="0.0" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="98.32661789573058" y="-1864.0" type="line"/>
+      <point x="308.5410944969805" y="-1864.0"/>
+      <point x="520.7783295713158" y="-1747.8394268974469"/>
+      <point x="649.9500597525575" y="-1562.0883438269009" type="curve"/>
+      <point x="801.0297798053776" y="-1344.83320920549" type="line"/>
+      <point x="1076.3683035346205" y="-948.8918610328599"/>
+      <point x="868.3015427676128" y="-472.0"/>
+      <point x="420.2147704321214" y="-472.0" type="curve"/>
+      <point x="420.2147704321213" y="-472.0" type="line"/>
+      <point x="152.99943145893127" y="-472.0"/>
+      <point x="-110.89707838697903" y="-650.2869044069396"/>
+      <point x="-224.85693966282912" y="-907.806590926393" type="curve"/>
+      <point x="-329.71259116825956" y="-1144.7531280945086" type="line"/>
+      <point x="-489.7519911775357" y="-1506.4006034401455"/>
+      <point x="-276.93693581313335" y="-1864.0"/>
+      <point x="98.32661789573046" y="-1864.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>558</integer>
+    </dict>
+  </lib>
+</glyph>

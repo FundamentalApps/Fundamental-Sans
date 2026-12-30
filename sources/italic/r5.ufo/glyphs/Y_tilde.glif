@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ytilde" format="2">
+  <advance width="6028"/>
+  <unicode hex="1EF8"/>
+  <anchor x="2688.383318424225" y="0.0" name="bottom"/>
+  <anchor x="2900.383318424225" y="1228.0" name="cross"/>
+  <anchor x="3496.383318424225" y="0.0" name="ogonek"/>
+  <anchor x="660.3833184242249" y="5960.0" name="tonos"/>
+  <anchor x="3952.383318424225" y="7728.0" name="top"/>
+  <outline>
+    <component base="Y"/>
+    <component base="tildecomb" xOffset="1252.3833184242249" yOffset="1736.0"/>
+  </outline>
+</glyph>

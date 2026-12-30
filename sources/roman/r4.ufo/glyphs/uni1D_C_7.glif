@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DC7" format="2">
+  <unicode hex="1DC7"/>
+  <outline>
+    <contour>
+      <point x="-3485.381329829025" y="4864.0" type="line"/>
+      <point x="-3354.315892537889" y="4864.0"/>
+      <point x="-3229.0665106794822" y="4918.11683240305"/>
+      <point x="-3139.238886700485" y="5013.5586828807345" type="curve"/>
+      <point x="-2768.0" y="5408.0" type="line"/>
+      <point x="-1512.0" y="5408.0" type="line"/>
+      <point x="-1308.759212062268" y="5408.0"/>
+      <point x="-1144.0" y="5572.759212062268"/>
+      <point x="-1144.0" y="5776.0" type="curve"/>
+      <point x="-1144.0" y="5776.0" type="line"/>
+      <point x="-1144.0" y="5979.240787937732"/>
+      <point x="-1308.759212062268" y="6144.0"/>
+      <point x="-1512.0" y="6144.0" type="curve"/>
+      <point x="-3420.682451181657" y="6144.0" type="line"/>
+      <point x="-3582.316785758655" y="6144.0"/>
+      <point x="-3732.8748198606804" y="6061.8643574979715"/>
+      <point x="-3820.365658388417" y="5925.956258814109" type="curve"/>
+      <point x="-4032.365658388417" y="5596.6358704645945" type="line"/>
+      <point x="-4236.002742304709" y="5280.3064197208405"/>
+      <point x="-4008.890350293007" y="4864.0"/>
+      <point x="-3632.682451181657" y="4864.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>30</integer>
+    </dict>
+  </lib>
+</glyph>

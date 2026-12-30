@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commercialMinusSign" format="2">
+  <advance width="6340"/>
+  <unicode hex="2052"/>
+  <outline>
+    <contour>
+      <point x="1500.0" y="3296" type="curve" smooth="yes"/>
+      <point x="2031.3403491360973" y="3296"/>
+      <point x="2532.1631650219315" y="3724.9856"/>
+      <point x="2620.0" y="4256" type="curve" smooth="yes"/>
+      <point x="2707.8368349780685" y="4787.0144"/>
+      <point x="2350.6884508639027" y="5216"/>
+      <point x="1820.0" y="5216" type="curve" smooth="yes"/>
+      <point x="1288.6596508639027" y="5216"/>
+      <point x="787.8368349780687" y="4787.0144"/>
+      <point x="700.0000000000001" y="4256" type="curve" smooth="yes"/>
+      <point x="612.1631650219315" y="3724.9856"/>
+      <point x="969.3115491360971" y="3296"/>
+    </contour>
+    <contour>
+      <point x="4808.0" y="744" type="curve" smooth="yes"/>
+      <point x="5339.340349136097" y="744"/>
+      <point x="5840.1631650219315" y="1172.9856"/>
+      <point x="5928.0" y="1704" type="curve" smooth="yes"/>
+      <point x="6015.8368349780685" y="2235.0144"/>
+      <point x="5655.903510863903" y="2664"/>
+      <point x="5124.0" y="2664" type="curve" smooth="yes"/>
+      <point x="4593.874710863903" y="2664"/>
+      <point x="4095.836834978069" y="2235.0144"/>
+      <point x="4008.0" y="1704" type="curve" smooth="yes"/>
+      <point x="3920.163165021931" y="1172.9856"/>
+      <point x="4277.311549136098" y="744"/>
+    </contour>
+    <component base="fraction" xOffset="2212.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PCP</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10048" format="2">
+  <advance width="8684"/>
+  <unicode hex="042E"/>
+  <anchor x="5145.477704993292" y="0" name="bottom"/>
+  <anchor x="1294.4084968566895" y="3152" name="cross"/>
+  <anchor x="8703.432034489539" y="3572" name="ogonek"/>
+  <anchor x="1706.4084968566895" y="0" name="right"/>
+  <anchor x="3623.1277034282684" y="5960" name="tonos"/>
+  <anchor x="6129.191031903015" y="5960" name="top"/>
+  <anchor x="5637.334368448153" y="2980" name="center"/>
+  <anchor x="6145.202545931677" y="6056" name="tophorn"/>
+  <outline>
+    <contour>
+      <point x="3367.1277034282684" y="3624" type="line"/>
+      <point x="1462.4084968566895" y="3624" type="line"/>
+      <point x="1262.3764968566895" y="2416" type="line"/>
+      <point x="3167.0957034282683" y="2416" type="line"/>
+    </contour>
+    <component base="I"/>
+    <component base="O" xOffset="2306.40763092041"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>I</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>O</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PCC</string>
+    </dict>
+  </lib>
+</glyph>

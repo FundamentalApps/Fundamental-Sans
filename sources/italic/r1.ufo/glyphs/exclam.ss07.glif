@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam.ss07" format="2">
+  <advance width="1488"/>
+  <unicode hex="E2AF"/>
+  <outline>
+    <contour>
+      <point x="617.4443923427077" y="1352.2171792623194" type="line"/>
+      <point x="668.2537563813712" y="1352.2171792623194"/>
+      <point x="716.2615340234354" y="1393.4101204820352"/>
+      <point x="724.6705965512477" y="1444.2223280969013" type="curve"/>
+      <point x="1467.3311077358667" y="5931.787970148642" type="line"/>
+      <point x="1475.739504698161" y="5982.596156048462"/>
+      <point x="1441.366637544876" y="6023.782820737681"/>
+      <point x="1390.555607657292" y="6023.782820737681" type="curve"/>
+      <point x="1390.555607657292" y="6023.782820737681" type="line"/>
+      <point x="1339.7462436186288" y="6023.782820737681"/>
+      <point x="1291.7384659765644" y="5982.589879517965"/>
+      <point x="1283.3294034487521" y="5931.777671903099" type="curve"/>
+      <point x="540.6688922641332" y="1444.2120298513578" type="line"/>
+      <point x="532.260495301839" y="1393.4038439515377"/>
+      <point x="566.6333624551238" y="1352.2171792623194"/>
+      <point x="617.4443923427077" y="1352.2171792623194" type="curve"/>
+    </contour>
+    <component base="period.ss07" xOffset="-56.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>period.ss07</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

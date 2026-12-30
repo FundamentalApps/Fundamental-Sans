@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="llinebelow" format="2">
+  <advance width="1984"/>
+  <unicode hex="1E3B"/>
+  <anchor x="988.0" y="0" name="bottom"/>
+  <anchor x="1352.0" y="0" name="bottomr"/>
+  <anchor x="1352.0" y="2980" name="centerr"/>
+  <anchor x="988.0" y="3072" name="cross"/>
+  <anchor x="1924.0" y="5960" name="raccent"/>
+  <anchor x="992.0" y="5960" name="top"/>
+  <outline>
+    <component base="l" xOffset="35.959293365478516"/>
+    <component base="macronsub" xOffset="-964"/>
+  </outline>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="DZ" format="2">
+  <advance width="10612"/>
+  <unicode hex="01F1"/>
+  <anchor x="7825.801024436951" y="0" name="bottom"/>
+  <anchor x="8317.80102443695" y="2980" name="cross"/>
+  <anchor x="8813.80102443695" y="5960" name="top"/>
+  <anchor x="1329.0155563354492" y="5960" name="topl"/>
+  <anchor x="9897.80102443695" y="0" name="bottomr"/>
+  <outline>
+    <component base="D"/>
+    <component base="Z" xOffset="5732.2978439331055"/>
+  </outline>
+</glyph>

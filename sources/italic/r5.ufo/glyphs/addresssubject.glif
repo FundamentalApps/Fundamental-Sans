@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="addresssubject" format="2">
+  <advance width="7084"/>
+  <unicode hex="2101"/>
+  <anchor x="5252.0" y="-8" name="bottom"/>
+  <anchor x="3236.0" y="3580" name="bottomr"/>
+  <anchor x="3236.0" y="3580" name="ogonek"/>
+  <anchor x="5644.0" y="2380" name="top"/>
+  <anchor x="3632.0" y="5968" name="topr"/>
+  <anchor x="5240.0" y="-8" name="cedilla"/>
+  <anchor x="4032.0" y="788" name="rthook"/>
+  <outline>
+    <component base="a.sups" xOffset="29.347857097638553" yOffset="164.0"/>
+    <component base="fraction" xOffset="2796.0"/>
+    <component base="s.subs" xOffset="4333.347857097639" yOffset="1376.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.sups</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>fraction</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>s.subs</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

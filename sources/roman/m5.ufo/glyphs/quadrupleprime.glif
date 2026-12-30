@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quadrupleprime" format="2">
+  <advance width="9860"/>
+  <unicode hex="2057"/>
+  <outline>
+    <component base="prime"/>
+    <component base="prime" xOffset="2465.0556291963403"/>
+    <component base="prime" xOffset="4930.111258392681"/>
+    <component base="prime" xOffset="7395.166887589021"/>
+  </outline>
+</glyph>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10050" format="2">
+  <advance width="4604"/>
+  <unicode hex="0490"/>
+  <anchor x="1475.160751581192" y="2980" name="cross"/>
+  <anchor x="2035.160751581192" y="0" name="cyrtic"/>
+  <anchor x="2587.160751581192" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="3839.160751581192" y="4656.0" type="line"/>
+      <point x="4265.524578450565" y="4656.0"/>
+      <point x="4611.160751581192" y="5001.636173130627"/>
+      <point x="4611.160751581192" y="5428.0" type="curve"/>
+      <point x="4611.160751581192" y="6456.731363597051" type="line"/>
+      <point x="4611.160751581192" y="6883.095190466424"/>
+      <point x="4265.524578450565" y="7228.731363597051"/>
+      <point x="3839.160751581192" y="7228.731363597051" type="curve"/>
+      <point x="3839.160751581192" y="7228.731363597051" type="line"/>
+      <point x="3412.7969247118194" y="7228.731363597051"/>
+      <point x="3067.160751581192" y="6883.095190466424"/>
+      <point x="3067.160751581192" y="6456.731363597051" type="curve"/>
+      <point x="3067.160751581192" y="4656.0" type="line"/>
+    </contour>
+    <component base="Ge-cy"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

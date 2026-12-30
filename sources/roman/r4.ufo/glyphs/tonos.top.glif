@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonos.top" format="2">
+  <advance width="3288"/>
+  <unicode hex="EE9A"/>
+  <anchor x="1488" y="4472" name="_top"/>
+  <outline>
+    <contour>
+      <point x="1568.9619207623873" y="4965.680373215076" type="line"/>
+      <point x="1766.6836933849438" y="4965.680373215076"/>
+      <point x="1945.7785727420496" y="5082.359824402141"/>
+      <point x="2025.6689754058439" y="5263.222819321563" type="curve"/>
+      <point x="2154.6045829730087" y="5555.118708675005" type="line"/>
+      <point x="2315.340165505024" y="5919.006208018316"/>
+      <point x="2048.8826801841506" y="6328.0"/>
+      <point x="1651.0761447046102" y="6328.0" type="curve"/>
+      <point x="1651.0761447046102" y="6328.0" type="line"/>
+      <point x="1367.890416003455" y="6328.0"/>
+      <point x="1130.9096648850539" y="6113.142211016486"/>
+      <point x="1103.2452505556007" y="5831.310990035182" type="curve"/>
+      <point x="1072.0719437634696" y="5513.7329270903465" type="line"/>
+      <point x="1043.2513534287455" y="5220.123163055346"/>
+      <point x="1273.9410402065685" y="4965.680373215076"/>
+      <point x="1568.9619207623873" y="4965.680373215076" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

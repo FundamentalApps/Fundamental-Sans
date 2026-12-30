@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yerudieresis-cy.ss07" format="2">
+  <advance width="5776"/>
+  <unicode hex="E29F"/>
+  <anchor x="4538.146824837886" y="0" name="bottom"/>
+  <anchor x="4934.146824837886" y="2376" name="cross"/>
+  <anchor x="4878.146824837886" y="0" name="ogonek"/>
+  <anchor x="3479.4835472106934" y="5960" name="top"/>
+  <outline>
+    <component base="yericyrillic"/>
+    <component base="dieresiscomb.ss07" xOffset="603.4835472106934"/>
+  </outline>
+</glyph>

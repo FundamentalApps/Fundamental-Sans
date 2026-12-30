@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonebarhighmod.cn" format="2">
+  <advance width="2192"/>
+  <unicode hex="02E6"/>
+  <outline>
+    <contour>
+      <point x="2104.0" y="5832.0" type="line"/>
+      <point x="2104.0" y="5832.0"/>
+      <point x="2104.0" y="5832.0"/>
+      <point x="2104.0" y="5832.0" type="curve"/>
+      <point x="1136.0" y="0.0" type="line"/>
+      <point x="1136.0" y="0.0"/>
+      <point x="1136.0" y="0.0"/>
+      <point x="1136.0" y="0.0" type="curve"/>
+      <point x="1320.0" y="0.0" type="line"/>
+      <point x="1320.0" y="0.0"/>
+      <point x="1320.0" y="0.0"/>
+      <point x="1320.0" y="0.0" type="curve"/>
+      <point x="2288.0" y="5832.0" type="line"/>
+      <point x="2288.0" y="5832.0"/>
+      <point x="2288.0" y="5832.0"/>
+      <point x="2288.0" y="5832.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="760.0" y="4488.0" type="line"/>
+      <point x="760.0" y="4488.0"/>
+      <point x="760.0" y="4488.0"/>
+      <point x="760.0" y="4488.0" type="curve"/>
+      <point x="736.0" y="4304.0" type="line"/>
+      <point x="736.0" y="4304.0"/>
+      <point x="736.0" y="4304.0"/>
+      <point x="736.0" y="4304.0" type="curve"/>
+      <point x="1968.0" y="4304.0" type="line"/>
+      <point x="1992.0" y="4488.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

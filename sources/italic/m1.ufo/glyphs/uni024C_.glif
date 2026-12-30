@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni024C" format="2">
+  <advance width="4908"/>
+  <unicode hex="024C"/>
+  <anchor x="2192.843475341797" y="0" name="bottom"/>
+  <anchor x="3180.843475341797" y="5960" name="top"/>
+  <outline>
+    <contour>
+      <point x="1000.1194753417968" y="2760.0" type="line"/>
+      <point x="128.11947534179689" y="2760.0" type="line"/>
+      <point x="128.11947534179689" y="2760.0"/>
+      <point x="128.11947534179689" y="2760.0"/>
+      <point x="128.11947534179689" y="2760.0" type="curve"/>
+      <point x="96.3354753417969" y="2568.0" type="line"/>
+      <point x="96.3354753417969" y="2568.0"/>
+      <point x="96.3354753417969" y="2568.0"/>
+      <point x="96.3354753417969" y="2568.0" type="curve"/>
+      <point x="968.3354753417968" y="2568.0" type="line"/>
+    </contour>
+    <component base="R" xOffset="8.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>R</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>
