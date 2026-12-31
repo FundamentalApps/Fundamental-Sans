@@ -1039,6 +1039,8 @@
       <integer>-76</integer>
       <key>seven</key>
       <integer>0</integer>
+      <key>seven.wdth</key>
+      <integer>0</integer>
       <key>sigma</key>
       <integer>-68</integer>
       <key>tau</key>
@@ -1079,6 +1081,8 @@
       <key>rho</key>
       <integer>-76</integer>
       <key>seven</key>
+      <integer>0</integer>
+      <key>seven.wdth</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>-68</integer>
@@ -1476,6 +1480,8 @@
       <integer>-248</integer>
       <key>seven</key>
       <integer>0</integer>
+      <key>seven.wdth</key>
+      <integer>0</integer>
       <key>sigma</key>
       <integer>-472</integer>
       <key>sigma1</key>
@@ -1651,6 +1657,8 @@
       <key>rho</key>
       <integer>-28</integer>
       <key>seven</key>
+      <integer>0</integer>
+      <key>seven.wdth</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>104</integer>
@@ -2688,6 +2696,8 @@
       <integer>-60</integer>
       <key>seven</key>
       <integer>0</integer>
+      <key>seven.wdth</key>
+      <integer>0</integer>
       <key>sigma</key>
       <integer>16</integer>
       <key>tau</key>
@@ -2722,6 +2732,8 @@
       <key>rho</key>
       <integer>-60</integer>
       <key>seven</key>
+      <integer>0</integer>
+      <key>seven.wdth</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>16</integer>
@@ -2780,6 +2792,19 @@
       <key>public.kern2.t</key>
       <integer>-120</integer>
     </dict>
+    <key>five.wdth</key>
+    <dict>
+      <key>public.kern2.asciicircum</key>
+      <integer>-160</integer>
+      <key>public.kern2.comma</key>
+      <integer>-220</integer>
+      <key>public.kern2.one</key>
+      <integer>-160</integer>
+      <key>public.kern2.registered</key>
+      <integer>-44</integer>
+      <key>public.kern2.t</key>
+      <integer>-120</integer>
+    </dict>
     <key>florin</key>
     <dict>
       <key>public.kern2.i</key>
@@ -2818,6 +2843,8 @@
       <key>rho</key>
       <integer>-368</integer>
       <key>seven</key>
+      <integer>0</integer>
+      <key>seven.wdth</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>-228</integer>
@@ -4417,6 +4444,8 @@
       <integer>-76</integer>
       <key>seven</key>
       <integer>0</integer>
+      <key>seven.wdth</key>
+      <integer>0</integer>
       <key>sigma</key>
       <integer>-268</integer>
       <key>sigma1</key>
@@ -4865,6 +4894,8 @@
       <integer>92</integer>
       <key>seven</key>
       <integer>0</integer>
+      <key>seven.wdth</key>
+      <integer>0</integer>
       <key>sigma</key>
       <integer>44</integer>
       <key>tau</key>
@@ -5120,6 +5151,8 @@
       <integer>-8</integer>
       <key>seven</key>
       <integer>0</integer>
+      <key>seven.wdth</key>
+      <integer>0</integer>
       <key>sigma</key>
       <integer>116</integer>
       <key>tau</key>
@@ -5160,6 +5193,8 @@
       <key>rho</key>
       <integer>-8</integer>
       <key>seven</key>
+      <integer>0</integer>
+      <key>seven.wdth</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>116</integer>
@@ -5275,6 +5310,11 @@
       <integer>128</integer>
     </dict>
     <key>one</key>
+    <dict>
+      <key>z</key>
+      <integer>72</integer>
+    </dict>
+    <key>one.wdth</key>
     <dict>
       <key>z</key>
       <integer>72</integer>
@@ -5537,6 +5577,8 @@
       <key>rho</key>
       <integer>-156</integer>
       <key>seven</key>
+      <integer>-276</integer>
+      <key>seven.wdth</key>
       <integer>-276</integer>
       <key>tau</key>
       <integer>-112</integer>
@@ -6744,9 +6786,13 @@
     <dict>
       <key>five</key>
       <integer>-116</integer>
+      <key>five.wdth</key>
+      <integer>-116</integer>
       <key>gravecomb</key>
       <integer>-1116</integer>
       <key>nine</key>
+      <integer>-56</integer>
+      <key>nine.wdth</key>
       <integer>-56</integer>
       <key>public.kern2.C</key>
       <integer>-360</integer>
@@ -8356,11 +8402,17 @@
       <integer>-372</integer>
       <key>five</key>
       <integer>-80</integer>
+      <key>five.wdth</key>
+      <integer>-80</integer>
       <key>four.ss01</key>
+      <integer>-512</integer>
+      <key>four.ss01.wdth</key>
       <integer>-512</integer>
       <key>less</key>
       <integer>-744</integer>
       <key>nine</key>
+      <integer>-80</integer>
+      <key>nine.wdth</key>
       <integer>-80</integer>
       <key>numbersign</key>
       <integer>-464</integer>
@@ -9695,6 +9747,8 @@
       <integer>-372</integer>
       <key>seven</key>
       <integer>0</integer>
+      <key>seven.wdth</key>
+      <integer>0</integer>
       <key>sigma</key>
       <integer>-300</integer>
       <key>tau</key>
@@ -9711,6 +9765,15 @@
       <integer>-284</integer>
     </dict>
     <key>six</key>
+    <dict>
+      <key>public.kern2.comma</key>
+      <integer>-200</integer>
+      <key>public.kern2.quotedblbase</key>
+      <integer>-372</integer>
+      <key>underscore</key>
+      <integer>-372</integer>
+    </dict>
+    <key>six.wdth</key>
     <dict>
       <key>public.kern2.comma</key>
       <integer>-200</integer>
@@ -10230,6 +10293,8 @@
       <integer>-96</integer>
       <key>seven</key>
       <integer>0</integer>
+      <key>seven.wdth</key>
+      <integer>0</integer>
       <key>sigma</key>
       <integer>48</integer>
       <key>tau</key>
@@ -10531,7 +10596,11 @@
       <integer>-416</integer>
       <key>five</key>
       <integer>-372</integer>
+      <key>five.wdth</key>
+      <integer>-372</integer>
       <key>nine</key>
+      <integer>-372</integer>
+      <key>nine.wdth</key>
       <integer>-372</integer>
       <key>public.kern2.C</key>
       <integer>-324</integer>
@@ -10943,6 +11012,8 @@
       <integer>-372</integer>
       <key>seven</key>
       <integer>0</integer>
+      <key>seven.wdth</key>
+      <integer>0</integer>
       <key>sigma</key>
       <integer>-560</integer>
       <key>tau</key>
@@ -11283,6 +11354,8 @@
       <key>rho</key>
       <integer>-344</integer>
       <key>seven</key>
+      <integer>0</integer>
+      <key>seven.wdth</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>-552</integer>

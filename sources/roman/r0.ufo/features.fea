@@ -931,3 +931,10 @@ sub four.tf.ss01 by four.ss01;
 sub six.tf.ss01 by six.ss01;
 sub nine.tf.ss01 by nine.ss01;
 } pnum;
+
+include(features/kern-wdth.fea);
+
+feature kern {
+  lookup kern_wdth;
+  # Automatic Code
+} kern;

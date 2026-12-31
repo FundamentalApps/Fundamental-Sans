@@ -1,6 +1,6 @@
 # Copyright (C) 2026 FundamentalOS
 """python check_joints.py font [degrees] : nicks. Joints of the outline that should be smooth but bend between the masters, at
-weights, sizes and roundnesses in between. What is a corner at ROND 0 too, or lies inside other ink, does not count."""
+weights, sizes, roundnesses and widths in between. What is a corner at ROND 0 too, or lies inside other ink, does not count."""
 import collections, itertools, math, sys
 import numpy as np
 from fontTools.pens.recordingPen import DecomposingRecordingPen
@@ -39,10 +39,10 @@ def inside(cs, p, e):
 def scan(path, limit=4., rounds=(50, 100), only=None):
     f = TTFont(path); u = f["head"].unitsPerEm; ax = {a.axisTag: a for a in f["fvar"].axes}; found = collections.defaultdict(list); order = f.getGlyphOrder()
     wide = lambda t, v: [x for x in v if ax[t].minValue <= x <= ax[t].maxValue] if t in ax else [None]
-    weights = wide("wght", (100, 200, 300, 400, 500, 600, 700, 800, 900)); sizes = wide("opsz", (14, 20, 32))
-    for w, o in itertools.product(weights, sizes):
-        at = lambda r: f.getGlyphSet(location={k: v for k, v in dict(wght=w, opsz=o, ROND=r).items() if v is not None and k in ax})
-        names = [n for n in order if not only or n in only]
+    weights = wide("wght", (100, 200, 300, 400, 500, 600, 700, 800, 900)); sizes = wide("opsz", (14, 20, 32)); widths = wide("wdth", (33, 50, 75, 93, 100, 107, 125, 150))
+    for w, o, h in itertools.product(weights, sizes, widths):
+        at = lambda r: f.getGlyphSet(location={k: v for k, v in dict(wght=w, opsz=o, wdth=h, ROND=r).items() if v is not None and k in ax})
+        names = [n for n in order if (h in (None, 100) or ".wdth" in n or "Numerals" in path) and (h != 100 or ".wdth" not in n) and (not only or n in only)]
         flat, sets = at(0), {r: at(r) for r in rounds}
         for n in names:
             if f["glyf"][n].isComposite() if "glyf" in f else False: continue
@@ -53,7 +53,7 @@ def scan(path, limit=4., rounds=(50, 100), only=None):
                     for a, p in bends(c, u/1000).values():
                         if limit < abs(a) < 60 and not inside(cs, p, u/250):
                             near = min((math.dist(p, q) for q in corner), default=1e9)
-                            if near > u*.006: found[n].append((round(abs(a), 1), w, o, r, round(p[0]/u*2048), round(p[1]/u*2048), round(near/u*2048)))
+                            if near > u*.006: found[n].append((round(abs(a), 1), w, o, h, r, round(p[0]/u*2048), round(p[1]/u*2048), round(near/u*2048)))
     return found
 if __name__ == "__main__":
     r = scan(sys.argv[1], float(sys.argv[2]) if len(sys.argv) > 2 else 4.); print(sys.argv[1], len(r), "glyphs")

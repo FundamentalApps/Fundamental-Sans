@@ -8,6 +8,7 @@ Latin, Greek and Cyrillic, upright and italic.
 | `opsz` | optical size | 14–32 | 14 |
 | `wght` | weight | 100–900 | 400 |
 | `ROND` | roundness of the ends and outer corners | 0–100 | 0 |
+| `wdth` | width, in percent, roughly; so far only of the figures and the colon, upright only | 33–150 | 100 |
 
 ## Layout
 

@@ -12,13 +12,57 @@
       <map input="900" output="900"/>
     </axis>
     <axis tag="ROND" name="Roundness" minimum="0" maximum="100" default="0"/>
+    <axis tag="wdth" name="Width" minimum="33" maximum="150" default="100"/>
   </axes>
+  <rules processing="last">
+    <rule name="width">
+      <conditionset>
+        <condition name="Width" minimum="33" maximum="99.5"/>
+      </conditionset>
+      <conditionset>
+        <condition name="Width" minimum="100.5" maximum="150"/>
+      </conditionset>
+      <sub name="zero" with="zero.wdth"/>
+      <sub name="one" with="one.wdth"/>
+      <sub name="two" with="two.wdth"/>
+      <sub name="three" with="three.wdth"/>
+      <sub name="four" with="four.wdth"/>
+      <sub name="five" with="five.wdth"/>
+      <sub name="six" with="six.wdth"/>
+      <sub name="seven" with="seven.wdth"/>
+      <sub name="eight" with="eight.wdth"/>
+      <sub name="nine" with="nine.wdth"/>
+      <sub name="zero.slash" with="zero.slash.wdth"/>
+      <sub name="one.ss01" with="one.ss01.wdth"/>
+      <sub name="three.1" with="three.1.wdth"/>
+      <sub name="four.ss01" with="four.ss01.wdth"/>
+      <sub name="six.ss01" with="six.ss01.wdth"/>
+      <sub name="nine.ss01" with="nine.ss01.wdth"/>
+      <sub name="zero.tf" with="zero.wdth.tf"/>
+      <sub name="one.tf" with="one.wdth.tf"/>
+      <sub name="two.tf" with="two.wdth.tf"/>
+      <sub name="three.tf" with="three.wdth.tf"/>
+      <sub name="four.tf" with="four.wdth.tf"/>
+      <sub name="five.tf" with="five.wdth.tf"/>
+      <sub name="six.tf" with="six.wdth.tf"/>
+      <sub name="seven.tf" with="seven.wdth.tf"/>
+      <sub name="eight.tf" with="eight.wdth.tf"/>
+      <sub name="nine.tf" with="nine.wdth.tf"/>
+      <sub name="zero.tf.slash" with="zero.slash.wdth.tf"/>
+      <sub name="one.tf.ss01" with="one.ss01.wdth.tf"/>
+      <sub name="three.1.tf" with="three.1.wdth.tf"/>
+      <sub name="four.tf.ss01" with="four.ss01.wdth.tf"/>
+      <sub name="six.tf.ss01" with="six.ss01.wdth.tf"/>
+      <sub name="nine.tf.ss01" with="nine.ss01.wdth.tf"/>
+    </rule>
+  </rules>
   <sources>
     <source filename="m0.ufo" name="Inter Thin" familyname="Fundamental Sans" stylename="Thin">
       <location>
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
     </source>
     <source filename="m1.ufo" name="Inter Display Thin" familyname="Fundamental Sans" stylename="Display Thin">
@@ -26,6 +70,7 @@
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
     </source>
     <source filename="m2.ufo" name="Inter Regular" familyname="Fundamental Sans" stylename="Regular">
@@ -37,6 +82,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
     </source>
     <source filename="m3.ufo" name="Inter Display" familyname="Fundamental Sans" stylename="Display">
@@ -44,6 +90,7 @@
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
     </source>
     <source filename="m4.ufo" name="Inter Black" familyname="Fundamental Sans" stylename="Black">
@@ -51,6 +98,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
     </source>
     <source filename="m5.ufo" name="Inter Display Black" familyname="Fundamental Sans" stylename="Display Black">
@@ -58,6 +106,7 @@
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
     </source>
     <source filename="r0.ufo" name="Inter Thin Round" familyname="Fundamental Sans" stylename="Thin Round">
@@ -65,6 +114,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
     </source>
     <source filename="r1.ufo" name="Inter Display Thin Round" familyname="Fundamental Sans" stylename="Display Thin Round">
@@ -72,6 +122,7 @@
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
     </source>
     <source filename="r2.ufo" name="Inter Regular Round" familyname="Fundamental Sans" stylename="Regular Round">
@@ -79,6 +130,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
     </source>
     <source filename="r3.ufo" name="Inter Display Round" familyname="Fundamental Sans" stylename="Display Round">
@@ -86,6 +138,7 @@
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
     </source>
     <source filename="r4.ufo" name="Inter Black Round" familyname="Fundamental Sans" stylename="Black Round">
@@ -93,6 +146,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
     </source>
     <source filename="r5.ufo" name="Inter Display Black Round" familyname="Fundamental Sans" stylename="Display Black Round">
@@ -100,6 +154,199 @@
         <dimension name="Optical size" xvalue="32"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="m0.ufo" name="Inter Thin 0 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="r0.ufo" name="Inter Thin 100 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="m1.ufo" name="Inter Display Thin 0 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="r1.ufo" name="Inter Display Thin 100 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="m2.ufo" name="Inter Regular 0 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="r2.ufo" name="Inter Regular 100 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="m3.ufo" name="Inter Display 0 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="r3.ufo" name="Inter Display 100 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="m4.ufo" name="Inter Black 0 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="r4.ufo" name="Inter Black 100 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="m5.ufo" name="Inter Display Black 0 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="r5.ufo" name="Inter Display Black 100 wide" layer="wdth 150">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="150"/>
+      </location>
+    </source>
+    <source filename="m0.ufo" name="Inter Thin 0 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="33"/>
+      </location>
+    </source>
+    <source filename="r0.ufo" name="Inter Thin 100 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="33"/>
+      </location>
+    </source>
+    <source filename="m1.ufo" name="Inter Display Thin 0 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="33"/>
+      </location>
+    </source>
+    <source filename="r1.ufo" name="Inter Display Thin 100 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="33"/>
+      </location>
+    </source>
+    <source filename="m2.ufo" name="Inter Regular 0 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="33"/>
+      </location>
+    </source>
+    <source filename="r2.ufo" name="Inter Regular 100 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="33"/>
+      </location>
+    </source>
+    <source filename="m3.ufo" name="Inter Display 0 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="33"/>
+      </location>
+    </source>
+    <source filename="r3.ufo" name="Inter Display 100 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="33"/>
+      </location>
+    </source>
+    <source filename="m4.ufo" name="Inter Black 0 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="33"/>
+      </location>
+    </source>
+    <source filename="r4.ufo" name="Inter Black 100 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="14"/>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="33"/>
+      </location>
+    </source>
+    <source filename="m5.ufo" name="Inter Display Black 0 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="33"/>
+      </location>
+    </source>
+    <source filename="r5.ufo" name="Inter Display Black 100 narrow" layer="wdth 33">
+      <location>
+        <dimension name="Optical size" xvalue="32"/>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Roundness" xvalue="100"/>
+        <dimension name="Width" xvalue="33"/>
       </location>
     </source>
   </sources>
@@ -109,6 +356,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="100"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
       <lib>
         <dict>
@@ -149,6 +397,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="200"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
       <lib>
         <dict>
@@ -189,6 +438,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="300"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
       <lib>
         <dict>
@@ -229,6 +479,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="400"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
       <lib>
         <dict>
@@ -258,6 +509,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="490"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
       <lib>
         <dict>
@@ -298,6 +550,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="580"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
       <lib>
         <dict>
@@ -338,6 +591,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="670"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
       <lib>
         <dict>
@@ -367,6 +621,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="780"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
       <lib>
         <dict>
@@ -407,6 +662,7 @@
         <dimension name="Optical size" xvalue="14"/>
         <dimension name="Weight" xvalue="900"/>
         <dimension name="Roundness" xvalue="0"/>
+        <dimension name="Width" xvalue="100"/>
       </location>
       <lib>
         <dict>

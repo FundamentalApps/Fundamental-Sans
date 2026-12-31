@@ -19,7 +19,7 @@ def finish(path):
     f = TTFont(path); italic = bool(f["head"].macStyle & 2); W = "Thin ExtraLight Light Regular Medium SemiBold Bold ExtraBold Black".split()
     weights = [dict(value=100*(i+1), name=n, **(dict(flags=2, linkedValue=700) if n == "Regular" else {})) for i, n in enumerate(W)]
     buildStatTable(f, [dict(tag="opsz", name="Optical Size", values=[dict(value=14, name="Text", flags=2), dict(value=32, name="Display")]), dict(tag="wght", name="Weight", values=weights),
-        *[a for a in (dict(tag="ROND", name="Roundness", values=[dict(value=0, name="Sharp", flags=2), dict(value=100, name="Round")]),) if a["tag"] in [x.axisTag for x in f["fvar"].axes]],
+        *[a for a in (dict(tag="ROND", name="Roundness", values=[dict(value=0, name="Sharp", flags=2), dict(value=100, name="Round")]), dict(tag="wdth", name="Width", values=[dict(value=50, name="UltraCondensed"), dict(value=100, name="Normal", flags=2), dict(value=150, name="ExtraExpanded")])) if a["tag"] in [x.axisTag for x in f["fvar"].axes]],
         dict(tag="ital", name="Italic", values=[dict(value=1, name="Italic")] if italic else [dict(value=0, name="Roman", flags=2, linkedValue=1)])], elidedFallbackName=2)
     f["name"].setName("FundamentalSans"+("Italic" if italic else ""), 25, 3, 1, 0x409); setMacOverlapFlags(f["glyf"])
     for i in f["fvar"].instances:
