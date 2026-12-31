@@ -1046,8 +1046,6 @@
       <integer>-116</integer>
       <key>seven</key>
       <integer>0</integer>
-      <key>seven.tall</key>
-      <integer>0</integer>
       <key>sigma</key>
       <integer>-180</integer>
       <key>tau</key>
@@ -1088,8 +1086,6 @@
       <key>rho</key>
       <integer>-116</integer>
       <key>seven</key>
-      <integer>0</integer>
-      <key>seven.tall</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>-180</integer>
@@ -1469,8 +1465,6 @@
       <integer>-232</integer>
       <key>seven</key>
       <integer>0</integer>
-      <key>seven.tall</key>
-      <integer>0</integer>
       <key>sigma</key>
       <integer>-404</integer>
       <key>sigma1</key>
@@ -1483,76 +1477,6 @@
       <integer>-176</integer>
       <key>zeta</key>
       <integer>-352</integer>
-    </dict>
-    <key>colon.ss07.tall</key>
-    <dict>
-      <key>eight.tall</key>
-      <integer>0</integer>
-      <key>five.tall</key>
-      <integer>0</integer>
-      <key>four.ss01.tall</key>
-      <integer>0</integer>
-      <key>four.tall</key>
-      <integer>0</integer>
-      <key>nine.ss01.tall</key>
-      <integer>0</integer>
-      <key>nine.tall</key>
-      <integer>0</integer>
-      <key>one.ss01.tall</key>
-      <integer>0</integer>
-      <key>one.tall</key>
-      <integer>0</integer>
-      <key>seven.tall</key>
-      <integer>0</integer>
-      <key>six.ss01.tall</key>
-      <integer>0</integer>
-      <key>six.tall</key>
-      <integer>0</integer>
-      <key>three.1.tall</key>
-      <integer>0</integer>
-      <key>three.tall</key>
-      <integer>0</integer>
-      <key>two.tall</key>
-      <integer>0</integer>
-      <key>zero.slash.tall</key>
-      <integer>0</integer>
-      <key>zero.tall</key>
-      <integer>0</integer>
-    </dict>
-    <key>colon.tall</key>
-    <dict>
-      <key>eight.tall</key>
-      <integer>0</integer>
-      <key>five.tall</key>
-      <integer>0</integer>
-      <key>four.ss01.tall</key>
-      <integer>0</integer>
-      <key>four.tall</key>
-      <integer>0</integer>
-      <key>nine.ss01.tall</key>
-      <integer>0</integer>
-      <key>nine.tall</key>
-      <integer>0</integer>
-      <key>one.ss01.tall</key>
-      <integer>0</integer>
-      <key>one.tall</key>
-      <integer>0</integer>
-      <key>seven.tall</key>
-      <integer>0</integer>
-      <key>six.ss01.tall</key>
-      <integer>0</integer>
-      <key>six.tall</key>
-      <integer>0</integer>
-      <key>three.1.tall</key>
-      <integer>0</integer>
-      <key>three.tall</key>
-      <integer>0</integer>
-      <key>two.tall</key>
-      <integer>0</integer>
-      <key>zero.slash.tall</key>
-      <integer>0</integer>
-      <key>zero.tall</key>
-      <integer>0</integer>
     </dict>
     <key>d</key>
     <dict>
@@ -1716,8 +1640,6 @@
       <key>rho</key>
       <integer>-72</integer>
       <key>seven</key>
-      <integer>0</integer>
-      <key>seven.tall</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>32</integer>
@@ -2106,13 +2028,6 @@
       <integer>-120</integer>
       <key>zhecyrillic</key>
       <integer>-288</integer>
-    </dict>
-    <key>eight.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
     </dict>
     <key>elcyrillic</key>
     <dict>
@@ -2764,8 +2679,6 @@
       <integer>-64</integer>
       <key>seven</key>
       <integer>0</integer>
-      <key>seven.tall</key>
-      <integer>0</integer>
       <key>sigma</key>
       <integer>-28</integer>
       <key>tau</key>
@@ -2800,8 +2713,6 @@
       <key>rho</key>
       <integer>-64</integer>
       <key>seven</key>
-      <integer>0</integer>
-      <key>seven.tall</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>-28</integer>
@@ -2841,19 +2752,6 @@
       <key>public.kern2.registered</key>
       <integer>-44</integer>
     </dict>
-    <key>five.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
-      <key>public.kern2.asciicircum</key>
-      <integer>-80</integer>
-      <key>public.kern2.comma</key>
-      <integer>-160</integer>
-      <key>public.kern2.registered</key>
-      <integer>-44</integer>
-    </dict>
     <key>florin</key>
     <dict>
       <key>public.kern2.i</key>
@@ -2862,20 +2760,6 @@
       <integer>372</integer>
       <key>public.kern2.m</key>
       <integer>276</integer>
-    </dict>
-    <key>four.ss01.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
-    </dict>
-    <key>four.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
     </dict>
     <key>gamma</key>
     <dict>
@@ -2908,8 +2792,6 @@
       <key>rho</key>
       <integer>-380</integer>
       <key>seven</key>
-      <integer>0</integer>
-      <key>seven.tall</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>-288</integer>
@@ -4506,8 +4388,6 @@
       <integer>-92</integer>
       <key>seven</key>
       <integer>0</integer>
-      <key>seven.tall</key>
-      <integer>0</integer>
       <key>sigma</key>
       <integer>-312</integer>
       <key>sigma1</key>
@@ -4965,8 +4845,6 @@
       <integer>112</integer>
       <key>seven</key>
       <integer>0</integer>
-      <key>seven.tall</key>
-      <integer>0</integer>
       <key>sigma</key>
       <integer>4</integer>
       <key>tau</key>
@@ -4998,20 +4876,6 @@
       <key>ljecyrillic</key>
       <integer>0</integer>
       <key>yi-cy</key>
-      <integer>0</integer>
-    </dict>
-    <key>nine.ss01.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
-    </dict>
-    <key>nine.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
       <integer>0</integer>
     </dict>
     <key>njecyrillic</key>
@@ -5231,8 +5095,6 @@
       <integer>-56</integer>
       <key>seven</key>
       <integer>0</integer>
-      <key>seven.tall</key>
-      <integer>0</integer>
       <key>sigma</key>
       <integer>44</integer>
       <key>tau</key>
@@ -5273,8 +5135,6 @@
       <key>rho</key>
       <integer>-56</integer>
       <key>seven</key>
-      <integer>0</integer>
-      <key>seven.tall</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>44</integer>
@@ -5391,22 +5251,6 @@
     </dict>
     <key>one</key>
     <dict>
-      <key>z</key>
-      <integer>48</integer>
-    </dict>
-    <key>one.ss01.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
-    </dict>
-    <key>one.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
       <key>z</key>
       <integer>48</integer>
     </dict>
@@ -5657,8 +5501,6 @@
       <key>rho</key>
       <integer>-160</integer>
       <key>seven</key>
-      <integer>-276</integer>
-      <key>seven.tall</key>
       <integer>-276</integer>
       <key>tau</key>
       <integer>-32</integer>
@@ -6875,8 +6717,6 @@
       <key>gravecomb</key>
       <integer>-1116</integer>
       <key>nine</key>
-      <integer>-144</integer>
-      <key>nine.tall</key>
       <integer>-144</integer>
       <key>public.kern2.C</key>
       <integer>-360</integer>
@@ -8422,17 +8262,11 @@
       <integer>-372</integer>
       <key>five</key>
       <integer>-80</integer>
-      <key>five.tall</key>
-      <integer>-80</integer>
       <key>four.ss01</key>
-      <integer>-512</integer>
-      <key>four.ss01.tall</key>
       <integer>-512</integer>
       <key>less</key>
       <integer>-744</integer>
       <key>nine</key>
-      <integer>-80</integer>
-      <key>nine.tall</key>
       <integer>-80</integer>
       <key>numbersign</key>
       <integer>-464</integer>
@@ -9264,13 +9098,6 @@
       <key>public.kern2.period.numr</key>
       <integer>-400</integer>
     </dict>
-    <key>seven.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>-276</integer>
-      <key>colon.tall</key>
-      <integer>-276</integer>
-    </dict>
     <key>shacyrillic</key>
     <dict>
       <key>acyrillic</key>
@@ -9714,8 +9541,6 @@
       <integer>-280</integer>
       <key>seven</key>
       <integer>0</integer>
-      <key>seven.tall</key>
-      <integer>0</integer>
       <key>sigma</key>
       <integer>-216</integer>
       <key>tau</key>
@@ -9733,26 +9558,6 @@
     </dict>
     <key>six</key>
     <dict>
-      <key>public.kern2.comma</key>
-      <integer>-220</integer>
-      <key>public.kern2.quotedblbase</key>
-      <integer>-372</integer>
-      <key>underscore</key>
-      <integer>-372</integer>
-    </dict>
-    <key>six.ss01.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
-    </dict>
-    <key>six.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
       <key>public.kern2.comma</key>
       <integer>-220</integer>
       <key>public.kern2.quotedblbase</key>
@@ -10273,8 +10078,6 @@
       <integer>-96</integer>
       <key>seven</key>
       <integer>0</integer>
-      <key>seven.tall</key>
-      <integer>0</integer>
       <key>sigma</key>
       <integer>24</integer>
       <key>tau</key>
@@ -10290,24 +10093,10 @@
       <key>zeta</key>
       <integer>44</integer>
     </dict>
-    <key>three.1.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
-    </dict>
     <key>three.numr</key>
     <dict>
       <key>public.kern2.fraction</key>
       <integer>-116</integer>
-    </dict>
-    <key>three.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
     </dict>
     <key>tsecyrillic</key>
     <dict>
@@ -10514,13 +10303,6 @@
       <key>public.kern2.fraction</key>
       <integer>320</integer>
     </dict>
-    <key>two.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
-    </dict>
     <key>u</key>
     <dict>
       <key>epsilontonos</key>
@@ -10595,11 +10377,7 @@
       <integer>-416</integer>
       <key>five</key>
       <integer>-372</integer>
-      <key>five.tall</key>
-      <integer>-372</integer>
       <key>nine</key>
-      <integer>-372</integer>
-      <key>nine.tall</key>
       <integer>-372</integer>
       <key>public.kern2.B</key>
       <integer>276</integer>
@@ -11010,8 +10788,6 @@
       <integer>-296</integer>
       <key>seven</key>
       <integer>0</integer>
-      <key>seven.tall</key>
-      <integer>0</integer>
       <key>sigma</key>
       <integer>-528</integer>
       <key>tau</key>
@@ -11293,20 +11069,6 @@
       <key>public.kern2.period.numr</key>
       <integer>-200</integer>
     </dict>
-    <key>zero.slash.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
-    </dict>
-    <key>zero.tall</key>
-    <dict>
-      <key>colon.ss07.tall</key>
-      <integer>0</integer>
-      <key>colon.tall</key>
-      <integer>0</integer>
-    </dict>
     <key>zeta</key>
     <dict>
       <key>Psi</key>
@@ -11366,8 +11128,6 @@
       <key>rho</key>
       <integer>-252</integer>
       <key>seven</key>
-      <integer>0</integer>
-      <key>seven.tall</key>
       <integer>0</integer>
       <key>sigma</key>
       <integer>-460</integer>

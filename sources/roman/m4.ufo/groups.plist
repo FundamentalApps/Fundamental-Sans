@@ -485,7 +485,6 @@
       <string>notedbl-musical</string>
       <string>exclamdown.case</string>
       <string>Pe-cy.turn</string>
-      <string>one.tall</string>
     </array>
     <key>public.kern1.H.dnom</key>
     <array>
@@ -1080,9 +1079,6 @@
       <string>eight</string>
       <string>three.1</string>
       <string>Zedescendercyrillic</string>
-      <string>three.tall</string>
-      <string>eight.tall</string>
-      <string>three.1.tall</string>
     </array>
     <key>public.kern1.eight.dnom</key>
     <array>
@@ -1179,8 +1175,6 @@
     <array>
       <string>four</string>
       <string>four.ss01</string>
-      <string>four.tall</string>
-      <string>four.ss01.tall</string>
     </array>
     <key>public.kern1.four.dnom</key>
     <array>
@@ -1402,14 +1396,10 @@
       <string>zero</string>
       <string>nine</string>
       <string>zero.slash</string>
-      <string>zero.tall</string>
-      <string>nine.tall</string>
-      <string>zero.slash.tall</string>
     </array>
     <key>public.kern1.nine.1</key>
     <array>
       <string>nine.ss01</string>
-      <string>nine.ss01.tall</string>
     </array>
     <key>public.kern1.nine.1.dnom</key>
     <array>
@@ -1630,7 +1620,6 @@
     <key>public.kern1.one</key>
     <array>
       <string>one.ss01</string>
-      <string>one.ss01.tall</string>
     </array>
     <key>public.kern1.one.dnom</key>
     <array>
@@ -1854,7 +1843,6 @@
     <key>public.kern1.seven</key>
     <array>
       <string>seven</string>
-      <string>seven.tall</string>
     </array>
     <key>public.kern1.seven.dnom</key>
     <array>
@@ -1871,7 +1859,6 @@
     <key>public.kern1.six.1</key>
     <array>
       <string>six.ss01</string>
-      <string>six.ss01.tall</string>
     </array>
     <key>public.kern1.six.1.dnom</key>
     <array>
@@ -1955,7 +1942,6 @@
     <key>public.kern1.two</key>
     <array>
       <string>two</string>
-      <string>two.tall</string>
     </array>
     <key>public.kern1.two.dnom</key>
     <array>
@@ -3199,7 +3185,6 @@
     <key>public.kern2.eight</key>
     <array>
       <string>eight</string>
-      <string>eight.tall</string>
     </array>
     <key>public.kern2.eight.dnom</key>
     <array>
@@ -3266,8 +3251,6 @@
     <array>
       <string>four</string>
       <string>four.ss01</string>
-      <string>four.tall</string>
-      <string>four.ss01.tall</string>
     </array>
     <key>public.kern2.four.dnom</key>
     <array>
@@ -3592,7 +3575,6 @@
     <array>
       <string>nine.ss01</string>
       <string>paragraph</string>
-      <string>nine.ss01.tall</string>
     </array>
     <key>public.kern2.nine.1.dnom</key>
     <array>
@@ -3872,8 +3854,6 @@
     <array>
       <string>one</string>
       <string>one.ss01</string>
-      <string>one.tall</string>
-      <string>one.ss01.tall</string>
     </array>
     <key>public.kern2.one.dnom</key>
     <array>
@@ -4052,7 +4032,6 @@
     <array>
       <string>zeta</string>
       <string>seven</string>
-      <string>seven.tall</string>
     </array>
     <key>public.kern2.seven.dnom</key>
     <array>
@@ -4072,14 +4051,10 @@
       <string>zero</string>
       <string>six</string>
       <string>zero.slash</string>
-      <string>zero.tall</string>
-      <string>six.tall</string>
-      <string>zero.slash.tall</string>
     </array>
     <key>public.kern2.six.1</key>
     <array>
       <string>six.ss01</string>
-      <string>six.ss01.tall</string>
     </array>
     <key>public.kern2.six.1.dnom</key>
     <array>
@@ -4166,8 +4141,6 @@
       <string>afii10025</string>
       <string>three</string>
       <string>three.1</string>
-      <string>three.tall</string>
-      <string>three.1.tall</string>
     </array>
     <key>public.kern2.three.dnom</key>
     <array>
@@ -4182,7 +4155,6 @@
     <key>public.kern2.two</key>
     <array>
       <string>two</string>
-      <string>two.tall</string>
     </array>
     <key>public.kern2.two.dnom</key>
     <array>

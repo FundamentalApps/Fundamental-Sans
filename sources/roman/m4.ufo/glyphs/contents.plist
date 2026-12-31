@@ -1944,14 +1944,6 @@
     <string>colon.case.tf.ss07.glif</string>
     <key>colon.ss07</key>
     <string>colon.ss07.glif</string>
-    <key>colon.ss07.tall</key>
-    <string>colon.ss07.tall.glif</string>
-    <key>colon.ss07.tall.tf</key>
-    <string>colon.ss07.tall.tf.glif</string>
-    <key>colon.tall</key>
-    <string>colon.tall.glif</string>
-    <key>colon.tall.tf</key>
-    <string>colon.tall.tf.glif</string>
     <key>colon.tf</key>
     <string>colon.tf.glif</string>
     <key>colon.tf.ss07</key>
@@ -2340,10 +2332,6 @@
     <string>eight.subs.glif</string>
     <key>eight.sups</key>
     <string>eight.sups.glif</string>
-    <key>eight.tall</key>
-    <string>eight.tall.glif</string>
-    <key>eight.tall.tf</key>
-    <string>eight.tall.tf.glif</string>
     <key>eight.tf</key>
     <string>eight.tf.glif</string>
     <key>eightroman</key>
@@ -2558,10 +2546,6 @@
     <string>five.subs.glif</string>
     <key>five.sups</key>
     <string>five.sups.glif</string>
-    <key>five.tall</key>
-    <string>five.tall.glif</string>
-    <key>five.tall.tf</key>
-    <string>five.tall.tf.glif</string>
     <key>five.tf</key>
     <string>five.tf.glif</string>
     <key>fiveeighths</key>
@@ -2592,10 +2576,6 @@
     <string>four.ss01.circled.glif</string>
     <key>four.ss01.squared</key>
     <string>four.ss01.squared.glif</string>
-    <key>four.ss01.tall</key>
-    <string>four.ss01.tall.glif</string>
-    <key>four.ss01.tall.tf</key>
-    <string>four.ss01.tall.tf.glif</string>
     <key>four.subs</key>
     <string>four.subs.glif</string>
     <key>four.subs.ss01</key>
@@ -2604,10 +2584,6 @@
     <string>four.sups.glif</string>
     <key>four.sups.ss01</key>
     <string>four.sups.ss01.glif</string>
-    <key>four.tall</key>
-    <string>four.tall.glif</string>
-    <key>four.tall.tf</key>
-    <string>four.tall.tf.glif</string>
     <key>four.tf</key>
     <string>four.tf.glif</string>
     <key>four.tf.ss01</key>
@@ -3382,10 +3358,6 @@
     <string>nine.ss01.circled.glif</string>
     <key>nine.ss01.squared</key>
     <string>nine.ss01.squared.glif</string>
-    <key>nine.ss01.tall</key>
-    <string>nine.ss01.tall.glif</string>
-    <key>nine.ss01.tall.tf</key>
-    <string>nine.ss01.tall.tf.glif</string>
     <key>nine.subs</key>
     <string>nine.subs.glif</string>
     <key>nine.subs.ss01</key>
@@ -3394,10 +3366,6 @@
     <string>nine.sups.glif</string>
     <key>nine.sups.ss01</key>
     <string>nine.sups.ss01.glif</string>
-    <key>nine.tall</key>
-    <string>nine.tall.glif</string>
-    <key>nine.tall.tf</key>
-    <string>nine.tall.tf.glif</string>
     <key>nine.tf</key>
     <string>nine.tf.glif</string>
     <key>nine.tf.ss01</key>
@@ -3590,10 +3558,6 @@
     <string>one.ss01.circled.glif</string>
     <key>one.ss01.squared</key>
     <string>one.ss01.squared.glif</string>
-    <key>one.ss01.tall</key>
-    <string>one.ss01.tall.glif</string>
-    <key>one.ss01.tall.tf</key>
-    <string>one.ss01.tall.tf.glif</string>
     <key>one.subs</key>
     <string>one.subs.glif</string>
     <key>one.subs.ss01</key>
@@ -3602,10 +3566,6 @@
     <string>one.sups.glif</string>
     <key>one.sups.ss01</key>
     <string>one.sups.ss01.glif</string>
-    <key>one.tall</key>
-    <string>one.tall.glif</string>
-    <key>one.tall.tf</key>
-    <string>one.tall.tf.glif</string>
     <key>one.tf</key>
     <string>one.tf.glif</string>
     <key>one.tf.ss01</key>
@@ -4180,10 +4140,6 @@
     <string>seven.subs.glif</string>
     <key>seven.sups</key>
     <string>seven.sups.glif</string>
-    <key>seven.tall</key>
-    <string>seven.tall.glif</string>
-    <key>seven.tall.tf</key>
-    <string>seven.tall.tf.glif</string>
     <key>seven.tf</key>
     <string>seven.tf.glif</string>
     <key>seveneighths</key>
@@ -4222,10 +4178,6 @@
     <string>six.ss01.circled.glif</string>
     <key>six.ss01.squared</key>
     <string>six.ss01.squared.glif</string>
-    <key>six.ss01.tall</key>
-    <string>six.ss01.tall.glif</string>
-    <key>six.ss01.tall.tf</key>
-    <string>six.ss01.tall.tf.glif</string>
     <key>six.subs</key>
     <string>six.subs.glif</string>
     <key>six.subs.ss01</key>
@@ -4234,10 +4186,6 @@
     <string>six.sups.glif</string>
     <key>six.sups.ss01</key>
     <string>six.sups.ss01.glif</string>
-    <key>six.tall</key>
-    <string>six.tall.glif</string>
-    <key>six.tall.tf</key>
-    <string>six.tall.tf.glif</string>
     <key>six.tf</key>
     <string>six.tf.glif</string>
     <key>six.tf.ss01</key>
@@ -4400,10 +4348,6 @@
     <string>three.1.circled.glif</string>
     <key>three.1.squared</key>
     <string>three.1.squared.glif</string>
-    <key>three.1.tall</key>
-    <string>three.1.tall.glif</string>
-    <key>three.1.tall.tf</key>
-    <string>three.1.tall.tf.glif</string>
     <key>three.1.tf</key>
     <string>three.1.tf.glif</string>
     <key>three.circled</key>
@@ -4426,10 +4370,6 @@
     <string>three.sups.glif</string>
     <key>three.sups.ss01</key>
     <string>three.sups.ss01.glif</string>
-    <key>three.tall</key>
-    <string>three.tall.glif</string>
-    <key>three.tall.tf</key>
-    <string>three.tall.tf.glif</string>
     <key>three.tf</key>
     <string>three.tf.glif</string>
     <key>threedotsabovecomb</key>
@@ -4552,10 +4492,6 @@
     <string>two.subs.glif</string>
     <key>two.sups</key>
     <string>two.sups.glif</string>
-    <key>two.tall</key>
-    <string>two.tall.glif</string>
-    <key>two.tall.tf</key>
-    <string>two.tall.tf.glif</string>
     <key>two.tf</key>
     <string>two.tf.glif</string>
     <key>twodotenleader.ss07</key>
@@ -5962,10 +5898,6 @@
     <string>zero.slash.circled.glif</string>
     <key>zero.slash.squared</key>
     <string>zero.slash.squared.glif</string>
-    <key>zero.slash.tall</key>
-    <string>zero.slash.tall.glif</string>
-    <key>zero.slash.tall.tf</key>
-    <string>zero.slash.tall.tf.glif</string>
     <key>zero.squared</key>
     <string>zero.squared.glif</string>
     <key>zero.subs</key>
@@ -5976,10 +5908,6 @@
     <string>zero.sups.glif</string>
     <key>zero.sups.slash</key>
     <string>zero.sups.slash.glif</string>
-    <key>zero.tall</key>
-    <string>zero.tall.glif</string>
-    <key>zero.tall.tf</key>
-    <string>zero.tall.tf.glif</string>
     <key>zero.tf</key>
     <string>zero.tf.glif</string>
     <key>zero.tf.slash</key>

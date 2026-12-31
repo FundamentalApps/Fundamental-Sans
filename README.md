@@ -8,7 +8,6 @@ Latin, Greek and Cyrillic, upright and italic.
 | `opsz` | optical size | 14–32 | 14 |
 | `wght` | weight | 100–900 | 400 |
 | `ROND` | roundness of the ends and outer corners | 0–100 | 0 |
-| `HGHT` | height of the figures and the colon, in percent, for clocks; upright only | 100–500 | 100 |
 
 ## Layout
 
